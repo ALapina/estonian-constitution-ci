@@ -12,7 +12,7 @@ This is a free study project, not an official resource. The official texts of th
 - Every text covers one or more paragraphs of the Constitution or the Citizenship Act and introduces a few new words from the official exam vocabulary. Earlier words come back on a schedule.
 - Under each story: the new words with Russian translations, the authentic text of the paragraph with key facts, and one or two questions in the exam format.
 - Every story and law block has audio from [Neurokõne](https://neurokone.ee/) by TartuNLP. The audio is generated in advance and served as static files.
-- The interface is in Russian. Progress is stored in the browser; there are no accounts.
+- The interface is in English; new words are translated into Russian. Progress is stored in the browser; there are no accounts.
 
 ## Documents
 

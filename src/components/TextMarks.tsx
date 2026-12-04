@@ -4,9 +4,9 @@ import { useEffect, useState } from 'preact/hooks';
 import { loadState, RATINGS, subscribe, updateText, type Rating, type TextState } from '../lib/state';
 
 export const RATING_LABELS: Record<Rating, string> = {
-  easy: 'легко',
-  fine: 'нормально',
-  hard: 'тяжело',
+  easy: 'easy',
+  fine: 'fine',
+  hard: 'hard',
 };
 
 interface Props {
@@ -31,13 +31,13 @@ export default function TextMarks({ id }: Props) {
     }));
 
   return (
-    <section class="marks" aria-label="Отметки">
+    <section class="marks" aria-label="Marks">
       <label class="read-mark">
         <input type="checkbox" checked={Boolean(mark.read)} onChange={toggleRead} />
-        Прочитано
+        Read
       </label>
-      <div class="rating" role="group" aria-label="Насколько трудно было">
-        <span class="rating-label">Как было?</span>
+      <div class="rating" role="group" aria-label="How hard was it">
+        <span class="rating-label">How was it?</span>
         {RATINGS.map((r) => (
           <button
             type="button"

@@ -28,11 +28,11 @@ export function allTexts(): TextEntry[] {
 }
 
 export const STAGE_TITLES: Record<Stage, string> = {
-  0: 'Этап 0. Обзор',
-  1: 'Этап 1. Права и свободы',
-  2: 'Этап 2. Гражданство',
-  3: 'Этап 3. Институты власти',
-  4: 'Этап 4. Повторение',
+  0: 'Stage 0. Overview',
+  1: 'Stage 1. Rights and freedoms',
+  2: 'Stage 2. Citizenship',
+  3: 'Stage 3. State institutions',
+  4: 'Stage 4. Review',
 };
 
 export const ACT_HEADINGS: Record<ActId, string> = {

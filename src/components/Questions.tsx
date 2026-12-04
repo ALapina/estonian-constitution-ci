@@ -26,7 +26,7 @@ export default function Questions({ textId, questions, tasks, texts }: Props) {
 
   return (
     <section class="questions">
-      <h2>Вопросы</h2>
+      <h2>Questions</h2>
       {questions.map((q, qi) => {
         const chosen = answers[qi] ?? null;
         const done = chosen !== null;
@@ -65,13 +65,13 @@ export default function Questions({ textId, questions, tasks, texts }: Props) {
       })}
       {answeredCount > 0 && (
         <p class="q-summary">
-          Правильно {rightCount} из {questions.length}.{' '}
+          {rightCount} of {questions.length} right.{' '}
           <button
             type="button"
             class="link-btn"
             onClick={() => questions.forEach((_, i) => setAnswer(textId, i, null, questions.length))}
           >
-            Ответить заново
+            Answer again
           </button>
         </p>
       )}

@@ -9,13 +9,13 @@ interface Props {
 
 const {
   title,
-  description = 'Короткие истории на эстонском с аудио для экзамена на знание Конституции и Закона о гражданстве Эстонии.',
+  description = 'Short Estonian stories with audio for the Estonian citizenship exam on the Constitution and the Citizenship Act.',
 } = Astro.props;
 const fullTitle = title ? `${title} · Põhiseadus lugudes` : 'Põhiseadus lugudes';
 ---
 
 <!doctype html>
-<html lang="ru">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -26,10 +26,10 @@ const fullTitle = title ? `${title} · Põhiseadus lugudes` : 'Põhiseadus lugud
   <body>
     <header class="site-header">
       <a class="brand" href={url()} lang="et">Põhiseadus lugudes</a>
-      <nav aria-label="Разделы">
-        <a href={url()}>Тексты</a>
-        <a href={url('voices/')}>Голоса</a>
-        <a href={url('about/')}>О проекте</a>
+      <nav aria-label="Sections">
+        <a href={url()}>Texts</a>
+        <a href={url('voices/')}>Voices</a>
+        <a href={url('about/')}>About</a>
       </nav>
     </header>
     <main>
@@ -37,7 +37,7 @@ const fullTitle = title ? `${title} · Põhiseadus lugudes` : 'Põhiseadus lugud
     </main>
     <footer class="site-footer">
       <p>
-        Это учебный материал, а не официальный источник. Официальный текст законов публикуется в
+        This is study material, not an official source. The official text of the laws is published in
         <a href="https://www.riigiteataja.ee/">Riigi Teataja</a>.
       </p>
       <p lang="et">Heli: Neurokõne (TartuNLP)</p>

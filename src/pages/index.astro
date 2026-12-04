@@ -6,10 +6,10 @@ import type { Stage, TextType } from '../lib/types';
 import { url } from '../lib/url';
 
 const TYPE_LABELS: Record<TextType, string> = {
-  serial: 'сериал',
-  side: 'отдельная история',
-  summary: 'итог',
-  review: 'повторение',
+  serial: 'serial',
+  side: 'side story',
+  summary: 'summary',
+  review: 'review',
 };
 
 const texts = allTexts();
@@ -38,10 +38,10 @@ const groups: ListGroup[] = ([0, 1, 2, 3, 4] as Stage[])
 <Base>
   <h1 lang="et">Põhiseadus lugudes</h1>
   <p class="lead">
-    Короткие истории на эстонском с аудио для экзамена на знание Конституции и Закона о гражданстве.
-    Каждый текст объясняет один–три параграфа закона и вводит несколько новых слов из словаря экзамена.
-    Сначала совсем простой язык, потом постепенно сложнее.
+    Short Estonian stories with audio for the exam on the Constitution and the Citizenship Act. Each text explains
+    one to three paragraphs of the law and brings in a few new words from the exam dictionary. The language starts
+    very simple and grows harder step by step. New words are translated into Russian.
   </p>
-  {groups.length === 0 && <p>Первые тексты скоро появятся.</p>}
+  {groups.length === 0 && <p>The first texts are coming soon.</p>}
   {groups.length > 0 && <TextList client:load groups={groups} />}
 </Base>

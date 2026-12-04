@@ -16,16 +16,16 @@ interface Sample {
 }
 
 const ROLES: Record<string, string> = {
-  narrator: 'рассказчик',
-  law: 'блок закона',
-  olga: 'Ольга, медсестра, готовится к экзамену',
-  sergei: 'Сергей, муж Ольги, водитель',
-  lisa: 'Лиза, их дочь, 16 лет',
-  nikolai: 'Николай, отец Ольги, 68 лет',
-  'neighbour-mari': 'Мари, соседка, юрист в канцелярии канцлера права',
-  jaan: 'Яан, муж Мари, член Рийгикогу',
-  maksim: 'Максим Саар: из Харькова, гражданин Эстонии по рождению через деда',
-  katja: 'Катя Саар, жена Максима: гражданка Украины, вид на жительство, идёт к гражданству',
+  narrator: 'narrator',
+  law: 'law block',
+  olga: 'Olga, a nurse, preparing for the exam',
+  sergei: "Sergei, Olga's husband, a driver",
+  lisa: 'Lisa, their daughter, 16',
+  nikolai: "Nikolai, Olga's father, 68",
+  'neighbour-mari': "Mari, a neighbour, a lawyer at the Chancellor of Justice's office",
+  jaan: "Jaan, Mari's husband, a member of the Riigikogu",
+  maksim: 'Maksim Saar: from Kharkiv, an Estonian citizen by birth through his grandfather',
+  katja: "Katja Saar, Maksim's wife: a Ukrainian citizen with a residence permit, on her way to citizenship",
 };
 
 const indexFile = path.join(process.cwd(), 'public/audio/voices/index.json');
@@ -33,11 +33,11 @@ const samples: Sample[] = fs.existsSync(indexFile) ? JSON.parse(fs.readFileSync(
 const sampleById = new Map(samples.map((s) => [s.id, s]));
 ---
 
-<Base title="Голоса">
-  <h1>Голоса</h1>
+<Base title="Voices">
+  <h1>Voices</h1>
   <p class="lead">
-    Голоса синтезирует Neurokõne (TartuNLP). У каждого постоянного персонажа свой голос. Если голос не подходит, его
-    можно заменить до того, как озвучка первых текстов попадёт в репозиторий.
+    The voices are synthesised by Neurokõne (TartuNLP). Each regular character has a voice of their own. A voice that
+    does not fit can be replaced before the audio of the first texts is committed to the repository.
   </p>
   <ul class="voices">
     {
@@ -45,7 +45,7 @@ const sampleById = new Map(samples.map((s) => [s.id, s]));
         const s = sampleById.get(id);
         return (
           <li>
-            <strong lang="et">{c.name ?? '—'}</strong> · {ROLES[id] ?? id} · голос <code>{c.voice}</code>
+            <strong lang="et">{c.name ?? '—'}</strong> · {ROLES[id] ?? id} · voice <code>{c.voice}</code>
             {s && (
               <>
                 <div lang="et">{s.sentence}</div>
@@ -57,5 +57,5 @@ const sampleById = new Map(samples.map((s) => [s.id, s]));
       })
     }
   </ul>
-  {samples.length === 0 && <p>Образцы голосов ещё не созданы.</p>}
+  {samples.length === 0 && <p>Voice samples have not been generated yet.</p>}
 </Base>

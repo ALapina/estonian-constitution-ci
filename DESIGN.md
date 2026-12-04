@@ -18,10 +18,11 @@ Audience: the author first, then friends and other Russian-speaking candidates. 
 
 Languages:
 - stories, law blocks, key facts and questions are in Estonian;
-- word translations and the site interface are in Russian;
-- everything written for GitHub is in English: README, DESIGN, BACKLOG, CLAUDE.md, identifiers, comments, commit messages, issue and pull request text, and the repository description. The study content is the exception: Estonian texts, Russian translations and Russian interface strings.
+- word translations are in Russian, because the exam dictionary is Estonian-Russian;
+- the site interface and its descriptions are in English (author's decision, 04.12);
+- everything written for GitHub is in English: README, DESIGN, BACKLOG, CLAUDE.md, identifiers, comments, commit messages, issue and pull request text, and the repository description. The study content is the exception: Estonian texts and Russian translations.
 
-Not now: accounts, sync between devices, a mobile layout, interface or translations in languages other than Russian, the home server. These are in [BACKLOG.md](BACKLOG.md).
+Not now: accounts, sync between devices, a mobile layout, word translations in languages other than Russian, an interface language switch, the home server. These are in [BACKLOG.md](BACKLOG.md).
 
 ## 2. The exam
 
@@ -333,7 +334,7 @@ Public repository `github.com/ALapina/estonian-constitution-ci`. GitHub Actions 
 
 ### 7.3 Pages
 
-The interface is in Russian. The layout is desktop-first, because the author will use the site on a computer first (author's decision, 18.11). A mobile layout is in BACKLOG.
+The interface is in English; the Russian word translations carry `lang="ru"`. The layout is desktop-first, because the author will use the site on a computer first (author's decision, 18.11). A mobile layout is in BACKLOG.
 
 - Home: progress, a "continue" button, the list of texts by stage and area.
 - Text: everything in section 4.1.
@@ -549,7 +550,8 @@ None. The author settled P1-P6 on 18.11 (section 14).
 | 18.11 | author | Maksim and Katja come from Ukraine (Kharkiv); the agent's background: in Tallinn since 2019, Maksim finds his grandfather's passport in stage 1 |
 | 18.11 | author | Commits use the author's personal identity, Anna Lapina <alapina@outlook.com>, never the work email |
 | 19.11 | agent | Phase 1 starts with the read mark and the rating: rating a text also marks it read; the home page shows progress, a "continue" link to the first unread text, a badge per text and filters "all / unread / hard" for rereading |
-| 19.11 | agent | Phase 1 player: play/pause, ±5 s skips, a seek bar and the speed menu; one speed for every player; only one player plays at a time. Questions: the reader picks an option, then sees right or wrong and the explanation; answers are saved and can be cleared with "Ответить заново" |
+| 19.11 | agent | Phase 1 player: play/pause, ±5 s skips, a seek bar and the speed menu; one speed for every player; only one player plays at a time. Questions: the reader picks an option, then sees right or wrong and the explanation; answers are saved and can be cleared with "Answer again" (interface translated 04.12) |
 | 19.11 | author | Voices and the 48 kbit/s bitrate approved on the first batch; text audio is committed with each batch |
 | 20.11 | agent | In the serial Olga takes the exam on Saturday 12.12.2026 in text 40 and passes with 21 of 24; stage 1 goes on through the winter. Without this, 60 stage 1 texts would have had to fit into one story week. When she applies at the PPA is set when the story reaches it, after the regulation check in 4.2 |
 | 21.11 | agent | The oath is given by signing the citizenship application (regulation no. 74, § 4(9) p 1; section 4.2). The regulation rests on KodS § 12(4); the earlier reference to § 19(4) was wrong. In the serial Olga fills in the form in text 71 and books a time at the PPA in March, so she hands it in when stage 2 begins |
+| 04.12 | author | The interface and site descriptions move to English; word translations in `newWords` and the lexicon stay Russian. Replaces the 17.11 decision |

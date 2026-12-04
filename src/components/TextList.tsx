@@ -8,7 +8,7 @@ export interface ListItem {
   id: string;
   title: string;
   href: string;
-  /** Russian label of the text type. */
+  /** English label of the text type. */
   kind: string;
   /** Cited §, in Estonian notation. */
   refs: string;
@@ -22,9 +22,9 @@ export interface ListGroup {
 type Filter = 'all' | 'unread' | 'hard';
 
 const FILTERS: Record<Filter, string> = {
-  all: 'Все',
-  unread: 'Непрочитанные',
-  hard: 'Тяжёлые',
+  all: 'All',
+  unread: 'Unread',
+  hard: 'Hard',
 };
 
 interface Props {
@@ -56,16 +56,16 @@ export default function TextList({ groups }: Props) {
       {state && (
         <div class="progress">
           <p class="progress-line">
-            Прочитано {readCount} из {all.length}
-            {hardCount > 0 && <> · тяжёлых {hardCount}</>}
+            Read {readCount} of {all.length}
+            {hardCount > 0 && <> · hard {hardCount}</>}
           </p>
-          <progress max={all.length} value={readCount} aria-label="Прочитано текстов" />
+          <progress max={all.length} value={readCount} aria-label="Texts read" />
           {firstUnread && (
             <a class="continue" href={firstUnread.href}>
-              {readCount === 0 ? 'Начать' : 'Продолжить'}: текст {Number(firstUnread.id)} →
+              {readCount === 0 ? 'Start' : 'Continue'}: text {Number(firstUnread.id)} →
             </a>
           )}
-          <div class="filters" role="group" aria-label="Показать">
+          <div class="filters" role="group" aria-label="Show">
             {(Object.keys(FILTERS) as Filter[]).map((f) => (
               <button type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>
                 {FILTERS[f]}
@@ -92,7 +92,7 @@ export default function TextList({ groups }: Props) {
                     </a>
                     <span class="meta">
                       {m?.rating && <span class={`badge rating-${m.rating}`}>{RATING_LABELS[m.rating]}</span>}
-                      {m?.read && !m.rating && <span class="badge">прочитано</span>}
+                      {m?.read && !m.rating && <span class="badge">read</span>}
                       {t.kind} · <span lang="et">{t.refs}</span>
                     </span>
                   </li>
@@ -104,7 +104,7 @@ export default function TextList({ groups }: Props) {
       })}
 
       {state && filter !== 'all' && !all.some(visible) && (
-        <p class="empty">{filter === 'hard' ? 'Тяжёлых текстов пока нет.' : 'Все тексты прочитаны.'}</p>
+        <p class="empty">{filter === 'hard' ? 'No hard texts yet.' : 'All texts are read.'}</p>
       )}
     </div>
   );

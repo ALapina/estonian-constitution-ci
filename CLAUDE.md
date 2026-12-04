@@ -5,7 +5,7 @@ Graded Estonian stories with audio for the Estonian citizenship exam on the Cons
 ## Language
 
 - Repository text is English: code, comments, docs, commit messages, issues and pull requests.
-- Study content is the exception: stories, law blocks, facts and questions are Estonian; translations and interface strings are Russian.
+- Study content is the exception: stories, law blocks, facts and questions are Estonian; word translations are Russian. Interface strings are English.
 - Talk to the author in Russian.
 
 ## Map

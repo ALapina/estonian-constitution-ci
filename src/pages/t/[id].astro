@@ -43,13 +43,13 @@ const next = texts[index + 1];
 
 <Base title={text.title}>
   <article>
-    <p class="kicker">Текст {Number(text.id)} · {STAGE_TITLES[text.stage]}</p>
+    <p class="kicker">Text {Number(text.id)} · {STAGE_TITLES[text.stage]}</p>
     <h1 lang="et">{text.title}</h1>
 
     {
       storyAudio && (
         <figure class="player">
-          <Player client:load src={url(storyAudio)} label="Аудио истории" />
+          <Player client:load src={url(storyAudio)} label="Story audio" />
           <figcaption lang="et">Heli: Neurokõne (TartuNLP)</figcaption>
         </figure>
       )
@@ -62,7 +62,7 @@ const next = texts[index + 1];
     {
       text.newWords.length > 0 && (
         <section class="new-words">
-          <h2>Новые слова</h2>
+          <h2>New words</h2>
           <ul>
             {text.newWords.map((w) => (
               <li>
@@ -74,7 +74,7 @@ const next = texts[index + 1];
                   </>
                 )}
                 {' — '}
-                {w.translation}
+                <span lang="ru">{w.translation}</span>
               </li>
             ))}
           </ul>
@@ -101,8 +101,8 @@ const next = texts[index + 1];
     <TextMarks client:load id={text.id} />
   </article>
 
-  <nav class="pager" aria-label="Соседние тексты">
-    {prev ? <a href={url(`t/${prev.id}/`)}>← Текст {Number(prev.id)}</a> : <span />}
-    {next ? <a href={url(`t/${next.id}/`)}>Текст {Number(next.id)} →</a> : <span />}
+  <nav class="pager" aria-label="Neighbouring texts">
+    {prev ? <a href={url(`t/${prev.id}/`)}>← Text {Number(prev.id)}</a> : <span />}
+    {next ? <a href={url(`t/${next.id}/`)}>Text {Number(next.id)} →</a> : <span />}
   </nav>
 </Base>

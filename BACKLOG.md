@@ -58,8 +58,8 @@ The site is desktop-first. Add a layout for phones: reading, the player and the 
 
 ## Language
 
-### English (author; optional)
-Interface and word translations in English. The lexicon gets a second translation language, and the interface gets a language switch. The foundation also published an Estonian-English dictionary in 2009; check the English translations against it.
+### English translations (author; optional)
+Word translations in English (the interface is already English since 04.12). The lexicon gets a second translation language, and the site gets a switch for it. The foundation also published an Estonian-English dictionary in 2009; check the English translations against it.
 
 ## Learning
 

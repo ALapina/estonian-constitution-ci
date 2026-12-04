@@ -6,7 +6,7 @@ import { loadState, setSpeed, SPEEDS, subscribe } from '../lib/state';
 
 interface Props {
   src: string;
-  /** Accessible name, for example "Аудио истории". */
+  /** Accessible name, for example "Story audio". */
   label: string;
 }
 
@@ -18,7 +18,7 @@ const clock = (s: number) => {
   const m = Math.floor(s / 60);
   return `${m}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 };
-const speedLabel = (s: number) => (s === 1 ? 'Обычная' : `${String(s).replace('.', ',')}×`);
+const speedLabel = (s: number) => (s === 1 ? 'Normal' : `${s}×`);
 
 export default function Player({ src, label }: Props) {
   const audio = useRef<HTMLAudioElement>(null);
@@ -103,13 +103,13 @@ export default function Player({ src, label }: Props) {
         }}
         onDurationChange={(e) => setDuration(e.currentTarget.duration)}
       />
-      <button type="button" class="ap-btn ap-play" onClick={toggle} aria-label={playing ? 'Пауза' : 'Слушать'}>
+      <button type="button" class="ap-btn ap-play" onClick={toggle} aria-label={playing ? 'Pause' : 'Play'}>
         {playing ? '❚❚' : '▶'}
       </button>
-      <button type="button" class="ap-btn" onClick={() => skip(-SKIP)} aria-label={`Назад на ${SKIP} секунд`}>
+      <button type="button" class="ap-btn" onClick={() => skip(-SKIP)} aria-label={`Back ${SKIP} seconds`}>
         −{SKIP}
       </button>
-      <button type="button" class="ap-btn" onClick={() => skip(SKIP)} aria-label={`Вперёд на ${SKIP} секунд`}>
+      <button type="button" class="ap-btn" onClick={() => skip(SKIP)} aria-label={`Forward ${SKIP} seconds`}>
         +{SKIP}
       </button>
       <span class="ap-time">{clock(time)}</span>
@@ -120,7 +120,7 @@ export default function Player({ src, label }: Props) {
         max={duration || 0}
         step={0.1}
         value={time}
-        aria-label="Позиция"
+        aria-label="Position"
         onInput={(e) => {
           const a = audio.current;
           if (a) a.currentTime = Number(e.currentTarget.value);
@@ -133,13 +133,13 @@ export default function Player({ src, label }: Props) {
           class="ap-btn ap-speed-btn"
           aria-haspopup="menu"
           aria-expanded={menuOpen}
-          aria-label={`Скорость: ${speedLabel(speed)}`}
+          aria-label={`Speed: ${speedLabel(speed)}`}
           onClick={() => setMenuOpen(!menuOpen)}
         >
-          {String(speed).replace('.', ',')}×
+          {speed}×
         </button>
         {menuOpen && (
-          <ul class="ap-menu" role="menu" aria-label="Скорость">
+          <ul class="ap-menu" role="menu" aria-label="Speed">
             {SPEEDS.map((s) => (
               <li role="none">
                 <button type="button" role="menuitemradio" aria-checked={s === speed} onClick={() => pick(s)}>
