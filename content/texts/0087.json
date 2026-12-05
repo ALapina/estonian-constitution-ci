@@ -1,0 +1,2862 @@
+{
+  "id": "0087",
+  "slot": "s087",
+  "stage": 1,
+  "area": 2,
+  "type": "serial",
+  "title": "Rehvid lumes",
+  "law": [
+    "ps-53"
+  ],
+  "editions": {
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "cast": {
+    "youth": {
+      "name": "Kristjan",
+      "voice": "albert",
+      "note": "the son of Nikolai's neighbour at the garden plots"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Teisipäeval, 23. veebruaril, sõitis Sergei Nikolaiga Tallinna lähedale aiamaale, kus oli Nikolai suvemaja.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Teisipäeval",
+          "l": "teisipäev",
+          "p": "S",
+          "parts": [
+            "teine",
+            "päev"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "23.",
+          "l": "23.",
+          "p": "O"
+        },
+        {
+          "f": "veebruaril",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sõitis",
+          "l": "sõitma",
+          "p": "V"
+        },
+        {
+          "f": "Sergei",
+          "l": "Sergei",
+          "p": "H"
+        },
+        {
+          "f": "Nikolaiga",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "Tallinna",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": "lähedale",
+          "l": "lähedale",
+          "p": "K"
+        },
+        {
+          "f": "aiamaale",
+          "l": "aiamaa",
+          "p": "S",
+          "parts": [
+            "aed",
+            "maa"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "suvemaja",
+          "l": "suvemaja",
+          "p": "S",
+          "parts": [
+            "suvi",
+            "maja"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast suurt lund tahtis Nikolai katust kontrollida.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "suurt",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "lund",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "tahtis",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "katust",
+          "l": "katus",
+          "p": "S"
+        },
+        {
+          "f": "kontrollida",
+          "l": "kontrollima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lisa tuli ka kaasa.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Katuse seisund oli hea ja peaaegu kogu lumi oli juba maha tulnud.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Katuse",
+          "l": "Katus",
+          "p": "H"
+        },
+        {
+          "f": "seisund",
+          "l": "seisund",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "peaaegu",
+          "l": "peaaegu",
+          "p": "D",
+          "parts": [
+            "pea",
+            "aegu"
+          ]
+        },
+        {
+          "f": "kogu",
+          "l": "kogu",
+          "p": "A"
+        },
+        {
+          "f": "lumi",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "maha",
+          "l": "maha",
+          "p": "D"
+        },
+        {
+          "f": "tulnud",
+          "l": "tulema",
+          "p": "V",
+          "alt": [
+            "tulnud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Suvel kasvavad siin jälle minu õunad. Need on aiamaadel kuulsad!“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Suvel",
+          "l": "suvi",
+          "p": "S"
+        },
+        {
+          "f": "kasvavad",
+          "l": "kasvama",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "jälle",
+          "l": "jälle",
+          "p": "D"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "õunad",
+          "l": "õun",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aiamaadel",
+          "l": "aiamaa",
+          "p": "S",
+          "parts": [
+            "aed",
+            "maa"
+          ]
+        },
+        {
+          "f": "kuulsad",
+          "l": "kuulus",
+          "p": "A"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Aiamaa taga algas mets ja nad läksid sinna jalutama.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Aiamaa",
+          "l": "aiamaa",
+          "p": "S",
+          "parts": [
+            "aed",
+            "maa"
+          ]
+        },
+        {
+          "f": "taga",
+          "l": "taga",
+          "p": "K"
+        },
+        {
+          "f": "algas",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": "mets",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "läksid",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "sinna",
+          "l": "sinna",
+          "p": "D"
+        },
+        {
+          "f": "jalutama",
+          "l": "jalutama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Puude all lumes oli neli vana rehvi, suuri pudeleid vana õliga ja kotte prügiga.",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "Puude",
+          "l": "puu",
+          "p": "S",
+          "alt": [
+            "puue"
+          ]
+        },
+        {
+          "f": "all",
+          "l": "all",
+          "p": "K"
+        },
+        {
+          "f": "lumes",
+          "l": "lumi",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "neli",
+          "l": "neli",
+          "p": "N"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "rehvi",
+          "l": "rehv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "suuri",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "pudeleid",
+          "l": "pudel",
+          "p": "S"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "õliga",
+          "l": "õli",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kotte",
+          "l": "kott",
+          "p": "S"
+        },
+        {
+          "f": "prügiga",
+          "l": "prügi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Kes viib prügi metsa?“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "viib",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "prügi",
+          "l": "prügi",
+          "p": "S"
+        },
+        {
+          "f": "metsa",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Vana õli on mürgine. See on kahjulik metsale ja metsloomadele: siin käivad põdrad ja jänesed.“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "õli",
+          "l": "õli",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "mürgine",
+          "l": "mürgine",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kahjulik",
+          "l": "kahjulik",
+          "p": "A"
+        },
+        {
+          "f": "metsale",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "metsloomadele",
+          "l": "metsloom",
+          "p": "S",
+          "parts": [
+            "mets",
+            "loom"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "käivad",
+          "l": "käima",
+          "p": "V"
+        },
+        {
+          "f": "põdrad",
+          "l": "põder",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "jänesed",
+          "l": "jänes",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lumes oli ka värskeid autorataste märke, mis viisid naabri aiamaale.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Lumes",
+          "l": "Lumes",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "värskeid",
+          "l": "värske",
+          "p": "A"
+        },
+        {
+          "f": "autorataste",
+          "l": "autoratas",
+          "p": "S",
+          "parts": [
+            "auto",
+            "ratas"
+          ]
+        },
+        {
+          "f": "märke",
+          "l": "märk",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "viisid",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "naabri",
+          "l": "naaber",
+          "p": "S"
+        },
+        {
+          "f": "aiamaale",
+          "l": "aiamaa",
+          "p": "S",
+          "parts": [
+            "aed",
+            "maa"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seal seisis oma auto juures naabri poeg Kristjan.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "seisis",
+          "l": "seisma",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "auto",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
+        },
+        {
+          "f": "naabri",
+          "l": "naaber",
+          "p": "S"
+        },
+        {
+          "f": "poeg",
+          "l": "poeg",
+          "p": "S"
+        },
+        {
+          "f": "Kristjan",
+          "l": "Kristjan",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sergei",
+      "text": "„Tere! Kas need rehvid on sinu omad?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tere",
+          "l": "tere",
+          "p": "I"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "rehvid",
+          "l": "rehv",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "omad",
+          "l": "oma",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kristjan vaatas maha ja tunnistas kõik.",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "Kristjan",
+          "l": "Kristjan",
+          "p": "H"
+        },
+        {
+          "f": "vaatas",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "maha",
+          "l": "maha",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tunnistas",
+          "l": "tunnistama",
+          "p": "V"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "youth",
+      "text": "„Jah. Ma vahetasin auto rehvid ja tahtsin vanad prügijaama viia, aga pühapäeval oli prügijaam kinni. Ma mõtlesin, et siin ei näe neid keegi.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vahetasin",
+          "l": "vahetama",
+          "p": "V"
+        },
+        {
+          "f": "auto",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "rehvid",
+          "l": "rehv",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tahtsin",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "prügijaama",
+          "l": "prügijaam",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "jaam"
+          ]
+        },
+        {
+          "f": "viia",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "pühapäeval",
+          "l": "pühapäev",
+          "p": "S",
+          "parts": [
+            "püha",
+            "päev"
+          ]
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "prügijaam",
+          "l": "prügijaam",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "jaam"
+          ]
+        },
+        {
+          "f": "kinni",
+          "l": "kinni",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "mõtlesin",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "näe",
+          "l": "nägema",
+          "p": "V"
+        },
+        {
+          "f": "neid",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "keegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Sergei oli vihane, aga ta ei karjunud ega olnud vägivaldne: ta rääkis noormehega rahulikult.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Sergei",
+          "l": "Sergei",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vihane",
+          "l": "vihane",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "karjunud",
+          "l": "karjuma",
+          "p": "V",
+          "alt": [
+            "karjunud"
+          ]
+        },
+        {
+          "f": "ega",
+          "l": "ega",
+          "p": "J"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": "vägivaldne",
+          "l": "vägivaldne",
+          "p": "A",
+          "parts": [
+            "vägi",
+            "valdne"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "noormehega",
+          "l": "noormees",
+          "p": "S",
+          "parts": [
+            "noor",
+            "mees"
+          ]
+        },
+        {
+          "f": "rahulikult",
+          "l": "rahulikult",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sergei",
+      "text": "„Vana õli on kahjulik ka veele, mida metsloomad joovad. Rehvid ja õli viiakse prügijaama, mitte metsa.“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "õli",
+          "l": "õli",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kahjulik",
+          "l": "kahjulik",
+          "p": "A"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "veele",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "metsloomad",
+          "l": "metsloom",
+          "p": "S",
+          "parts": [
+            "mets",
+            "loom"
+          ]
+        },
+        {
+          "f": "joovad",
+          "l": "jooma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Rehvid",
+          "l": "rehv",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "õli",
+          "l": "õli",
+          "p": "S"
+        },
+        {
+          "f": "viiakse",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "prügijaama",
+          "l": "prügijaam",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "jaam"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": "metsa",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lisa võttis telefoni ja luges paragrahvi 53.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "võttis",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "luges",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "53.",
+          "l": "53.",
+          "p": "O"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Igaüks on kohustatud säästma elu- ja looduskeskkonda ning hüvitama kahju, mis ta on keskkonnale tekitanud. Hüvitamise korra sätestab seadus.“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Igaüks",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kohustatud",
+          "l": "kohustama",
+          "p": "V",
+          "alt": [
+            "kohustatud"
+          ]
+        },
+        {
+          "f": "säästma",
+          "l": "säästma",
+          "p": "V"
+        },
+        {
+          "f": "elu-",
+          "l": "elu",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "looduskeskkonda",
+          "l": "looduskeskkond",
+          "p": "S",
+          "parts": [
+            "loodus",
+            "keskkond"
+          ]
+        },
+        {
+          "f": "ning",
+          "l": "ning",
+          "p": "J"
+        },
+        {
+          "f": "hüvitama",
+          "l": "hüvitama",
+          "p": "V"
+        },
+        {
+          "f": "kahju",
+          "l": "kahju",
+          "p": "S",
+          "alt": [
+            "kahi"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "keskkonnale",
+          "l": "keskkond",
+          "p": "S"
+        },
+        {
+          "f": "tekitanud",
+          "l": "tekitama",
+          "p": "V",
+          "alt": [
+            "tekitanud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hüvitamise",
+          "l": "hüvitamine",
+          "p": "S"
+        },
+        {
+          "f": "korra",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "sätestab",
+          "l": "sätestama",
+          "p": "V"
+        },
+        {
+          "f": "seadus",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Keskkond on kõik, mis on meie ümber: mets, vesi ja õhk. Säästma tähendab hoidma. Ja hüvitama tähendab, et kes on kahju teinud, see parandab selle.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Keskkond",
+          "l": "keskkond",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ümber",
+          "l": "ümber",
+          "p": "D"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mets",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vesi",
+          "l": "vesi",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "õhk",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Säästma",
+          "l": "säästma",
+          "p": "V"
+        },
+        {
+          "f": "tähendab",
+          "l": "tähendama",
+          "p": "V"
+        },
+        {
+          "f": "hoidma",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "hüvitama",
+          "l": "hüvitama",
+          "p": "V"
+        },
+        {
+          "f": "tähendab",
+          "l": "tähendama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kahju",
+          "l": "kahju",
+          "p": "S"
+        },
+        {
+          "f": "teinud",
+          "l": "tegema",
+          "p": "V",
+          "alt": [
+            "teinud"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "parandab",
+          "l": "parandama",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "youth",
+      "text": "„Mis minuga nüüd saab?“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "minuga",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "saab",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Mina seda ei otsusta. Aga käesolev paragrahv räägib igaühest, ka sinust.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "otsusta",
+          "l": "otsustama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "käesolev",
+          "l": "käesolev",
+          "p": "A",
+          "parts": [
+            "käsi",
+            "olev"
+          ]
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "igaühest",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "sinust",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ja minust, mehest ilma kodakondsuseta. Paragrahv 5 ütleb veel: Eesti loodusvarad ja loodusressursid on rahvuslik rikkus, mida tuleb kasutada säästlikult. See mets on ka sinu rikkus.“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "minust",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mehest",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "kodakondsuseta",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "5",
+          "l": "5",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "loodusvarad",
+          "l": "loodusvara",
+          "p": "S",
+          "parts": [
+            "loodus",
+            "vara"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "loodusressursid",
+          "l": "loodusressurss",
+          "p": "S",
+          "parts": [
+            "loodus",
+            "ressurss"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "rahvuslik",
+          "l": "rahvuslik",
+          "p": "A"
+        },
+        {
+          "f": "rikkus",
+          "l": "rikkus",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "kasutada",
+          "l": "kasutama",
+          "p": "V"
+        },
+        {
+          "f": "säästlikult",
+          "l": "säästlikult",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "mets",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "rikkus",
+          "l": "rikkus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kristjan pani rehvid, mürgise õli ja prügikotid tagasi oma autosse ja Sergei aitas teda.",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "Kristjan",
+          "l": "Kristjan",
+          "p": "H"
+        },
+        {
+          "f": "pani",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "rehvid",
+          "l": "rehv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mürgise",
+          "l": "mürgine",
+          "p": "A"
+        },
+        {
+          "f": "õli",
+          "l": "õli",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "prügikotid",
+          "l": "prügikott",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "kott"
+          ]
+        },
+        {
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "D"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "autosse",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Sergei",
+          "l": "Sergei",
+          "p": "H"
+        },
+        {
+          "f": "aitas",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": "teda",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "youth",
+      "text": "„Homme viin ma kõik prügijaama. Siis tulen tagasi ja puhastan selle koha.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "viin",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "prügijaama",
+          "l": "prügijaam",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "jaam"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "tulen",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "puhastan",
+          "l": "puhastama",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "koha",
+          "l": "koht",
+          "p": "S",
+          "alt": [
+            "koha"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Mina aitan sul puhastada. Mets ja aiamaa on lahutamatud: mis on metsas, see on ka minu aias.“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "aitan",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": "sul",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "puhastada",
+          "l": "puhastama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mets",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "aiamaa",
+          "l": "aiamaa",
+          "p": "S",
+          "parts": [
+            "aed",
+            "maa"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "lahutamatud",
+          "l": "lahutamatu",
+          "p": "A"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "metsas",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "aias",
+          "l": "aed",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Autos rääkis Sergei oma bussijuhtide kursusest.",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "Autos",
+          "l": "auto",
+          "p": "S"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "Sergei",
+          "l": "Sergei",
+          "p": "H"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "bussijuhtide",
+          "l": "bussijuht",
+          "p": "S",
+          "parts": [
+            "buss",
+            "juht"
+          ]
+        },
+        {
+          "f": "kursusest",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sergei",
+      "text": "„Kursusel räägiti, et elektribuss on keskkonnasõbralik: see ei tee õhku mustaks.“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kursusel",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "räägiti",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "elektribuss",
+          "l": "elektribuss",
+          "p": "S",
+          "parts": [
+            "elekter",
+            "buss"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "keskkonnasõbralik",
+          "l": "keskkonnasõbralik",
+          "p": "A",
+          "parts": [
+            "keskkond",
+            "sõbralik"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tee",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "õhku",
+          "l": "õhk",
+          "p": "S"
+        },
+        {
+          "f": "mustaks",
+          "l": "must",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Laupäeval, ukraina kultuuriõhtul, lugesin paragrahvi 50: vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras. Täna lugesin paragrahvi, mis räägib kohustusest.“",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Laupäeval",
+          "l": "laupäev",
+          "p": "S",
+          "parts": [
+            "laug",
+            "päev"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": "kultuuriõhtul",
+          "l": "kultuuriõhtu",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "õhtu"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "lugesin",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "50",
+          "l": "50",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vähemusrahvustel",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "luua",
+          "l": "looma",
+          "p": "V"
+        },
+        {
+          "f": "rahvuskultuuri",
+          "l": "rahvuskultuur",
+          "p": "S",
+          "parts": [
+            "rahvus",
+            "kultuur"
+          ]
+        },
+        {
+          "f": "huvides",
+          "l": "huvi",
+          "p": "S"
+        },
+        {
+          "f": "omavalitsusasutusi",
+          "l": "omavalitsusasutus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus",
+            "asutus"
+          ]
+        },
+        {
+          "f": "vähemusrahvuste",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "kultuurautonoomia",
+          "l": "kultuurautonoomia",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "autonoomia"
+          ]
+        },
+        {
+          "f": "seaduses",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "sätestatud",
+          "l": "sätestatud",
+          "p": "A",
+          "alt": [
+            "sätestama"
+          ]
+        },
+        {
+          "f": "tingimustel",
+          "l": "tingimus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "korras",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Täna",
+          "l": "täna",
+          "p": "D"
+        },
+        {
+          "f": "lugesin",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "kohustusest",
+          "l": "kohustus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Keskkonnasõbralik inimene ei vii prügi metsa. Ta viib selle prügijaama.“",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Keskkonnasõbralik",
+          "l": "keskkonnasõbralik",
+          "p": "A",
+          "parts": [
+            "keskkond",
+            "sõbralik"
+          ]
+        },
+        {
+          "f": "inimene",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "vii",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "prügi",
+          "l": "prügi",
+          "p": "S"
+        },
+        {
+          "f": "metsa",
+          "l": "mets",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "viib",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "prügijaama",
+          "l": "prügijaam",
+          "p": "S",
+          "parts": [
+            "prügi",
+            "jaam"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "rehvi",
+      "lemma": "rehv",
+      "translation": "шина"
+    },
+    {
+      "form": "prügiga",
+      "lemma": "prügi",
+      "translation": "мусор"
+    },
+    {
+      "form": "mürgine",
+      "lemma": "mürgine",
+      "translation": "ядовитый"
+    },
+    {
+      "form": "kahjulik",
+      "lemma": "kahjulik",
+      "translation": "вредный"
+    },
+    {
+      "form": "metsloomadele",
+      "lemma": "metsloom",
+      "translation": "дикий (лесной) зверь"
+    },
+    {
+      "form": "säästma",
+      "lemma": "säästma",
+      "translation": "беречь, сохранять"
+    },
+    {
+      "form": "hüvitama",
+      "lemma": "hüvitama",
+      "translation": "возмещать"
+    },
+    {
+      "form": "keskkonnale",
+      "lemma": "keskkond",
+      "translation": "(окружающая) среда"
+    },
+    {
+      "form": "puhastan",
+      "lemma": "puhastama",
+      "translation": "чистить, очищать"
+    },
+    {
+      "form": "keskkonnasõbralik",
+      "lemma": "keskkonnasõbralik",
+      "translation": "экологичный, не вредящий окружающей среде"
+    },
+    {
+      "form": "hüvitama kahju",
+      "lemma": "kahju hüvitama",
+      "translation": "возмещать ущерб"
+    },
+    {
+      "form": "õigus luua",
+      "lemma": "õigus luua",
+      "translation": "право создавать"
+    },
+    {
+      "form": "omavalitsusasutusi",
+      "lemma": "omavalitsusasutus",
+      "translation": "орган самоуправления"
+    },
+    {
+      "form": "karjunud",
+      "lemma": "karjuma",
+      "translation": "кричать"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Igaüks on kohustatud säästma elu- ja looduskeskkonda ning hüvitama kahju, mis ta on keskkonnale tekitanud. (§ 53)",
+      "ref": "ps-53"
+    },
+    {
+      "text": "Keskkonnale tekitatud kahju hüvitamise korra sätestab seadus. (§ 53)",
+      "ref": "ps-53"
+    },
+    {
+      "text": "Eesti loodusvarad ja loodusressursid on rahvuslik rikkus, mida tuleb kasutada säästlikult. (§ 5)",
+      "ref": "ps-5"
+    },
+    {
+      "text": "Eesti kodanikul on õigus seaduses sätestatud korras tutvuda tema kohta riigiasutustes ja kohalikes omavalitsustes ning riigi ja kohalike omavalitsuste arhiivides hoitavate andmetega. (§ 44)",
+      "ref": "ps-44-lg3"
+    }
+  ],
+  "questions": [
+    {
+      "type": "truefalse",
+      "text": "Põhiseaduse § 53 järgi on elu- ja looduskeskkonda kohustatud säästma ainult Eesti kodanikud.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "§ 53 ütleb: igaüks on kohustatud säästma elu- ja looduskeskkonda ning hüvitama kahju, mis ta on keskkonnale tekitanud. Igaüks tähendab ka välisriigi kodanikku ja kodakondsuseta isikut.",
+      "ref": "ps-53"
+    },
+    {
+      "type": "where",
+      "text": "Kus see on kirjas? „Eesti loodusvarad ja loodusressursid on rahvuslik rikkus, mida tuleb kasutada säästlikult.“",
+      "options": [
+        "§ 5",
+        "§ 44",
+        "§ 53",
+        "§ 55"
+      ],
+      "answer": 0,
+      "explanation": "See lause on põhiseaduse §-s 5. § 53 räägib igaühe kohustusest säästa elu- ja looduskeskkonda, § 44 õigusest saada informatsiooni ja § 55 välisriikide kodanike ja kodakondsuseta isikute kohustusest järgida Eesti põhiseaduslikku korda.",
+      "ref": "ps-5"
+    }
+  ],
+  "audio": {
+    "story": "audio/0087/story.mp3",
+    "law": "audio/0087/law.mp3",
+    "timings": "audio/0087/timings.json"
+  }
+}

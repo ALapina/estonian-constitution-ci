@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-22",
+  "generatedAt": "2026-12-04",
   "arc": [
     "Stage 0 (texts 1-20), November 2026: Olga Ivanova, a nurse in Tallinn, decides to apply for Estonian citizenship. Her Estonian is already B2, so she needs only the exam on the Constitution and the Citizenship Act. Lisa gives her a copy of the Constitution, and the family reads it in the evenings: Lisa helps, Sergei asks practical questions, Nikolai remembers the past, the neighbours Mari and Jaan explain the law and the Riigikogu. Olga registers for the exam.",
-    "Stage 1 (texts 21-90), winter 2026/27: rights and freedoms in everyday life. Olga at the hospital, Lisa at school, Sergei at work, Nikolai at home; rights of everyone and rights of citizens only. A young couple from Kharkiv, Maksim and Katja Saar, in Tallinn since 2019, moves into the building. In a box of family papers Maksim finds the Estonian passport of his grandfather Johannes Saar of Tartu, who was an Estonian citizen before 1940. Texts 31-39 are Olga's exam week (6.12-11.12); in text 40 she takes the exam on Saturday 12.12.2026 and passes with 21 of 24; texts 41-45 run to 19.12; texts 46-60 run from 20.12.2026 to 16.01.2027 (Christmas, New Year; Nikolai decides to take the exam; Katja starts selling cakes; the National Archives answers Maksim); texts 61-75 run from 17.01 to 09.02.2027 (Olga fills in her application and books a time at the PPA in March; the birth certificates for Maksim arrive from Kharkiv).",
+    "Stage 1 (texts 21-90), winter 2026/27: rights and freedoms in everyday life. Olga at the hospital, Lisa at school, Sergei at work, Nikolai at home; rights of everyone and rights of citizens only. A young couple from Kharkiv, Maksim and Katja Saar, in Tallinn since 2019, moves into the building. In a box of family papers Maksim finds the Estonian passport of his grandfather Johannes Saar of Tartu, who was an Estonian citizen before 1940. Texts 31-39 are Olga's exam week (6.12-11.12); in text 40 she takes the exam on Saturday 12.12.2026 and passes with 21 of 24; texts 41-45 run to 19.12; texts 46-60 run from 20.12.2026 to 16.01.2027 (Christmas, New Year; Nikolai decides to take the exam; Katja starts selling cakes; the National Archives answers Maksim); texts 61-75 run from 17.01 to 09.02.2027 (Olga fills in her application and books a time at the PPA in March; the birth certificates for Maksim arrive from Kharkiv); texts 76-90 run from 10.02 to 27.02.2027 (Lisa's drawing in a district newspaper, Sergei's memorandum about a bus stop, the pupils' gathering for an ice rink, Lisa's debate on banning parties, a Ukrainian cultural evening, Independence Day on 24.02, the apartment association's meeting; Maksim books a time at the PPA).",
     "Stage 2 (texts 91-130): citizenship. Olga hands in her application at the PPA in March and gives the oath by signing it (DESIGN.md 4.2); then the waiting and the Government's order. Nikolai starts his own application at 68. Maksim proves his citizenship by birth and gets his first Estonian passport; Katja starts the long road on a residence permit. Side stories: restoration for someone who lost citizenship as a minor, and loss of citizenship.",
     "Stage 3 (texts 131-200): institutions. Jaan's work in the Riigikogu, the President, the Government and the courts, seen through the family's questions. Olga receives her citizenship certificate and her passport.",
     "Stage 4 (texts 201-230): review by area. The family helps Katja prepare for her future exam and quizzes each other in the exam format."
@@ -3937,9 +3937,18 @@
       "returns": [
         "ps-36"
       ],
-      "newWordCount": 8,
+      "newWordCount": 10,
       "newWords": [
-        "tsensuur"
+        "joonistus",
+        "pealkiri",
+        "kriitika",
+        "levitama",
+        "trükk",
+        "solvama",
+        "laim",
+        "tsensuur",
+        "väljaanne",
+        "avalikustama"
       ],
       "phrases": [
         "õigusaktide andmine",
@@ -3955,14 +3964,19 @@
         "jalutama",
         "tasku"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "lisa",
+        "sergei",
+        "neighbour-mari"
+      ],
+      "idea": "Wednesday 10.2. Lisa draws (joonistama) a picture for the readers' page of a local district newspaper (a generic free paper, no real name): the dark lamps on the sledging hill (texts 73 and 75) as sad faces under a snowy moon, with a funny headline (pealkiri) and a short note of criticism (kriitika) of how slowly the city repairs them. Sergei worries: may a schoolgirl criticise the city in print, and will someone have to check her drawing first? Mari, the neighbour, reads § 45: (1) everyone has the right to freely disseminate ideas, opinions, beliefs and other information by word, print, picture or other means; the law may restrict this right (seadusega piirama) to protect public order, morals, the rights and freedoms of others, health, honour and good name; the law may also restrict it for employees of the state and local governments, to protect a state or business secret or information received in confidence that they learned through their office, the family and private life of others, and in the interests of justice; (2) there is no censorship (tsensuur). Lisa's drawing insults (solvama) no one and names no official, so it harms nobody's honour or good name; laim (slander) is the opposite of fair criticism. Mari adds a personal example of the official restriction: she cannot tell what she learns in confidence at work (do not say what she works on). Use the phrase õigusaktide andmine naturally (for example: Mari says laws are made by the Riigikogu, but õigusaktide andmine is also the work of the Government and of local governments; keep it general and cite nothing that § 45 does not say), and seadust avaldama (laws are published, § 3(2)). The newspaper prints the drawing on Friday. Do not say what the editor may or must do, and name no press law. Return § 36 in a fact or question.",
       "length": [
         200,
         300
       ],
       "grammar": "past tense, clauses with et and kui",
-      "textId": null
+      "textId": "0076"
     },
     {
       "id": "s077",
@@ -3977,9 +3991,18 @@
       "returns": [
         "ps-37"
       ],
-      "newWordCount": 8,
+      "newWordCount": 10,
       "newWords": [
-        "märgukiri"
+        "lörts",
+        "bussipeatus",
+        "külmetama",
+        "reisija",
+        "märgukiri",
+        "kirjalikult",
+        "ühistransport",
+        "paigaldama",
+        "vastamine",
+        "ülal"
       ],
       "phrases": [
         "kaitseväe juhataja",
@@ -3995,14 +4018,19 @@
         "jalutama",
         "proovima"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "sergei",
+        "lisa",
+        "nikolai"
+      ],
+      "idea": "Friday 12.2. On his bus driver course (texts 65 and 75) Sergei rides along on a city bus. At a bus stop (bussipeatus) near Lisa's school there is no shelter, and pupils and old people stand in wet sleet (lörts) and get cold (külmetama). In the evening he wants to write to the Tallinn city government, but doubts: he is stateless, may he? Lisa reads § 46: everyone has the right to address state agencies, local governments and their officials with memoranda (märgukiri) and applications (avaldus); the procedure for responding is set by law. 'Everyone' includes Sergei. A märgukiri is a proposal: Sergei proposes in writing (kirjalikult) that the city install (paigaldama) a shelter at the stop. Nikolai, visiting, jokes that § 46 covers everyone, from a pensioner like him to the kaitseväe juhataja (the Commander of the Defence Forces; no name and no legal facts about the office). Lisa recalls § 37(2): the state and local governments maintain the necessary number (vajalik hulk) of educational institutions, and the school is the city's; the children who get to it by public transport (ühistransport) are passengers (reisija) too. Sergei sends the letter in Estonian and signs it himself. Do not state a deadline for the answer, which law sets the procedure, or whether the city will install a shelter; the answer comes in a later text. Return § 37 in a fact or question.",
       "length": [
         200,
         300
       ],
       "grammar": "past tense, clauses with et and kui",
-      "textId": null
+      "textId": "0077"
     },
     {
       "id": "s078",
@@ -4017,9 +4045,19 @@
       "returns": [
         "ps-38"
       ],
-      "newWordCount": 8,
+      "newWordCount": 11,
       "newWords": [
-        "julgeolek"
+        "kogunema",
+        "uisutama",
+        "loosung",
+        "uisk",
+        "eelnev",
+        "rahumeelselt",
+        "julgeolek",
+        "liiklus",
+        "osaleja",
+        "ohutu",
+        "kõnnitee"
       ],
       "phrases": [
         "koosolekut pidama",
@@ -4035,14 +4073,19 @@
         "jalutama",
         "proovima"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "lisa",
+        "sergei",
+        "police"
+      ],
+      "idea": "Sunday 14.2. Lisa and her classmates want an outdoor ice rink in the park near their home, because children have nowhere to skate (uisutama) in Lasnamäe. They hold a small peaceful gathering of about twenty pupils at the edge of the park, with slogans (loosung) they painted themselves. Sergei asks whether they needed permission from someone in advance. Lisa reads § 47: everyone has the right to assemble peacefully (kogunema) and hold meetings (koosolekut pidama) without prior permission; the law may restrict this right, in the cases and by the procedure it sets, to ensure national security (riigi julgeolek), public order, morals, traffic safety (liiklusohutus) and the safety of the participants (osavõtja, osaleja), and to stop the spread of an infectious disease. Some pupils step onto the road; a police officer (side character) comes and asks them politely to stay on the pavement (kõnnitee) for traffic safety (liiklus, ohutu), and says that peaceful gathering is their right. Use vastav olema naturally (for example: the officer says their gathering is as it should be, vastav seadusele). Mention, without any legal claim, that the President's office in Kadriorg is far away and the pupils are writing to the city, not to the Vabariigi President, and that Lisa wears a small badge (märk) with a skate on it. Do not mention notification duties, the Public Order Act or any other law than § 47, and do not say whether the city will build the rink. Return § 38 (art is free: the slogans and drawings) in a fact or question. Side character in cast, voices per docs/writing-texts.md.",
       "length": [
         200,
         300
       ],
       "grammar": "past tense, clauses with et and kui",
-      "textId": null
+      "textId": "0078"
     },
     {
       "id": "s079",
@@ -4058,16 +4101,23 @@
       "returns": [
         "ps-39"
       ],
-      "newWordCount": 8,
+      "newWordCount": 11,
       "newWords": [
-        "kriminaalvastutus",
-        "suunama",
+        "asutama",
+        "mittetulundusühing",
+        "teenima",
+        "liituma",
+        "mõõk",
         "relv",
-        "mittetulundusühing"
+        "sõjavägi",
+        "suunama",
+        "kriminaalvastutus",
+        "sätestav",
+        "ajalooline"
       ],
       "phrases": [
-        "kuuluma erakonda",
-        "kuuluma liitu"
+        "kuuluma liitu",
+        "kuuluma erakonda"
       ],
       "repeat": [
         "sõltumatu",
@@ -4079,14 +4129,19 @@
         "loss",
         "peatuma"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "tonu",
+        "mikko",
+        "ene"
+      ],
+      "idea": "Side story in Kuressaare, Saaremaa. Mikko (side character), a Finnish citizen who has lived and worked in Kuressaare for years, loves the castle (Kuressaare loss) and its history. Tõnu (side character, id 'tonu'), an Estonian citizen and a retired history teacher, and his wife Ene (side character, id 'ene'), together with Mikko, found (asutama) a non-profit association (mittetulundusühing) of friends of the castle's history: concerts, talks, help for the museum. Tõnu reads § 48(1): everyone has the right to form non-profit associations and unions (õigus koonduda: use it if natural); only Estonian citizens may be members of political parties (kuuluma erakonda). Mikko, a Finnish citizen, may therefore join (liituma) the association and belong to a union (kuuluma liitu), but not to an Estonian party. Mikko proposes a knights' club with real swords (mõõk) and weapons (relv) and military-style training. Ene reads § 48(2): to found associations and unions that possess weapons, are organised in a military manner or practise military exercises, prior permission is required, and the law sets the conditions and procedure for granting it. They decide to keep to history (ajalooline) and music, without weapons. Tõnu also previews § 48(3) and reads it exactly: associations, unions and parties whose aims or activities are directed (suunama) at the violent change of Estonia's constitutional order or otherwise conflict with a law that provides for criminal liability (kriminaalvastutus) are prohibited; Mikko laughs that the castle's friends only want concerts. Do not say who grants the permission, what the association must register or pay, or anything about local elections. Return § 39 (the author's right to his or her creative work: Ene writes a song about the castle) in a fact or question. Side characters in cast: tonu, mikko, ene; voices per docs/writing-texts.md.",
       "length": [
         200,
         300
       ],
       "grammar": "past tense, clauses with et and kui",
-      "textId": null
+      "textId": "0079"
     },
     {
       "id": "s080",
@@ -4102,12 +4157,20 @@
         "ps-47",
         "ps-48"
       ],
-      "newWordCount": 7,
-      "newWords": [],
-      "phrases": [
+      "newWordCount": 8,
+      "newWords": [
         "maa-ala",
-        "kodakondsust vastu võtma",
-        "õigus seaduse kaitsele"
+        "arutelu",
+        "seisukoht",
+        "vaidlema",
+        "nõustuma",
+        "märkus",
+        "ühiskondlik",
+        "põhjendama"
+      ],
+      "phrases": [
+        "õigus seaduse kaitsele",
+        "kodakondsust vastu võtma"
       ],
       "repeat": [
         "demokraatlik",
@@ -4127,14 +4190,22 @@
         "peatuma",
         "saamine"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "olga",
+        "sergei",
+        "lisa",
+        "nikolai",
+        "katja",
+        "maksim"
+      ],
+      "idea": "Summary of § 45-48. Tuesday 16.2 at the Ivanovs' with Nikolai and the Saars. Lisa shows the district newspaper with her drawing (§ 45: everyone may disseminate ideas and opinions by word, print and picture; restrictions only by law, to protect public order, morals, others' rights, health, honour and good name; no censorship). Sergei reads the answer that came from the city to his memorandum (§ 46): the city thanks him and will look at the bus stop (no promise and no date). Lisa tells of the gathering for an ice rink (§ 47: peaceful gathering without prior permission; restrictions by law, among them traffic safety). The family discusses § 48 (arutelu): everyone may form non-profit associations; only Estonian citizens may be members of parties (Sergei and Katja may join an association, but not a party); associations that possess weapons or are militarily organised need prior permission. Use the phrases õigus seaduse kaitsele (§ 13), maa-ala (for example Nikolai: the park is the city's maa-ala; no legal claim) and kodakondsust vastu võtma naturally (for example: Olga, in March she hands in her application, and one day she will accept citizenship; no legal claim). Nikolai practises exam questions. The family does not know the side-story characters of text 79.",
       "length": [
         200,
         300
       ],
       "grammar": "past tense, clauses with et and kui",
-      "textId": null
+      "textId": "0080"
     },
     {
       "id": "s081",
@@ -4150,11 +4221,22 @@
       "returns": [
         "ps-40"
       ],
-      "newWordCount": 10,
+      "newWordCount": 14,
       "newWords": [
         "asjaajamine",
         "diskrimineerima",
-        "ülal"
+        "ülal",
+        "pooldama",
+        "keeld",
+        "žürii",
+        "võitja",
+        "tagajärg",
+        "põhjendus",
+        "lõplik",
+        "peatama",
+        "trahvima",
+        "sätestav",
+        "halvemini"
       ],
       "phrases": [
         "osavõtt hääletamisest",
@@ -4170,14 +4252,19 @@
         "loss",
         "peatuma"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "lisa",
+        "jaan",
+        "sergei"
+      ],
+      "idea": "Thursday 18.2. Lisa's social studies class holds a debate (väitlus) on the question 'May the state ban a political party?'; Lisa's team is against a ban that rests on opinions. Jaan helps her prepare at the Ivanovs' kitchen table. He reads § 48(3): associations, unions and parties whose aims or activities are directed at the violent change of Estonia's constitutional order (põhiseaduslik kord) or otherwise conflict with a law that provides for criminal liability are prohibited (keeld); and § 48(4): only a court may terminate or suspend the activity of an association, union or party, or fine it, for an offence. Not the Government, not the Riigikogu, not the police: only a court. Jaan adds § 12(1): no one may be discriminated against (diskrimineerima) because of political or other beliefs, so opinions alone are no ground. Sergei asks about Jaan's own party; Jaan says only that he belongs to one (no name, no programme). Use asjaajamine (for example: Jaan's assistant handles the paperwork, asjaajamine, of his office), ülal (for example: as said above, nagu ülal öeldud, in Lisa's notes), osavõtt hääletamisest (for example: Lisa, at 16, takes part in voting only in local elections; she will get the vote for the Riigikogu at 18), riigivõim and kõrgeim riigivõim (the people hold the supreme power, § 1). The next day Lisa's team wins; the jury (žürii) likes their reasons (põhjendus). Name no real party, court case or politician. Return § 40 (no state church; belonging to churches and religious associations is free) in a fact or question.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0081"
     },
     {
       "id": "s082",
@@ -4192,10 +4279,23 @@
       "returns": [
         "ps-41"
       ],
-      "newWordCount": 10,
+      "newWordCount": 15,
       "newWords": [
         "säilitama",
-        "rahvuskuuluvus"
+        "rahvuskuuluvus",
+        "ukrainlane",
+        "eurooplane",
+        "lapsepõlv",
+        "põlvkond",
+        "mälestus",
+        "kommenteerima",
+        "vihkama",
+        "ähvardama",
+        "karistatav",
+        "koolivaheaeg",
+        "veebileht",
+        "haldaja",
+        "vait"
       ],
       "phrases": [
         "pöörduma kohtusse",
@@ -4211,14 +4311,20 @@
         "gümnaasium",
         "peaaegu"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "lisa",
+        "nikolai",
+        "katja",
+        "maksim"
+      ],
+      "idea": "Friday 19.2 at the Saars'. Lisa writes an essay for school: 'Who am I?'. Nikolai remembers (mälu, mäletama) that in his old Soviet passport his nationality was written in a separate line. Katja says she is a Ukrainian (ukrainlane) and a European (eurooplane), with a Ukrainian citizenship; Maksim says he grew up in Kharkiv speaking Russian and Ukrainian, has an Estonian grandfather, and now wants to learn which of these he is; Lisa is an Estonian citizen whose family speaks Russian. Lisa reads § 49: everyone has the right to preserve (säilitama) his or her national identity (rahvuskuuluvus). Citizenship and nationality are different things: Lisa can be an Estonian citizen and keep her family's language and memories (mälestus, lapsepõlv, põlvkond). Then Lisa shows a comment under a video in which a stranger calls for violence against people of another nationality (vihkama, ähvardama, kommenteerima). Nikolai, who practises his exam questions, reads § 12(2): incitement (vägivalda õhutama) of national, racial, religious or political hatred, violence and discrimination is prohibited and punishable by law. Lisa reports the comment to the website. Use pöörduma kohtusse via § 15(1) (everyone whose rights and freedoms are violated may go to court; for example Maksim: if his rights are violated, he may go to court) and kandja (for example: the people are the bearer, kandja, of supreme power, § 1; or another natural use). Nothing about Maksim's or Katja's citizenship cases, no names of real websites, and no opinions on current politics or the war. Return § 41 in a fact or question.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0082"
     },
     {
       "id": "s083",
@@ -4233,10 +4339,19 @@
       "returns": [
         "ps-42"
       ],
-      "newWordCount": 10,
+      "newWordCount": 11,
       "newWords": [
         "kultuurautonoomia",
-        "rahvuskultuur"
+        "rahvuskultuur",
+        "rahvatants",
+        "tantsija",
+        "esineja",
+        "pealtvaataja",
+        "kostüüm",
+        "meloodia",
+        "korraldaja",
+        "üritus",
+        "omavalitsusasutus"
       ],
       "phrases": [
         "rahvahääletust korraldama",
@@ -4252,14 +4367,20 @@
         "gümnaasium",
         "peaaegu"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "katja",
+        "maksim",
+        "lisa",
+        "organiser"
+      ],
+      "idea": "Saturday 20.2. Katja and Maksim take Lisa to a Ukrainian cultural evening in a community hall in Tallinn (no real organisation): a choir, folk dancers (rahvatants, tantsija) in costumes, old melodies; Katja has baked cakes for the break. The organiser, Halyna (side character, id 'organiser'), a teacher at a Ukrainian Sunday school, explains that the evening keeps their national culture (rahvuskultuur) alive. Lisa reads § 50: national minorities have the right to establish self-governing agencies in the interests of their national culture, on the conditions and by the procedure set by the National Minorities Cultural Autonomy Act (vähemusrahvuste kultuurautonoomia seadus; use the phrase vähemusrahvuste kultuurautonoomia and the word kultuurautonoomia). Halyna says the conditions of that law decide who may form such a body; the story does not say which groups have formed one, whether the Ukrainians have, or who counts as a national minority. Recall § 49 (everyone may preserve his or her national identity). Use rahvahääletust korraldama as a joke (for example: the dancers cannot choose the last dance, so Halyna organises a 'referendum' among the audience) and demokraatlik vabariik naturally. Lisa joins the last dance. Return § 42 in a fact or question. Side character in cast, voices per docs/writing-texts.md.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0083"
     },
     {
       "id": "s084",
@@ -4274,10 +4395,22 @@
       "returns": [
         "ps-43"
       ],
-      "newWordCount": 10,
+      "newWordCount": 14,
       "newWords": [
         "paikkond",
-        "püsielanik"
+        "püsielanik",
+        "keeleoskus",
+        "sõnaraamat",
+        "tõlkija",
+        "kirjavahetus",
+        "vähemus",
+        "kodulinn",
+        "õping",
+        "ametlikult",
+        "üldtunnustatud",
+        "eesti-vene",
+        "seitsmekümneselt",
+        "harjutamine"
       ],
       "phrases": [
         "rahvusvaheline õigus",
@@ -4293,14 +4426,19 @@
         "gümnaasium",
         "peaaegu"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "artjom",
+        "valentina",
+        "official"
+      ],
+      "idea": "Side story in Narva. Artjom (side character, id 'artjom'), a law student in Tartu, comes home to Narva (kodulinn) for the weekend. His grandmother Valentina (side character, id 'valentina') learns Estonian at 70 and keeps a dictionary (sõnaraamat) by the window that faces the castle and the river. She has written a letter to the town government about the broken door of her stairwell and wants to know in which language she may write and get the answer. Artjom reads § 51: (1) everyone has the right to address state agencies, local governments and their officials in Estonian and to receive answers in Estonian; (2) in localities (paikkond) where at least half of the permanent residents (püsielanik) belong to a national minority, everyone has the right to receive answers from state agencies, local governments and their officials also in the language of that national minority. Valentina asks whether Narva is such a locality; Artjom says the condition is in § 51(2) and he does not know how it is applied, so the story does not say whether Narva or any real place meets it. Valentina decides to write in Estonian herself, with her dictionary, for practice; an official, härra Mets (side character, id 'official'), phones her and answers in Estonian and slowly. Artjom studies international law (use the phrase rahvusvaheline õigus with § 3(1): the generally recognised principles and norms of international law are an inseparable part of Estonia's legal system) and the phrase õigus elule (§ 16: everyone has the right to life) in his exam notes. Return § 43 (the secrecy of correspondence, kirjavahetus) in a fact or question. No opinions on language policy. Side characters in cast, voices per docs/writing-texts.md.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0084"
     },
     {
       "id": "s085",
@@ -4316,8 +4454,18 @@
         "ps-50",
         "ps-51"
       ],
-      "newWordCount": 8,
-      "newWords": [],
+      "newWordCount": 9,
+      "newWords": [
+        "kokkuvõte",
+        "mainima",
+        "ülevaade",
+        "selgitus",
+        "arusaam",
+        "täpsustama",
+        "esiteks",
+        "teiseks",
+        "selgem"
+      ],
       "phrases": [
         "riigi abi",
         "õigus koonduda"
@@ -4340,14 +4488,23 @@
         "sünd",
         "kohaldama"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "olga",
+        "sergei",
+        "lisa",
+        "nikolai",
+        "katja",
+        "maksim",
+        "neighbour-mari"
+      ],
+      "idea": "Summary of § 48-51. Sunday 21.2, a snowy afternoon at the Ivanovs' with Nikolai, the Saars and Mari. Lisa makes a short overview (ülevaade, kokkuvõte) for her class. They recall § 48 (Lisa's debate: only a court may terminate or suspend the activity of an association, union or party, or fine it; prohibited are those whose aims or activities are directed at the violent change of the constitutional order or otherwise conflict with a law that provides for criminal liability), § 49 (everyone may preserve his or her national identity: Lisa's essay, Katja and Maksim), § 50 (the Ukrainian evening; cultural autonomy by the conditions of its own law) and § 51 (everyone may address agencies in Estonian and get answers in Estonian; answers also in a minority language where at least half the permanent residents belong to that minority). Use õigus koonduda (§ 48) and riigi abi (§ 28(2): an Estonian citizen has the right to state assistance in old age, incapacity for work, loss of a provider and need; unless the law provides otherwise, equally for foreigners and stateless persons in Estonia: Nikolai, a stateless pensioner, asks about it) naturally. Nikolai practises exam questions. The family does not know the side-story characters of text 84.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0085"
     },
     {
       "id": "s086",
@@ -4362,10 +4519,22 @@
       "returns": [
         "ps-44"
       ],
-      "newWordCount": 10,
+      "newWordCount": 14,
       "newWords": [
+        "teavitama",
+        "blankett",
+        "linnaosa",
+        "sisemine",
+        "võõrsõna",
+        "sõnastik",
+        "teave",
         "asjaajamiskeel",
-        "sisemine"
+        "tõlk",
+        "kantselei",
+        "sotsiaalkindlustusamet",
+        "bankett",
+        "trükkima",
+        "enamik"
       ],
       "phrases": [
         "seaduse ees",
@@ -4381,14 +4550,19 @@
         "igaühel on õigus",
         "peab olema"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "nikolai",
+        "lisa",
+        "olga"
+      ],
+      "idea": "Monday 22.2. Nikolai gets a letter from the Social Insurance Board (Sotsiaalkindlustusamet) that informs (teavitama) him about his pension: it is in Estonian, with a form (blankett) to fill in. For the first time he understands almost all of it without help, with his own dictionary (sõnastik) and a few foreign words (võõrsõna). Lisa reads § 52: (1) the official language (asjaajamiskeel) of state agencies and local governments is Estonian; (2) in localities where the language of the majority of the inhabitants is not Estonian, local governments may use the language of the majority of the permanent residents of that locality as an internal (sisemine) working language, to the extent and by the procedure set by law; (3) the use of foreign languages, including the languages of national minorities, in state agencies and in court and pre-trial proceedings is set by law. Nikolai remembers a friend who had an interpreter (tõlk) in court long ago; Olga says § 52(3) leaves that to the law (name no rule). Use seaduse ees (§ 12(1): all are equal before the law) and võib olla naturally; the city district (linnaosa) office is mentioned only as a place, with no claims about its language. Mari's office (kantselei) may come up as a place. Do not state what the letter decides or any pension rule. Return § 44 in a fact or question.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0086"
     },
     {
       "id": "s087",
@@ -4403,11 +4577,20 @@
       "returns": [
         "ps-44"
       ],
-      "newWordCount": 10,
+      "newWordCount": 12,
       "newWords": [
+        "rehv",
+        "prügi",
+        "mürgine",
+        "kahjulik",
+        "metsloom",
+        "säästma",
         "hüvitama",
         "keskkond",
-        "säästma"
+        "puhastama",
+        "keskkonnasõbralik",
+        "omavalitsusasutus",
+        "karjuma"
       ],
       "phrases": [
         "kahju hüvitama",
@@ -4423,14 +4606,20 @@
         "käesolev",
         "seisund"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "nikolai",
+        "sergei",
+        "lisa",
+        "youth"
+      ],
+      "idea": "Tuesday 23.2. Sergei drives Nikolai to his summer cottage at the garden plots outside Tallinn (text 57) to check the roof after the snow; Lisa comes along. At the forest edge they find old tyres (rehv), cans of oil and rubbish (prügi) in the snow, harmful (kahjulik) and poisonous (mürgine) for the forest and its wild animals (metsloom). Fresh car tracks lead to a neighbour's plot. The neighbour's son, a young man (side character, id 'youth'), admits he left them there because the waste station was closed. Lisa reads § 53: everyone is obliged to preserve (säästma) the human and natural environment (elu- ja looduskeskkond, keskkond) and to compensate for the damage (kahju hüvitama) he or she has caused to the environment; the procedure for compensation is set by law. Nikolai adds § 5: Estonia's natural resources are national wealth (rahvuslik rikkus) and must be used sparingly. The young man loads everything back into his car and promises to take it to the waste station and clean up (puhastama) the place; Sergei helps. Use õigus luua (for example: everyone has the right to create a cleaner life, or § 50's right of minorities to create self-governing agencies; no new legal claims) naturally. Do not name an agency, a fine or a sum, and do not say what the law sets about the procedure. Return § 44 in a fact or question. Side character in cast, voices per docs/writing-texts.md.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0087"
     },
     {
       "id": "s088",
@@ -4445,14 +4634,28 @@
       "returns": [
         "ps-45"
       ],
-      "newWordCount": 10,
+      "newWordCount": 16,
       "newWords": [
+        "iseseisvuspäev",
+        "riigipüha",
+        "päikesetõus",
+        "torn",
+        "pidulikult",
+        "sõjaline",
         "hääleõigus",
-        "karistatav"
+        "karistatav",
+        "õnnitlus",
+        "ilutulestik",
+        "hümn",
+        "poliitiline",
+        "diskrimineerimine",
+        "õhutamine",
+        "teistsugune",
+        "korraline"
       ],
       "phrases": [
-        "hääleõigust saama",
-        "iseseisvust kaitsma"
+        "iseseisvust kaitsma",
+        "hääleõigust saama"
       ],
       "repeat": [
         "riiklik",
@@ -4464,14 +4667,20 @@
         "peatükk",
         "asjaolu"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "olga",
+        "lisa",
+        "sergei",
+        "nikolai"
+      ],
+      "idea": "Wednesday 24.2.2027, Independence Day (iseseisvuspäev, the 109th anniversary of the Republic of Estonia, declared on 24.2.1918; a national holiday, riigipüha). At sunrise (päikesetõus) the family stands on Toompea and watches the blue-black-white flag go up on the tower (torn) of Pikk Hermann; the national anthem is sung. On TV they see the parade of the Defence Forces (sõjaline; do not say where it takes place); in the evening there are fireworks (ilutulestik). Lisa reads § 54: (1) the duty of an Estonian citizen is to be loyal to the constitutional order and to defend Estonia's independence (iseseisvust kaitsma); (2) if no other means are available, every Estonian citizen has the right to self-initiated resistance against the violent change of the constitutional order. Olga: this will be her duty too; she remembers the oath on her application (text 71). Sergei, stateless: § 54 speaks of citizens; for him § 55 comes in a later text (do not quote § 55 here). Lisa will get the right to vote (hääleõigus, hääleõigust saama) for the Riigikogu at 18 (§ 57(1): an Estonian citizen who has reached 18 has the right to vote). Use karistatav naturally with § 12(2) (incitement of hatred, violence and discrimination is prohibited and punishable by law) or another § that states it, and riigikeel (§ 6). Give no numbers for the parade and name no speaker; offices only. Return § 45 in a fact or question.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0088"
     },
     {
       "id": "s089",
@@ -4486,10 +4695,20 @@
       "returns": [
         "ps-46"
       ],
-      "newWordCount": 10,
+      "newWordCount": 12,
       "newWords": [
+        "kuritegevus",
         "kohtuaste",
-        "rikkuma"
+        "süüdistus",
+        "vargus",
+        "tunnistaja",
+        "ohver",
+        "ekspert",
+        "tegelikult",
+        "selguma",
+        "rikkuma",
+        "halduskohus",
+        "aste"
       ],
       "phrases": [
         "esimene kohtuaste",
@@ -4505,14 +4724,19 @@
         "välistama",
         "varaline"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "judge",
+        "students",
+        "lucia"
+      ],
+      "idea": "Side story in Tallinn. Judge Lepp (the same side character as in texts 17 and 43, id 'judge', voice albert) shows a group of foreign students from an Estonian language course around a county court. Among them is Lucía (side character, id 'lucia'), a Spanish exchange student. The judge explains § 149(1): county and city courts and administrative courts are courts of first instance (esimene kohtuaste, kohtuaste). In a hearing they watch, a foreign tourist is accused (süüdistus) of a theft (vargus) in a shop; a witness (tunnistaja) speaks; the shop is the victim (ohver); an expert (ekspert) has looked at the camera recording. Keep the outcome open: the judge will announce the decision later, and Lucía learns that what really happened (tegelikult) must turn out (selguma) in court. In the break Lucía asks whether Estonian laws apply to her, a foreigner. The judge reads § 55: citizens of other states and stateless persons who are in Estonia are obliged to observe Estonia's constitutional order. He adds § 12(2) with the phrase seadusega keelatud ja karistatav. Use rikkuma naturally (for example: who violates the law). The students ask how to send the court a proposal; the judge mentions § 46 (everyone may address state agencies with memoranda and applications). Do not state jurisdiction rules, sentences, procedure or any rule beyond the cited §. Side characters in cast (the group, id 'students', may speak with one voice); voices per docs/writing-texts.md.",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0089"
     },
     {
       "id": "s090",
@@ -4528,8 +4752,21 @@
         "ps-54",
         "ps-55"
       ],
-      "newWordCount": 8,
-      "newWords": [],
+      "newWordCount": 12,
+      "newWords": [
+        "kortermaja",
+        "kvartal",
+        "remontima",
+        "eelarve",
+        "tagasihoidlik",
+        "kokkulepe",
+        "üürnik",
+        "osalemine",
+        "ajutine",
+        "hääletama",
+        "vaidlus",
+        "asutus"
+      ],
       "phrases": [
         "seaduse järgi",
         "õigus riigi kaitsele"
@@ -4552,14 +4789,24 @@
         "usuline",
         "korteriühistu"
       ],
-      "characters": [],
-      "idea": "",
+      "characters": [
+        "narrator",
+        "olga",
+        "sergei",
+        "lisa",
+        "nikolai",
+        "katja",
+        "maksim",
+        "neighbour-mari",
+        "jaan"
+      ],
+      "idea": "Summary of § 52-55 and the end of stage 1. Saturday 27.2: the meeting of the apartment association (korteriühistu) of the Ivanovs' building (kortermaja) in the stairwell hall; the building wants to repair (remontima) the roof, and the budget (eelarve) is modest (tagasihoidlik). Every owner votes; Katja and Maksim, who rent (üürnik), only listen; Nikolai comes as a guest. Afterwards at the Ivanovs' they recall § 52 (the official language of state agencies and local governments is Estonian: Nikolai's letter), § 53 (the tyres in the forest: everyone must preserve the environment and compensate for damage caused to it), § 54 (Independence Day: a citizen's duty to be loyal to the constitutional order and defend independence) and § 55 (citizens of other states and stateless persons in Estonia must observe the constitutional order: Sergei, Nikolai and Katja; Sergei says that this is also his promise without an oath). Use the phrases seaduse järgi and õigus riigi kaitsele (§ 13(1): everyone has the right to the protection of the state and the law) naturally. Stage 1 closes: Olga's PPA appointment is in March (text 71), and Maksim has booked a time at the PPA to apply for his first Estonian passport (no date, no promise of the result, nothing about his Ukrainian citizenship). Sergei says the city has put up a temporary shelter at the bus stop near Lisa's school (text 77). Nikolai practises exam questions. The family does not know the side-story characters of text 89. Tag the text 932 SE (Maksim's case).",
       "length": [
         300,
         400
       ],
       "grammar": "impersonal passive -takse/-ti, peab, võib",
-      "textId": null
+      "textId": "0090"
     },
     {
       "id": "s091",
@@ -4587,16 +4834,16 @@
         "kodakondsuse saamine"
       ],
       "repeat": [
-        "riiklik korraldus",
-        "võim",
+        "kõrgeim",
+        "seadust avaldama",
         "joonistama",
-        "vanus",
-        "võrdne",
-        "saamine",
-        "elanik",
-        "võitma",
-        "reegel",
-        "keelama"
+        "ekraan",
+        "kohalik",
+        "vangla",
+        "seadusandlik",
+        "loss",
+        "peatuma",
+        "vähemalt"
       ],
       "characters": [],
       "idea": "",
@@ -4623,23 +4870,23 @@
       "newWordCount": 10,
       "newWords": [
         "vabastamine",
-        "kättesaadavus"
+        "lojaalsus"
       ],
       "phrases": [
         "kodakondsusest vabastamine",
         "omandama kodakondsust"
       ],
       "repeat": [
-        "põhiseadus",
-        "Vabariigi President",
-        "lipp",
-        "liit",
-        "igaühe õigus",
-        "kohaldama",
-        "elamisluba",
-        "noorus",
-        "käik",
-        "keelatud"
+        "iseseisev",
+        "seadust avaldama",
+        "joonistama",
+        "ekraan",
+        "kohalik",
+        "karistust kandma",
+        "täidesaatev",
+        "gümnaasium",
+        "peaaegu",
+        "vähemalt"
       ],
       "characters": [],
       "idea": "",
@@ -4671,24 +4918,23 @@
         "minister",
         "tähtaeg",
         "esindaja",
-        "loobumine",
-        "sõjavägi"
+        "loobumine"
       ],
       "phrases": [
         "kodakondsuse taastamine",
         "kodakondsusest loobumine"
       ],
       "repeat": [
-        "alus",
-        "kordama",
-        "märk",
-        "kingitus",
-        "kuuluma",
-        "veendumus",
-        "püsivalt",
-        "välisriik",
-        "ei ole öeldud",
-        "vihkamine"
+        "põhiseadus",
+        "võim",
+        "lipp",
+        "kuulus",
+        "kohalik",
+        "karistust kandma",
+        "täidesaatev",
+        "tasku",
+        "peaaegu",
+        "tegevus"
       ],
       "characters": [],
       "idea": "",
@@ -4716,23 +4962,23 @@
       "newWordCount": 10,
       "newWords": [
         "piiramine",
-        "lapsendatud"
+        "läbiotsimine"
       ],
       "phrases": [
-        "lapsendatud laps",
-        "ära hoidma"
+        "lojaalne olema",
+        "õigus hääletada"
       ],
       "repeat": [
-        "teataja",
-        "tähtis",
-        "seaduses sätestama",
-        "kohalik",
-        "seadusandlik",
-        "vähemalt",
-        "püsiv",
-        "loetlema",
-        "kooskõlas olema",
-        "asjaolude tõttu"
+        "sõltumatu",
+        "Vabariigi President",
+        "lipp",
+        "kuulus",
+        "piirama",
+        "vabadus",
+        "riigipea",
+        "tasku",
+        "peaaegu",
+        "ekskursioon"
       ],
       "characters": [],
       "idea": "",
@@ -4762,26 +5008,26 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "lojaalne olema",
-        "üks ja sama"
+        "maa-ala",
+        "ära hoidma"
       ],
       "repeat": [
-        "avaldama",
-        "kohus",
-        "kiitma",
-        "riigilipp",
-        "poolt",
+        "demokraatlik",
+        "teataja",
+        "tähtis",
+        "ajaleht",
+        "mälu",
+        "liit",
+        "kingitus",
         "hääletamine",
-        "keegi",
-        "tasku",
-        "kedagi ei tohi",
-        "sõltumatu olema",
-        "järgima põhiseaduslikku korda",
-        "keeruline",
-        "male",
-        "palat",
-        "vägivald",
-        "trepikoda"
+        "vabadus",
+        "igaühe õigus",
+        "loss",
+        "gümnaasium",
+        "peatuma",
+        "kohaldama",
+        "veendumus",
+        "saal"
       ],
       "characters": [],
       "idea": "",
@@ -4808,23 +5054,23 @@
       "newWordCount": 10,
       "newWords": [
         "üksus",
-        "lojaalsus"
+        "maakohus"
       ],
       "phrases": [
         "kodakondsuse seadus",
         "Vabariigi Valitsuse määrus"
       ],
       "repeat": [
-        "põhimõte",
-        "eksam",
-        "teostama",
-        "Eesti kodanik",
-        "täidesaatev",
-        "tegevus",
-        "sissetulek",
-        "võrdselt",
-        "piirang",
-        "kelleltki ei tohi"
+        "riigivõim",
+        "Vabariigi President",
+        "märk",
+        "uhke",
+        "karistus",
+        "kohustus",
+        "riigipea",
+        "tasku",
+        "sünd",
+        "ekskursioon"
       ],
       "characters": [],
       "idea": "",
@@ -4856,19 +5102,19 @@
       ],
       "phrases": [
         "loobuma kodakondsusest",
-        "ülal pidama"
+        "üks ja sama"
       ],
       "repeat": [
-        "rahvusvaheline",
-        "mäletama",
-        "hääleõiguslik",
-        "kandma",
-        "riigipea",
-        "kooskõla",
-        "põhiseaduslik",
-        "juriidiline",
-        "moonutama",
-        "koosolek"
+        "kandja",
+        "kordama",
+        "märk",
+        "uhke",
+        "karistus",
+        "üldine",
+        "jalutama",
+        "proovima",
+        "saamine",
+        "ekskursioon"
       ],
       "characters": [],
       "idea": "",
@@ -4902,16 +5148,16 @@
         "kodakondsuse andmine"
       ],
       "repeat": [
-        "õigus",
-        "naaber",
-        "kodanik",
-        "piirama",
+        "demokraatlik vabariik",
+        "kordama",
+        "seaduses sätestama",
+        "liige",
+        "süüdi",
+        "üldine",
         "jalutama",
-        "ekskursioon",
-        "Eesti Vabariigi põhiseadus",
-        "lõige",
-        "gripp",
-        "suitsetama"
+        "proovima",
+        "kohaldama",
+        "saal"
       ],
       "characters": [],
       "idea": "",
@@ -4946,16 +5192,16 @@
         "legaalne püsiv sissetulek"
       ],
       "repeat": [
-        "seadust avaldama",
-        "loodusvara",
-        "valimine",
-        "karistus",
-        "loss",
-        "saal",
-        "ustav",
-        "kogukond",
-        "ohtlik",
-        "tutvustama"
+        "demokraatlik vabariik",
+        "tähtis",
+        "seaduses sätestama",
+        "vanus",
+        "hääletamine",
+        "üldine",
+        "jalutama",
+        "proovima",
+        "kohaldama",
+        "saal"
       ],
       "characters": [],
       "idea": "",
@@ -4984,26 +5230,26 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "õiguste piiramine",
-        "üldistes huvides olema"
+        "omavalitsuse asutus",
+        "ülal pidama"
       ],
       "repeat": [
-        "Riigikogu",
-        "tasakaalustatus",
-        "ajaleht",
-        "riigivapp",
-        "liige",
+        "seadus",
+        "teataja",
+        "mäletama",
+        "eesti keel",
+        "mälu",
+        "liit",
+        "kingitus",
         "vangla",
-        "üldine",
-        "proovima",
-        "vaikne",
-        "pikaajaline",
-        "mäng",
-        "kontrollima",
-        "paragrahv",
-        "kellegi huvides olema",
-        "õhutama",
-        "riigivõimu kandja"
+        "võrdne",
+        "kuuluma",
+        "loss",
+        "gümnaasium",
+        "peatuma",
+        "veendumus",
+        "vähemalt",
+        "vaikne"
       ],
       "characters": [],
       "idea": "",
@@ -5042,16 +5288,16 @@
         "püsiv sissetulek"
       ],
       "repeat": [
-        "president",
-        "loodusressurss",
-        "rahvahääletus",
-        "süüdi",
-        "Eesti Vabariik",
-        "otsus",
-        "kohustama",
-        "arvamust avaldama",
-        "õiguskantsler",
-        "ühine"
+        "riik",
+        "tähtis",
+        "teostama",
+        "liit",
+        "igaühe õigus",
+        "saamine",
+        "põhiseaduslik",
+        "juriidiline",
+        "moonutama",
+        "koosolek"
       ],
       "characters": [],
       "idea": "",
@@ -5082,20 +5328,20 @@
         "selgitama"
       ],
       "phrases": [
-        "registreeritud elukoht",
+        "õiguste piiramine",
         "välja selgitama"
       ],
       "repeat": [
-        "lahkuma",
-        "pettus",
-        "kohtueelne",
-        "uurima",
-        "lahkuma riigist",
-        "kohtueelne menetlus",
-        "süüdi mõistma",
-        "välisriigile välja andma",
-        "õppeasutus",
-        "vähemusrahvus"
+        "lahutamatu",
+        "eksam",
+        "hääleõiguslik",
+        "kingitus",
+        "kuuluma",
+        "kohaldama",
+        "Eesti Vabariigi põhiseadus",
+        "lõige",
+        "gripp",
+        "suitsetama"
       ],
       "characters": [],
       "idea": "",
@@ -5125,19 +5371,20 @@
         "hüvitis"
       ],
       "phrases": [
-        "seaduse alusel makstavad toetused"
+        "registreeritud elukoht",
+        "üldistes huvides olema"
       ],
       "repeat": [
-        "vastav",
-        "takistama",
-        "välisleping",
-        "ettenähtud",
-        "väljaandmine",
-        "vaidlustama",
-        "välja saatma",
-        "Vabariigi Valitsus",
-        "õpetus",
-        "otsustav sõna"
+        "riiklik",
+        "mäletama",
+        "kodanik",
+        "kohalik",
+        "seadusandlik",
+        "veendumus",
+        "ustav",
+        "kogukond",
+        "ohtlik",
+        "tutvustama"
       ],
       "characters": [],
       "idea": "",
@@ -5164,22 +5411,23 @@
       "newWordCount": 10,
       "newWords": [
         "aegumatu",
-        "läbiotsimine"
+        "meelevaldne"
       ],
       "phrases": [
-        "seadusandlik riigivõim"
+        "seaduse alusel makstavad toetused",
+        "üldtunnustatud põhimõte"
       ],
       "repeat": [
-        "lahtine",
-        "erakool",
-        "õppimine",
-        "kooliealine",
-        "ulatus",
-        "kohustuslik",
-        "üldhariduskool",
-        "õppemaks",
-        "otsustav",
-        "eestikeelne õpetus"
+        "korraldus",
+        "naaber",
+        "valimine",
+        "Eesti kodanik",
+        "täidesaatev",
+        "vähemalt",
+        "kohustama",
+        "arvamust avaldama",
+        "õiguskantsler",
+        "ühine"
       ],
       "characters": [],
       "idea": "",
@@ -5207,25 +5455,25 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "sisemine asjaajamine"
+        "seadusandlik riigivõim"
       ],
       "repeat": [
-        "andmine",
-        "ümbrik",
-        "hariduse andmine",
-        "riigi järelevalve all olema",
-        "autonoomne",
-        "tulevane",
-        "loeng",
-        "võimude lahususe ja tasakaalustatuse põhimõte",
-        "lahusus ja tasakaalustatus",
-        "usuühing",
-        "üksinda",
-        "eraviisiliselt",
-        "õiguslikule vastutusele võtma",
-        "lojaalne olema",
-        "üks ja sama",
-        "üksus"
+        "sätestama",
+        "valitsus",
+        "patsient",
+        "riigivärv",
+        "poolt",
+        "igaüks",
+        "keegi",
+        "sünd",
+        "kedagi ei tohi",
+        "püsivalt",
+        "kontrollima",
+        "välisriik",
+        "ei ole öeldud",
+        "õhutama",
+        "vihkamine",
+        "ettevaatlikult"
       ],
       "characters": [],
       "idea": "",
@@ -5260,16 +5508,16 @@
         "tingimused ning kord"
       ],
       "repeat": [
-        "ülikool",
-        "teadus",
-        "teadusasutus",
-        "õppejõud",
-        "võimude lahusus",
-        "võõrandamatu õigus",
-        "riigikirik",
-        "kahjustama",
-        "üksus",
-        "lojaalsus"
+        "riiklik korraldus",
+        "loodusvara",
+        "rahvahääletus",
+        "kandma",
+        "riigipea",
+        "tegevus",
+        "järgima",
+        "igaühel on õigus",
+        "olemus",
+        "korteriühistu"
       ],
       "characters": [],
       "idea": "",
@@ -5307,16 +5555,16 @@
         "vastavalt põhiseadusele"
       ],
       "repeat": [
-        "võõrandamatu",
-        "looming",
-        "pagariäri",
-        "pildistama",
-        "varastama",
-        "südametunnistus",
-        "ametlik",
-        "võrdne olema",
-        "loobuma",
-        "kodakondsustunnistus"
+        "põhiseadus",
+        "loodusressurss",
+        "otsustama",
+        "piirama",
+        "jalutama",
+        "kooskõla",
+        "vägivaldne",
+        "käesolev",
+        "palat",
+        "trepikoda"
       ],
       "characters": [],
       "idea": "",
@@ -5343,23 +5591,23 @@
       "newWordCount": 10,
       "newWords": [
         "teene",
-        "maakohus"
+        "menetlema"
       ],
       "phrases": [
         "eriline teene",
         "kohaldamata jätma"
       ],
       "repeat": [
-        "palvetama",
-        "küünal",
-        "kardin",
-        "operatsioon",
-        "kaplan",
-        "mõttevabadus",
-        "usutalitus",
-        "truuks jääma",
-        "valitsusasutus",
-        "kirjalik"
+        "alus",
+        "rahvuslik",
+        "kõrgeim riigivõim",
+        "karistus",
+        "loss",
+        "ekskursioon",
+        "muutmine",
+        "peatükk",
+        "kellegi huvides olema",
+        "riigivõimu kandja"
       ],
       "characters": [],
       "idea": "",
@@ -5393,16 +5641,16 @@
         "vabastama kodakondsusest"
       ],
       "repeat": [
-        "garaaž",
-        "maalima",
-        "värviline",
-        "truu",
-        "õiguslik",
-        "vastutus",
-        "salaja",
-        "veendumuste pärast",
-        "alaline",
-        "legaalne"
+        "teataja",
+        "rikkus",
+        "mälu",
+        "süüdi",
+        "Eesti Vabariik",
+        "saal",
+        "vastupanu",
+        "välistama",
+        "peab olema",
+        "tervise kaitse"
       ],
       "characters": [],
       "idea": "",
@@ -5433,22 +5681,22 @@
         "kodakondsuse saamine eriliste teenete eest"
       ],
       "repeat": [
-        "osavõtt",
-        "kinnipidamiskoht",
-        "sõlmima",
-        "meenutama",
-        "võrdõiguslik olema",
-        "omaalgatuslik vastupanu",
-        "käsitsi",
-        "vande andmine",
-        "põhiseaduse järgi",
-        "kuritegu tõkestama",
-        "õiguste piiramine",
-        "üldistes huvides olema",
-        "tulu",
-        "toetus",
-        "elatis",
-        "makstav"
+        "avaldama",
+        "kohus",
+        "kiitma",
+        "riigilipp",
+        "liige",
+        "vabadus",
+        "üldine",
+        "isik",
+        "vaikne",
+        "püsiv",
+        "võitma",
+        "loetlema",
+        "kooskõlas olema",
+        "keelama",
+        "asjaolude tõttu",
+        "omandamine"
       ],
       "characters": [],
       "idea": "",
@@ -5475,23 +5723,23 @@
       "newWordCount": 10,
       "newWords": [
         "haldusjaotus",
-        "meelevaldne"
+        "moodus"
       ],
       "phrases": [
         "pikaajalise elaniku elamisluba",
         "püsivalt elama"
       ],
       "repeat": [
-        "talletama",
-        "parandus",
-        "aeglaselt",
-        "isikukood",
-        "broneerima",
-        "vaba tahte vastaselt",
-        "välisriigi kodanik",
-        "tulu",
-        "toetus",
-        "elatis"
+        "põhimõte",
+        "säästlikult",
+        "ekraan",
+        "mõistma",
+        "gümnaasium",
+        "otsus",
+        "tõotama",
+        "inimväärikus",
+        "seisund",
+        "üldine õigus"
       ],
       "characters": [],
       "idea": "",
@@ -5518,22 +5766,22 @@
       "newWordCount": 10,
       "newWords": [
         "jagamatu",
-        "menetlema"
+        "omandiõigus"
       ],
       "phrases": [
-        "säästlikult kasutama"
+        "omandiõiguse seadus"
       ],
       "repeat": [
-        "telegraaf",
-        "üldkasutatav",
-        "uudishimulik",
-        "telegramm",
-        "edastatav",
-        "põhiseaduses pole öeldud",
-        "koostama",
-        "keeleseadus",
-        "selgitama",
-        "registreeritud elukoht"
+        "rahvusvaheline",
+        "hoidma",
+        "kuulus",
+        "hääletamine",
+        "tasku",
+        "juus",
+        "järgima põhiseaduslikku korda",
+        "male",
+        "asjaolu",
+        "omavoli"
       ],
       "characters": [],
       "idea": "",
@@ -5560,23 +5808,23 @@
       "newWordCount": 10,
       "newWords": [
         "piiratud",
-        "moodus"
+        "parlament"
       ],
       "phrases": [
         "piiratud olema",
         "ära võtma"
       ],
       "repeat": [
-        "nõue",
-        "asutusesisene",
-        "levitatav",
-        "eranditult",
-        "pädev riigiorgan",
-        "välja andma",
-        "kinnitama",
-        "hüvitis",
-        "seaduse alusel makstavad toetused",
-        "aegumatu"
+        "õigus",
+        "rahvuslik rikkus",
+        "naeratama",
+        "vangla",
+        "proovima",
+        "sõltumatu olema",
+        "mäng",
+        "paragrahv",
+        "varaline",
+        "ametnik"
       ],
       "characters": [],
       "idea": "",
@@ -5604,22 +5852,22 @@
       "newWordCount": 10,
       "newWords": [
         "tervik",
-        "omandiõigus"
+        "perekonnaelu"
       ],
       "phrases": [
-        "omandiõiguse seadus"
+        "sisemine asjaajamine"
       ],
       "repeat": [
-        "ühiskonnakiht",
-        "vallavalitsus",
-        "haukuma",
-        "arhiiv",
-        "põlvnemine",
-        "viibiv",
-        "aegumatu",
-        "läbiotsimine",
-        "seadusandlik riigivõim",
-        "sisemine asjaajamine"
+        "seadust avaldama",
+        "riigikeel",
+        "uhke",
+        "karistust kandma",
+        "peatuma",
+        "pikaajaline",
+        "tabel",
+        "reegel",
+        "usuline",
+        "paragrahv"
       ],
       "characters": [],
       "idea": "",
@@ -5648,25 +5896,25 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "südametunnistuse vabadus"
+        "säästlikult kasutama"
       ],
       "repeat": [
-        "vastlapäev",
-        "vastlakukkel",
-        "hernesupp",
-        "lina",
-        "püsivalt Eestis viibima",
-        "kodakondsusest loobumine",
-        "sisemine asjaajamine",
-        "vabastama",
-        "riigieelarve",
-        "läbima",
-        "seadusi täitma",
-        "tingimused ning kord",
-        "koosseis",
-        "pädevus",
-        "seotud",
-        "koordineerima"
+        "Riigikogu",
+        "tasakaalustatus",
+        "ajaleht",
+        "riigivapp",
+        "vanus",
+        "kohustus",
+        "võrdne",
+        "muu",
+        "elanik",
+        "sissetulek",
+        "noorus",
+        "võrdselt",
+        "piirang",
+        "keelatud",
+        "kelleltki ei tohi",
+        "kes otsustab?"
       ],
       "characters": [],
       "idea": "",
@@ -5693,23 +5941,23 @@
       "newWordCount": 10,
       "newWords": [
         "trahv",
-        "parlament"
+        "pereliige"
       ],
       "phrases": [
         "kodakondsuse taastamise otsustamine",
         "vabastatud olema"
       ],
       "repeat": [
-        "tsensuur",
-        "õigusaktide andmine",
-        "seadusega piirama",
-        "mittetulundusühing",
-        "vabastama",
-        "riigieelarve",
-        "läbima",
-        "seadusi täitma",
-        "tingimused ning kord",
-        "koosseis"
+        "president",
+        "haigla",
+        "tunnistama",
+        "kodakondsus",
+        "peaaegu",
+        "elamisluba",
+        "keeruline",
+        "käik",
+        "vägivald",
+        "kirjas"
       ],
       "characters": [],
       "idea": "",
@@ -5736,22 +5984,22 @@
       "newWordCount": 10,
       "newWords": [
         "õhuruum",
-        "perekonnaelu"
+        "piinamine"
       ],
       "phrases": [
-        "sünnilt Eesti kodanik"
+        "südametunnistuse vabadus"
       ],
       "repeat": [
+        "lörts",
+        "bussipeatus",
+        "külmetama",
+        "reisija",
         "märgukiri",
-        "kaitseväe juhataja",
-        "vajalik hulk",
-        "kuuluma erakonda",
-        "koosseis",
-        "pädevus",
-        "seotud",
-        "koordineerima",
-        "põhiõigus",
-        "riigikord"
+        "kirjalikult",
+        "ühistransport",
+        "paigaldama",
+        "vastamine",
+        "ülal"
       ],
       "characters": [],
       "idea": "",
@@ -5778,22 +6026,22 @@
       "newWordCount": 10,
       "newWords": [
         "õigussüsteem",
-        "pereliige"
+        "positsioon"
       ],
       "phrases": [
-        "kuriteos süüdi mõistma"
+        "sünnilt Eesti kodanik"
       ],
       "repeat": [
+        "kogunema",
+        "uisutama",
+        "loosung",
+        "uisk",
+        "eelnev",
+        "rahumeelselt",
         "julgeolek",
-        "koosolekut pidama",
-        "vastav olema",
-        "kuuluma liitu",
-        "teene",
-        "maakohus",
-        "eriline teene",
-        "kohaldamata jätma",
-        "otsustamine",
-        "vabastatud"
+        "liiklus",
+        "osaleja",
+        "ohutu"
       ],
       "characters": [],
       "idea": "",
@@ -5820,23 +6068,23 @@
       "newWordCount": 10,
       "newWords": [
         "ühtne",
-        "piinamine"
+        "prokurör"
       ],
       "phrases": [
-        "kuriteos süüdi olema",
+        "kuriteos süüdi mõistma",
         "Vabariigi Valitsuse korraldus"
       ],
       "repeat": [
-        "kriminaalvastutus",
-        "suunama",
+        "asutama",
+        "mittetulundusühing",
+        "teenima",
+        "liituma",
+        "mõõk",
         "relv",
-        "vägivalda õhutama",
-        "otsustamine",
-        "vabastatud",
-        "kodakondsuse andmise otsustamine",
-        "vabastama kodakondsusest",
-        "kodakondsuse saamine eriliste teenete eest",
-        "haldusjaotus"
+        "sõjavägi",
+        "suunama",
+        "kriminaalvastutus",
+        "sätestav"
       ],
       "characters": [],
       "idea": "",
@@ -5864,26 +6112,26 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "teine kohtuaste",
+        "kuriteos süüdi olema",
         "ühtne riik"
       ],
       "repeat": [
         "maa-ala",
-        "kodakondsust vastu võtma",
+        "arutelu",
+        "seisukoht",
+        "vaidlema",
+        "nõustuma",
+        "märkus",
+        "ühiskondlik",
+        "põhjendama",
         "õigus seaduse kaitsele",
-        "ülal",
-        "põhiseaduslik kord",
-        "välja selgitama",
-        "kodakondsuse saamine eriliste teenete eest",
-        "haldusjaotus",
-        "meelevaldne",
-        "pikaajalise elaniku elamisluba",
-        "püsivalt elama",
-        "jagamatu",
-        "menetlema",
-        "säästlikult kasutama",
-        "piiratud",
-        "moodus"
+        "kodakondsust vastu võtma",
+        "tagajärg",
+        "põhjendus",
+        "peatama",
+        "sätestav",
+        "halvemini",
+        "põhiseaduslik kord"
       ],
       "characters": [],
       "idea": "",
@@ -5919,14 +6167,14 @@
       "repeat": [
         "asjaajamine",
         "diskrimineerima",
-        "osavõtt hääletamisest",
-        "vähemusrahvuste kultuurautonoomia",
-        "haldusjaotus",
-        "meelevaldne",
-        "pikaajalise elaniku elamisluba",
-        "püsivalt elama",
-        "jagamatu",
-        "menetlema"
+        "ülal",
+        "pooldama",
+        "keeld",
+        "žürii",
+        "võitja",
+        "lõplik",
+        "trahvima",
+        "osavõtt hääletamisest"
       ],
       "characters": [],
       "idea": "",
@@ -5955,22 +6203,22 @@
       "newWordCount": 10,
       "newWords": [
         "üldsäte",
-        "positsioon"
+        "rahumeelne"
       ],
       "phrases": [
-        "tsensuuri läbima"
+        "teine kohtuaste"
       ],
       "repeat": [
         "säilitama",
         "rahvuskuuluvus",
-        "pöörduma kohtusse",
-        "õigus elule",
-        "jagamatu",
-        "menetlema",
-        "säästlikult kasutama",
-        "piiratud",
-        "moodus",
-        "piiratud olema"
+        "ukrainlane",
+        "eurooplane",
+        "lapsepõlv",
+        "põlvkond",
+        "mälestus",
+        "kommenteerima",
+        "vihkama",
+        "ähvardama"
       ],
       "characters": [],
       "idea": "",
@@ -5998,24 +6246,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "üldtunnustatud",
-        "prokurör"
+        "abivajaja",
+        "redaktsioon"
       ],
       "phrases": [
-        "tulu saama",
-        "üldtunnustatud põhimõte"
+        "tsensuuri läbima"
       ],
       "repeat": [
         "kultuurautonoomia",
         "rahvuskultuur",
-        "rahvahääletust korraldama",
-        "iseseisvust kaitsma",
-        "piiratud",
-        "moodus",
-        "piiratud olema",
-        "ära võtma",
-        "tervik",
-        "omandiõigus"
+        "rahvatants",
+        "tantsija",
+        "esineja",
+        "pealtvaataja",
+        "kostüüm",
+        "meloodia",
+        "korraldaja",
+        "üritus"
       ],
       "characters": [],
       "idea": "",
@@ -6042,22 +6289,22 @@
       "newWordCount": 10,
       "newWords": [
         "astuma",
-        "rahumeelne"
+        "referendum"
       ],
       "phrases": [
-        "ustav olema"
+        "tulu saama"
       ],
       "repeat": [
         "paikkond",
         "püsielanik",
-        "rahvusvaheline õigus",
-        "seadusega keelatud ja karistatav",
-        "tervik",
-        "omandiõigus",
-        "omandiõiguse seadus",
-        "südametunnistuse vabadus",
-        "trahv",
-        "parlament"
+        "keeleoskus",
+        "sõnaraamat",
+        "tõlkija",
+        "kirjavahetus",
+        "vähemus",
+        "kodulinn",
+        "õping",
+        "ametlikult"
       ],
       "characters": [],
       "idea": "",
@@ -6089,25 +6336,25 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "usulised veendumused"
+        "ustav olema"
       ],
       "repeat": [
+        "kokkuvõte",
+        "mainima",
+        "ülevaade",
+        "selgitus",
+        "arusaam",
+        "täpsustama",
+        "esiteks",
+        "teiseks",
+        "selgem",
         "riigi abi",
         "õigus koonduda",
-        "seaduse ees",
-        "võib olla",
-        "õigus luua",
-        "südametunnistuse vabadus",
-        "trahv",
-        "parlament",
-        "kodakondsuse taastamise otsustamine",
-        "vabastatud olema",
-        "õhuruum",
-        "perekonnaelu",
-        "sünnilt Eesti kodanik",
-        "õigussüsteem",
-        "pereliige",
-        "kuriteos süüdi mõistma"
+        "asjaajamiskeel",
+        "kantselei",
+        "bankett",
+        "trükkima",
+        "seaduse ees"
       ],
       "characters": [],
       "idea": "",
@@ -6135,23 +6382,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "abivajaja",
-        "redaktsioon"
+        "ainus",
+        "registrerim"
       ],
       "phrases": [
-        "usutalitusel osalema"
+        "usulised veendumused"
       ],
       "repeat": [
-        "asjaajamiskeel",
+        "teavitama",
+        "blankett",
+        "linnaosa",
         "sisemine",
-        "säästma",
-        "esindaja",
-        "trahv",
-        "parlament",
-        "kodakondsuse taastamise otsustamine",
-        "vabastatud olema",
-        "õhuruum",
-        "perekonnaelu"
+        "võõrsõna",
+        "sõnastik",
+        "teave",
+        "tõlk",
+        "sotsiaalkindlustusamet",
+        "enamik"
       ],
       "characters": [],
       "idea": "",
@@ -6179,24 +6426,23 @@
       "newWords": [
         "kehtetu",
         "kohaselt",
-        "lähtuma",
-        "asutus"
+        "lähtuma"
       ],
       "phrases": [
-        "omavalitsuse asutus",
+        "seaduse kohaselt",
         "õiguslik seisund"
       ],
       "repeat": [
+        "rehv",
+        "prügi",
+        "mürgine",
+        "kahjulik",
+        "metsloom",
+        "säästma",
         "hüvitama",
         "keskkond",
-        "kahju hüvitama",
-        "loobumine",
-        "õhuruum",
-        "perekonnaelu",
-        "sünnilt Eesti kodanik",
-        "õigussüsteem",
-        "pereliige",
-        "kuriteos süüdi mõistma"
+        "puhastama",
+        "keskkonnasõbralik"
       ],
       "characters": [],
       "idea": "",
@@ -6223,23 +6469,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "ainus",
-        "referendum"
+        "autonoomia",
+        "riigisaladus"
       ],
       "phrases": [
-        "seaduse kohaselt"
+        "usutalitusel osalema"
       ],
       "repeat": [
+        "iseseisvuspäev",
+        "riigipüha",
+        "päikesetõus",
+        "torn",
+        "pidulikult",
+        "sõjaline",
         "hääleõigus",
         "karistatav",
-        "hääleõigust saama",
-        "sõjavägi",
-        "õigussüsteem",
-        "pereliige",
-        "kuriteos süüdi mõistma",
-        "ühtne",
-        "piinamine",
-        "kuriteos süüdi olema"
+        "õnnitlus",
+        "ilutulestik"
       ],
       "characters": [],
       "idea": "",
@@ -6267,7 +6513,6 @@
       "newWords": [
         "moodustama",
         "pöördumine",
-        "halduskohus",
         "käskkiri"
       ],
       "phrases": [
@@ -6275,16 +6520,16 @@
         "elama asuma"
       ],
       "repeat": [
+        "kuritegevus",
         "kohtuaste",
-        "rikkuma",
-        "esimene kohtuaste",
-        "kodakondsuse taastamine",
-        "ühtne",
-        "piinamine",
-        "kuriteos süüdi olema",
-        "Vabariigi Valitsuse korraldus",
-        "teine kohtuaste",
-        "ühtne riik"
+        "süüdistus",
+        "vargus",
+        "tunnistaja",
+        "ohver",
+        "ekspert",
+        "tegelikult",
+        "selguma",
+        "rikkuma"
       ],
       "characters": [],
       "idea": "",
@@ -6318,22 +6563,22 @@
         "vahi all hoidma"
       ],
       "repeat": [
+        "kortermaja",
+        "kvartal",
+        "remontima",
+        "eelarve",
+        "tagasihoidlik",
+        "kokkulepe",
+        "üürnik",
+        "osalemine",
+        "ajutine",
+        "hääletama",
+        "vaidlus",
+        "asutus",
         "seaduse järgi",
         "õigus riigi kaitsele",
-        "jõustumine",
-        "kodakondsuse kaotamine",
-        "kodakondsuse saamine",
-        "teine kohtuaste",
-        "ühtne riik",
-        "valeandmed",
-        "sõjaväelane",
-        "vabadusekaotus",
-        "sünniga omandama",
-        "üldsäte",
-        "positsioon",
-        "tsensuuri läbima",
-        "üldtunnustatud",
-        "tulu saama"
+        "kuriteos süüdi olema",
+        "ühtne riik"
       ],
       "characters": [],
       "idea": "",
@@ -6361,7 +6606,6 @@
       "newWordCount": 10,
       "newWords": [
         "erakorraline",
-        "korraline",
         "salajane",
         "väljakuulutamine",
         "otsene",
@@ -6377,16 +6621,16 @@
       "repeat": [
         "taastamine",
         "taastama",
+        "jõustumine",
         "kaotamine",
-        "omandama kodakondsust",
+        "kodakondsuse kaotamine",
+        "kodakondsuse saamine",
+        "kodakondsusest loobumine",
         "valeandmed",
         "sõjaväelane",
         "vabadusekaotus",
         "sünniga omandama",
-        "üldsäte",
-        "positsioon",
-        "tsensuuri läbima",
-        "prokurör"
+        "üldsäte"
       ],
       "characters": [],
       "idea": "",
@@ -6422,17 +6666,17 @@
       ],
       "repeat": [
         "vabastamine",
-        "kättesaadavus",
+        "lojaalsus",
         "kodakondsusest vabastamine",
-        "minister",
+        "omandama kodakondsust",
+        "tähtaeg",
+        "loobumine",
         "üldsäte",
-        "positsioon",
-        "tsensuuri läbima",
-        "üldtunnustatud",
-        "prokurör",
-        "tulu saama",
-        "üldtunnustatud põhimõte",
-        "astuma"
+        "rahumeelne",
+        "teine kohtuaste",
+        "abivajaja",
+        "redaktsioon",
+        "tsensuuri läbima"
       ],
       "characters": [],
       "idea": "",
@@ -6461,8 +6705,7 @@
       "newWords": [
         "riigiamet",
         "mandaat",
-        "organ",
-        "poliitiline"
+        "organ"
       ],
       "phrases": [
         "kaitseväeteenistuse kohustus",
@@ -6472,15 +6715,15 @@
         "määrus",
         "esitama",
         "kehtestama",
-        "tähtaeg",
-        "üldtunnustatud",
-        "prokurör",
-        "tulu saama",
-        "üldtunnustatud põhimõte",
+        "minister",
+        "esindaja",
+        "kodakondsuse taastamine",
+        "abivajaja",
+        "redaktsioon",
+        "tsensuuri läbima",
         "astuma",
-        "rahumeelne",
-        "ustav olema",
-        "usulised veendumused"
+        "referendum",
+        "tulu saama"
       ],
       "characters": [],
       "idea": "",
@@ -6522,17 +6765,17 @@
       ],
       "repeat": [
         "piiramine",
-        "lapsendatud",
-        "lapsendatud laps",
-        "ära hoidma",
+        "läbiotsimine",
+        "lojaalne olema",
+        "õigus hääletada",
         "astuma",
-        "rahumeelne",
+        "referendum",
+        "tulu saama",
         "ustav olema",
+        "ainus",
+        "registrerim",
         "usulised veendumused",
-        "abivajaja",
-        "redaktsioon",
-        "usutalitusel osalema",
-        "omavalitsuse asutus"
+        "õiguslik seisund"
       ],
       "characters": [],
       "idea": "",
@@ -6566,22 +6809,22 @@
         "valimiste väljakuulutamine"
       ],
       "repeat": [
-        "lojaalne olema",
-        "üks ja sama",
+        "maa-ala",
+        "ära hoidma",
         "kodakondsuse seadus",
-        "ülal pidama",
+        "üks ja sama",
         "kodakondsuse andmine",
+        "välja selgitama",
+        "ustav olema",
+        "ainus",
+        "registrerim",
         "usulised veendumused",
-        "abivajaja",
-        "redaktsioon",
-        "usutalitusel osalema",
         "kehtetu",
         "kohaselt",
         "lähtuma",
-        "asutus",
-        "omavalitsuse asutus",
+        "seaduse kohaselt",
         "õiguslik seisund",
-        "ainus"
+        "riigisaladus"
       ],
       "characters": [],
       "idea": "",
@@ -6624,17 +6867,17 @@
       ],
       "repeat": [
         "üksus",
-        "lojaalsus",
+        "maakohus",
         "Vabariigi Valitsuse määrus",
         "alaline elamisõigus",
-        "abivajaja",
-        "redaktsioon",
-        "usutalitusel osalema",
+        "ainus",
+        "registrerim",
+        "usulised veendumused",
         "kehtetu",
         "kohaselt",
         "lähtuma",
-        "asutus",
-        "õiguslik seisund"
+        "seaduse kohaselt",
+        "autonoomia"
       ],
       "characters": [],
       "idea": "",
@@ -6662,7 +6905,7 @@
       "newWordCount": 10,
       "newWords": [
         "deklaratsioon",
-        "registrerim"
+        "seadusandlus"
       ],
       "phrases": [
         "aruannet kinnitama",
@@ -6676,11 +6919,11 @@
         "kehtetu",
         "kohaselt",
         "lähtuma",
-        "asutus",
-        "omavalitsuse asutus",
+        "seaduse kohaselt",
         "õiguslik seisund",
-        "ainus",
-        "referendum"
+        "autonoomia",
+        "riigisaladus",
+        "usutalitusel osalema"
       ],
       "characters": [],
       "idea": "",
@@ -6707,7 +6950,7 @@
       "newWordCount": 10,
       "newWords": [
         "istungjärk",
-        "riigisaladus"
+        "sisepoliitika"
       ],
       "phrases": [
         "korraline istungjärk",
@@ -6718,14 +6961,14 @@
         "kirjalik",
         "kirjalikku nõuet esitama",
         "stipendium",
-        "ainus",
-        "referendum",
-        "seaduse kohaselt",
+        "autonoomia",
+        "riigisaladus",
+        "usutalitusel osalema",
         "moodustama",
         "pöördumine",
-        "halduskohus",
         "käskkiri",
-        "avalik pöördumine"
+        "avalik pöördumine",
+        "elama asuma"
       ],
       "characters": [],
       "idea": "",
@@ -6753,7 +6996,7 @@
       "newWordCount": 10,
       "newWords": [
         "viiendik",
-        "seadusandlus"
+        "suhtlema"
       ],
       "phrases": [
         "erakorraline istungjärk",
@@ -6766,12 +7009,12 @@
         "äritegevus",
         "moodustama",
         "pöördumine",
-        "halduskohus",
         "käskkiri",
         "avalik pöördumine",
         "elama asuma",
         "vahi all hoidma",
-        "erakorraline"
+        "erakorraline",
+        "salajane"
       ],
       "characters": [],
       "idea": "",
@@ -6803,14 +7046,14 @@
         "varaliste kohustuste võtmine"
       ],
       "repeat": [
-        "õiguste piiramine",
-        "üldistes huvides olema",
+        "omavalitsuse asutus",
+        "ülal pidama",
         "elatis",
         "saadav",
         "omandist saadav tulu",
+        "vastavalt põhiseadusele",
         "vahi all hoidma",
         "erakorraline",
-        "korraline",
         "salajane",
         "väljakuulutamine",
         "otsene",
@@ -6858,13 +7101,13 @@
         "makstav",
         "püsiv sissetulek",
         "erakorraline",
-        "korraline",
         "salajane",
         "väljakuulutamine",
         "otsene",
         "ühetaoline",
         "järgnema",
-        "kandideerima"
+        "kandideerima",
+        "proportsionaalsus"
       ],
       "characters": [],
       "idea": "",
@@ -6891,7 +7134,7 @@
       "newWordCount": 10,
       "newWords": [
         "otsustusvõimelisus",
-        "sisepoliitika"
+        "sünnijärgne"
       ],
       "phrases": [
         "olulised riigielu küsimused",
@@ -6901,7 +7144,7 @@
         "koostama",
         "keeleseadus",
         "selgitama",
-        "registreeritud elukoht",
+        "õiguste piiramine",
         "volitus",
         "valimistulemus",
         "ametivanne",
@@ -6946,16 +7189,16 @@
       "repeat": [
         "kinnitama",
         "hüvitis",
-        "seaduse alusel makstavad toetused",
-        "põhiõigus",
+        "registreeritud elukoht",
+        "üldistes huvides olema",
         "riigiamet",
         "mandaat",
         "organ",
-        "poliitiline",
         "kaitseväeteenistuse kohustus",
         "mandaadiga seotud olema",
         "taastumine",
-        "riigikohus"
+        "riigikohus",
+        "lõppemine"
       ],
       "characters": [],
       "idea": "",
@@ -6990,9 +7233,9 @@
       ],
       "repeat": [
         "aegumatu",
-        "läbiotsimine",
-        "seadusandlik riigivõim",
-        "riigikord",
+        "meelevaldne",
+        "seaduse alusel makstavad toetused",
+        "üldtunnustatud põhimõte",
         "taastumine",
         "riigikohus",
         "lõppemine",
@@ -7032,11 +7275,11 @@
         "volituste lõppemine"
       ],
       "repeat": [
-        "sisemine asjaajamine",
+        "seadusandlik riigivõim",
         "riigieelarve",
         "seadusi täitma",
         "koordineerima",
-        "pädevusse kuuluma",
+        "põhiõigus",
         "kõrgeim kohus",
         "valimiste väljakuulutamine",
         "peaminister",
@@ -7087,7 +7330,7 @@
         "vabastama",
         "läbima",
         "tingimused ning kord",
-        "vastavalt põhiseadusele",
+        "riigikord",
         "peaminister",
         "esimees",
         "nõukogu",
@@ -7124,7 +7367,7 @@
       "newWordCount": 10,
       "newWords": [
         "töötulu",
-        "suhtlema"
+        "tabama"
       ],
       "phrases": [
         "koosseisu enamus",
@@ -7134,13 +7377,13 @@
         "koosseis",
         "pädevus",
         "seotud",
-        "kohaldamata jätma",
+        "pädevusse kuuluma",
         "deklaratsioon",
-        "registrerim",
+        "seadusandlus",
         "aruannet kinnitama",
         "kokku kutsuma",
         "istungjärk",
-        "riigisaladus",
+        "sisepoliitika",
         "korraline istungjärk",
         "valitsust moodustama"
       ],
@@ -7185,15 +7428,15 @@
       ],
       "repeat": [
         "teene",
-        "maakohus",
+        "menetlema",
         "eriline teene",
-        "vabastama kodakondsusest",
+        "kohaldamata jätma",
         "istungjärk",
-        "riigisaladus",
+        "sisepoliitika",
         "korraline istungjärk",
         "valitsust moodustama",
         "viiendik",
-        "seadusandlus",
+        "suhtlema",
         "erakorraline istungjärk",
         "Riigikogu esimees"
       ],
@@ -7221,7 +7464,6 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "hääletama",
         "hääletus",
         "seadma",
         "ülesseadmine",
@@ -7235,9 +7477,9 @@
         "otsustamine",
         "vabastatud",
         "kodakondsuse andmise otsustamine",
-        "elama asuma",
+        "vabastama kodakondsusest",
         "viiendik",
-        "seadusandlus",
+        "suhtlema",
         "erakorraline istungjärk",
         "Riigikogu esimees",
         "peaministri kandidaati määrama",
@@ -7274,15 +7516,15 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "põhimõtte alusel",
+        "kurjategijat tabama",
         "volituste peatumine"
       ],
       "repeat": [
         "kodakondsuse saamine eriliste teenete eest",
-        "meelevaldne",
+        "moodus",
         "püsivalt elama",
-        "üldtunnustatud põhimõte",
-        "järgnema",
+        "avalik pöördumine",
+        "erakorralised valimised",
         "peaministri kandidaati määrama",
         "varaliste kohustuste võtmine",
         "kodukord",
@@ -7291,7 +7533,7 @@
         "kodukorra seadus",
         "Riigikogu liige",
         "otsustusvõimelisus",
-        "sisepoliitika",
+        "sünnijärgne",
         "olulised riigielu küsimused",
         "valima kellegi hulgast"
       ],
@@ -7321,24 +7563,24 @@
       "newWordCount": 10,
       "newWords": [
         "ametiaeg",
-        "sünnijärgne"
+        "tagasiastuma"
       ],
       "phrases": [
-        "põhiseaduse muutmist algatama",
+        "ametist tagasiastuma",
         "seadusi välja kuulutama"
       ],
       "repeat": [
         "haldusjaotus",
         "pikaajalise elaniku elamisluba",
-        "säästlikult kasutama",
-        "kandideerima",
+        "omandiõiguse seadus",
+        "korralised valimised",
         "kodukord",
         "töökord",
         "hulgast",
         "kodukorra seadus",
         "Riigikogu liige",
         "otsustusvõimelisus",
-        "sisepoliitika",
+        "sünnijärgne",
         "olulised riigielu küsimused"
       ],
       "characters": [],
@@ -7374,11 +7616,11 @@
       ],
       "repeat": [
         "jagamatu",
-        "menetlema",
+        "omandiõigus",
         "piiratud olema",
-        "proportsionaalsus",
+        "Riigikogu istungit kokku kutsuma",
         "otsustusvõimelisus",
-        "sisepoliitika",
+        "sünnijärgne",
         "olulised riigielu küsimused",
         "valima kellegi hulgast",
         "moodustamine",
@@ -7411,7 +7653,7 @@
       "newWordCount": 10,
       "newWords": [
         "riigilaen",
-        "tabama"
+        "teovõimetus"
       ],
       "phrases": [
         "kohtuotsuse jõustumine",
@@ -7419,9 +7661,9 @@
       ],
       "repeat": [
         "piiratud",
-        "moodus",
+        "parlament",
         "ära võtma",
-        "erakorralised valimised",
+        "Riigikogu koosseis",
         "moodustamine",
         "fraktsioon",
         "ühinema",
@@ -7456,17 +7698,17 @@
       "newWordCount": 10,
       "newWords": [
         "keelduma",
-        "tagasiastuma"
+        "tähtsam"
       ],
       "phrases": [
-        "ametist tagasiastuma",
-        "kestvalt võimetu olema"
+        "kestvalt võimetu olema",
+        "Riigikogu erakorralised valimised"
       ],
       "repeat": [
         "tervik",
-        "omandiõigus",
-        "omandiõiguse seadus",
-        "korralised valimised",
+        "perekonnaelu",
+        "sisemine asjaajamine",
+        "kaitseväeteenistuse kohustus",
         "häälteenamus",
         "kahekolmandikuline",
         "avalik istung",
@@ -7502,15 +7744,15 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "kurjategijat tabama",
+        "kõige tähtsam",
         "valimistulemusi välja kuulutama"
       ],
       "repeat": [
-        "südametunnistuse vabadus",
-        "parlament",
+        "säästlikult kasutama",
+        "pereliige",
         "vabastatud olema",
-        "õiguslik seisund",
-        "Riigikogu istungit kokku kutsuma",
+        "elama asuma",
+        "mandaadiga seotud olema",
         "peaministri kandidaat",
         "volituste lõppemine",
         "enamus",
@@ -7520,7 +7762,7 @@
         "Eesti Panga nõukogu",
         "Eesti Panga president",
         "töötulu",
-        "suhtlema",
+        "tabama",
         "koosseisu enamus"
       ],
       "characters": [],
@@ -7552,13 +7794,13 @@
       ],
       "phrases": [
         "erakondlik kuuluvus",
-        "õigus hääletada"
+        "õiguslikku vastutust kandma"
       ],
       "repeat": [
         "trahv",
         "kodakondsuse taastamise otsustamine",
-        "sünnilt Eesti kodanik",
-        "Riigikogu koosseis",
+        "südametunnistuse vabadus",
+        "kestvalt",
         "enamus",
         "akt",
         "poolthääl",
@@ -7566,7 +7808,7 @@
         "Eesti Panga nõukogu",
         "Eesti Panga president",
         "töötulu",
-        "suhtlema"
+        "tabama"
       ],
       "characters": [],
       "idea": "",
@@ -7594,19 +7836,19 @@
       "newWordCount": 10,
       "newWords": [
         "volikiri",
-        "teovõimetus"
+        "umbusaldama"
       ],
       "phrases": [
-        "põhiseadusliku järelevalve kohus",
+        "põhimõtte alusel",
         "Riigikogu koosseisu enamus"
       ],
       "repeat": [
         "õhuruum",
-        "perekonnaelu",
-        "kuriteos süüdi mõistma",
-        "poliitiline",
+        "piinamine",
+        "sünnilt Eesti kodanik",
+        "nimetamine",
         "töötulu",
-        "suhtlema",
+        "tabama",
         "koosseisu enamus",
         "kriminaalvastutusele võtma",
         "algatama",
@@ -7649,9 +7891,9 @@
       ],
       "repeat": [
         "õigussüsteem",
-        "pereliige",
-        "kuriteos süüdi olema",
-        "kaitseväeteenistuse kohustus",
+        "positsioon",
+        "kuriteos süüdi mõistma",
+        "võimetu",
         "algatama",
         "demobilisatsioon",
         "mobilisatsioon",
@@ -7685,26 +7927,26 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "autonoomia",
-        "tähtsam"
+        "avalikkus",
+        "usaldus"
       ],
       "phrases": [
-        "kõige tähtsam",
+        "põhiseaduse muutmist algatama",
         "viia ellu riigi sise- ja välispoliitikat"
       ],
       "repeat": [
         "ühtne",
-        "piinamine",
+        "prokurör",
         "Vabariigi Valitsuse korraldus",
-        "mandaadiga seotud olema",
-        "hääletama",
+        "asendusliige",
         "hääletus",
         "seadma",
         "ülesseadmine",
         "hääletusvoor",
         "kahekolmandikuline enamus",
         "kandidaatide ülesseadmine",
-        "põhimõtte alusel"
+        "kurjategijat tabama",
+        "volituste peatumine"
       ],
       "characters": [],
       "idea": "",
@@ -7733,20 +7975,20 @@
       "newWordCount": 8,
       "newWords": [],
       "phrases": [
-        "pühalik tõotus",
-        "õiguslikku vastutust kandma"
+        "põhiseadusliku järelevalve kohus",
+        "üle poole"
       ],
       "repeat": [
-        "teine kohtuaste",
+        "kuriteos süüdi olema",
         "ühtne riik",
         "vabadusekaotus",
-        "käskkiri",
-        "kestvalt",
-        "põhimõtte alusel",
+        "järgnema",
+        "ennetähtaegne",
+        "kurjategijat tabama",
         "volituste peatumine",
         "ametiaeg",
-        "sünnijärgne",
-        "põhiseaduse muutmist algatama",
+        "tagasiastuma",
+        "ametist tagasiastuma",
         "seadusi välja kuulutama",
         "tõotus",
         "pühalik",
@@ -7779,7 +8021,7 @@
       "newWordCount": 10,
       "newWords": [
         "läbirääkimine",
-        "umbusaldama"
+        "ustavus"
       ],
       "phrases": [
         "avalik hääletus",
@@ -7789,10 +8031,10 @@
         "valeandmed",
         "sõjaväelane",
         "sünniga omandama",
-        "nimetamine",
+        "peatumine",
         "ametiaeg",
-        "sünnijärgne",
-        "põhiseaduse muutmist algatama",
+        "tagasiastuma",
+        "ametist tagasiastuma",
         "seadusi välja kuulutama",
         "tõotus",
         "pühalik",
@@ -7826,23 +8068,23 @@
       "newWordCount": 10,
       "newWords": [
         "muudatus",
-        "usaldus"
+        "usund"
       ],
       "phrases": [
-        "rahvusvaheline suhtlemine",
-        "üle poole"
+        "pühalik tõotus",
+        "ülesandeid täitma"
       ],
       "repeat": [
         "üldsäte",
-        "positsioon",
-        "tsensuuri läbima",
-        "võimetu",
+        "rahumeelne",
+        "teine kohtuaste",
+        "asumine teise riigiametisse",
         "tõotus",
         "pühalik",
         "ametisse astuma",
         "Eesti rahvas",
         "riigilaen",
-        "tabama",
+        "teovõimetus",
         "kohtuotsuse jõustumine",
         "surma korral"
       ],
@@ -7872,25 +8114,25 @@
       "newWordCount": 10,
       "newWords": [
         "umbusaldus",
-        "ustavus"
+        "usuvabadus"
       ],
       "phrases": [
         "umbusaldust avaldama",
         "tagasi astuma"
       ],
       "repeat": [
-        "üldtunnustatud",
-        "prokurör",
-        "tulu saama",
-        "asendusliige",
+        "abivajaja",
+        "redaktsioon",
+        "tsensuuri läbima",
+        "enne tähtaega",
         "riigilaen",
-        "tabama",
+        "teovõimetus",
         "kohtuotsuse jõustumine",
         "surma korral",
         "keelduma",
-        "tagasiastuma",
-        "ametist tagasiastuma",
-        "kestvalt võimetu olema"
+        "tähtsam",
+        "kestvalt võimetu olema",
+        "Riigikogu erakorralised valimised"
       ],
       "characters": [],
       "idea": "",
@@ -7918,24 +8160,24 @@
       "newWordCount": 10,
       "newWords": [
         "asendama",
-        "usund"
+        "valija"
       ],
       "phrases": [
-        "riigieelarve täitmine"
+        "rahvusvaheline suhtlemine"
       ],
       "repeat": [
         "astuma",
-        "rahumeelne",
-        "ustav olema",
-        "ennetähtaegne",
-        "kahekolmandikuline enamus",
+        "referendum",
+        "tulu saama",
+        "diplomaatiline",
         "keelduma",
-        "tagasiastuma",
-        "ametist tagasiastuma",
+        "tähtsam",
         "kestvalt võimetu olema",
-        "kurjategijat tabama",
+        "Riigikogu erakorralised valimised",
+        "kõige tähtsam",
         "valimistulemusi välja kuulutama",
-        "erakondlik"
+        "erakondlik",
+        "kuuluvus"
       ],
       "characters": [],
       "idea": "",
@@ -7964,24 +8206,24 @@
       "newWordCount": 6,
       "newWords": [],
       "phrases": [
-        "Riigikogu korralised valimised"
+        "riigieelarve täitmine"
       ],
       "repeat": [
-        "usulised veendumused",
-        "redaktsioon",
+        "ustav olema",
+        "registrerim",
         "lähtuma",
-        "avalik pöördumine",
-        "peatumine",
-        "sõjaväeline",
-        "kurjategijat tabama",
+        "kandideerima",
+        "riigielu",
+        "kahekolmandikuline enamus",
+        "kõige tähtsam",
         "valimistulemusi välja kuulutama",
         "erakondlik",
         "kuuluvus",
         "erakondlik kuuluvus",
-        "õigus hääletada",
+        "õiguslikku vastutust kandma",
         "volikiri",
-        "teovõimetus",
-        "põhiseadusliku järelevalve kohus",
+        "umbusaldama",
+        "põhimõtte alusel",
         "Riigikogu koosseisu enamus"
       ],
       "characters": [],
@@ -8009,26 +8251,26 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "avalikkus",
-        "usuvabadus"
+        "diplomaat",
+        "valitus"
       ],
       "phrases": [
         "muud ülesanded",
-        "ülesandeid täitma"
+        "Vabariigi Valituse määrus"
       ],
       "repeat": [
-        "abivajaja",
-        "usutalitusel osalema",
-        "asutus",
-        "asumine teise riigiametisse",
-        "kandidaatide ülesseadmine",
+        "ainus",
+        "usulised veendumused",
+        "seaduse kohaselt",
+        "riigikontrolör",
         "erakondlik",
         "kuuluvus",
         "erakondlik kuuluvus",
-        "õigus hääletada",
+        "õiguslikku vastutust kandma",
         "volikiri",
-        "teovõimetus",
-        "põhiseadusliku järelevalve kohus"
+        "umbusaldama",
+        "põhimõtte alusel",
+        "Riigikogu koosseisu enamus"
       ],
       "characters": [],
       "idea": "",
@@ -8064,11 +8306,11 @@
       "repeat": [
         "kehtetu",
         "kohaselt",
-        "omavalitsuse asutus",
-        "enne tähtaega",
+        "õiguslik seisund",
+        "seisukord",
         "volikiri",
-        "teovõimetus",
-        "põhiseadusliku järelevalve kohus",
+        "umbusaldama",
+        "põhimõtte alusel",
         "Riigikogu koosseisu enamus",
         "seaduseelnõu",
         "välispoliitika",
@@ -8100,26 +8342,26 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "diplomaat",
-        "valija"
+        "eelistama",
+        "vastane"
       ],
       "phrases": [
         "kinnine istung",
         "Vabariigi Valitsuse istung"
       ],
       "repeat": [
-        "ainus",
-        "referendum",
-        "seaduse kohaselt",
-        "diplomaatiline",
+        "autonoomia",
+        "riigisaladus",
+        "usutalitusel osalema",
+        "sõjaseisukord",
         "seaduseelnõu",
         "välispoliitika",
         "eriolukord",
         "sise",
         "algatama seaduseelnõu",
         "ellu viima",
-        "autonoomia",
-        "tähtsam"
+        "avalikkus",
+        "usaldus"
       ],
       "characters": [],
       "idea": "",
@@ -8146,25 +8388,25 @@
       "newWordCount": 10,
       "newWords": [
         "avaldamine",
-        "valitus"
+        "viibimine"
       ],
       "phrases": [
-        "Riigikogu erakorralised valimised",
+        "Riigikogu korralised valimised",
         "Riigikogu valimised"
       ],
       "repeat": [
         "moodustama",
         "pöördumine",
-        "halduskohus",
-        "riigielu",
-        "autonoomia",
-        "tähtsam",
-        "kõige tähtsam",
+        "käskkiri",
+        "ametisse nimetama",
+        "avalikkus",
+        "usaldus",
+        "põhiseaduse muutmist algatama",
         "viia ellu riigi sise- ja välispoliitikat",
-        "pühalik tõotus",
-        "õiguslikku vastutust kandma",
+        "põhiseadusliku järelevalve kohus",
+        "üle poole",
         "läbirääkimine",
-        "umbusaldama"
+        "ustavus"
       ],
       "characters": [],
       "idea": "",
@@ -8192,25 +8434,26 @@
       "newWordCount": 6,
       "newWords": [],
       "phrases": [
-        "riigielu küsimus"
+        "riigielu küsimus",
+        "üldiste huvide vastane"
       ],
       "repeat": [
         "vahi all hoidma",
-        "korraline",
-        "väljakuulutamine",
-        "ühetaoline",
-        "riigikontrolör",
-        "armuandmine",
-        "pühalik tõotus",
-        "õiguslikku vastutust kandma",
+        "salajane",
+        "otsene",
+        "proportsionaalsus",
+        "Eesti Pank",
+        "kandidaatide ülesseadmine",
+        "põhiseadusliku järelevalve kohus",
+        "üle poole",
         "läbirääkimine",
-        "umbusaldama",
+        "ustavus",
         "avalik hääletus",
         "Vabariigi Valitsuse koosseis",
         "muudatus",
-        "usaldus",
-        "rahvusvaheline suhtlemine",
-        "üle poole"
+        "usund",
+        "pühalik tõotus",
+        "ülesandeid täitma"
       ],
       "characters": [],
       "idea": "",
@@ -8237,7 +8480,7 @@
       "newWordCount": 10,
       "newWords": [
         "usaldusküsimus",
-        "vastane"
+        "võrdsus"
       ],
       "phrases": [
         "riiklik autasu",
@@ -8245,17 +8488,17 @@
       ],
       "repeat": [
         "erakorraline",
-        "salajane",
-        "otsene",
-        "seisukord",
+        "väljakuulutamine",
+        "ühetaoline",
+        "kokku kutsuma",
         "läbirääkimine",
-        "umbusaldama",
+        "ustavus",
         "avalik hääletus",
         "Vabariigi Valitsuse koosseis",
         "muudatus",
-        "usaldus",
-        "rahvusvaheline suhtlemine",
-        "üle poole"
+        "usund",
+        "pühalik tõotus",
+        "ülesandeid täitma"
       ],
       "characters": [],
       "idea": "",
@@ -8282,24 +8525,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "eelistama",
-        "viibimine"
+        "eelkõige",
+        "võrdõiguslikkus"
       ],
       "phrases": [
-        "riigiametis olema",
-        "üldiste huvide vastane"
+        "riigiametis olema"
       ],
       "repeat": [
         "volitus",
         "valimistulemus",
         "ametivanne",
-        "sõjaseisukord",
+        "valitsust moodustama",
         "muudatus",
-        "usaldus",
-        "rahvusvaheline suhtlemine",
-        "üle poole",
+        "usund",
+        "pühalik tõotus",
+        "ülesandeid täitma",
         "umbusaldus",
-        "ustavus",
+        "usuvabadus",
         "umbusaldust avaldama",
         "tagasi astuma"
       ],
@@ -8328,8 +8570,8 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "eelkõige",
-        "võrdsus"
+        "elanikkond",
+        "õigustama"
       ],
       "phrases": [
         "salajane hääletus",
@@ -8339,15 +8581,15 @@
         "riigiamet",
         "mandaat",
         "organ",
-        "ametisse nimetama",
+        "Riigikogu esimees",
         "umbusaldus",
-        "ustavus",
+        "usuvabadus",
         "umbusaldust avaldama",
         "tagasi astuma",
         "asendama",
-        "usund",
-        "riigieelarve täitmine",
-        "Riigikogu korralised valimised"
+        "valija",
+        "rahvusvaheline suhtlemine",
+        "riigieelarve täitmine"
       ],
       "characters": [],
       "idea": "",
@@ -8373,8 +8615,8 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "elanikkond",
-        "võrdõiguslikkus"
+        "elukeskkond",
+        "õigusvastane"
       ],
       "phrases": [
         "seaduste avaldamine ettenähtud korras"
@@ -8383,15 +8625,15 @@
         "taastumine",
         "riigikohus",
         "lõppemine",
-        "Eesti Pank",
+        "valima kellegi hulgast",
         "asendama",
-        "usund",
+        "valija",
+        "rahvusvaheline suhtlemine",
         "riigieelarve täitmine",
-        "Riigikogu korralised valimised",
-        "avalikkus",
-        "usuvabadus",
+        "diplomaat",
+        "valitus",
         "muud ülesanded",
-        "ülesandeid täitma"
+        "Vabariigi Valituse määrus"
       ],
       "characters": [],
       "idea": "",
@@ -8428,18 +8670,18 @@
         "valimiste väljakuulutamine",
         "nõukogu",
         "autasu",
-        "kokku kutsuma",
-        "ametist vabastama",
-        "Riigikogu korralised valimised",
-        "avalikkus",
-        "usuvabadus",
+        "moodustamise kord",
+        "riigieelarve täitmine",
+        "diplomaat",
+        "valitus",
         "muud ülesanded",
-        "ülesandeid täitma",
+        "Vabariigi Valituse määrus",
         "sõnaõigus",
         "riigisekretär",
         "osa võtma",
         "vabastama ametist",
-        "diplomaat"
+        "eelistama",
+        "vastane"
       ],
       "characters": [],
       "idea": "",
@@ -8466,7 +8708,7 @@
       "newWordCount": 10,
       "newWords": [
         "kohtumenetlus",
-        "õigustama"
+        "äranägemine"
       ],
       "phrases": [
         "erakorraline seisukord",
@@ -8476,11 +8718,11 @@
         "peaminister",
         "esimees",
         "aruanne",
-        "valitsust moodustama",
-        "avalikkus",
-        "usuvabadus",
+        "viiendik Riigikogu koosseisust",
+        "diplomaat",
+        "valitus",
         "muud ülesanded",
-        "ülesandeid täitma",
+        "Vabariigi Valituse määrus",
         "sõnaõigus",
         "riigisekretär",
         "osa võtma",
@@ -8510,8 +8752,8 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "elukeskkond",
-        "õigusvastane"
+        "eralelu",
+        "ülalpeetav"
       ],
       "phrases": [
         "kohustuslik olema",
@@ -8519,15 +8761,15 @@
       ],
       "repeat": [
         "deklaratsioon",
-        "registrerim",
+        "seadusandlus",
         "aruannet kinnitama",
-        "Riigikogu esimees",
+        "volitusi andma",
         "sõnaõigus",
         "riigisekretär",
         "osa võtma",
         "vabastama ametist",
-        "diplomaat",
-        "valija",
+        "eelistama",
+        "vastane",
         "kinnine istung",
         "Vabariigi Valitsuse istung"
       ],
@@ -8556,26 +8798,26 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "eralelu",
-        "äranägemine"
+        "erapooletu",
+        "üldjoon"
       ],
       "phrases": [
-        "seaduslik viibimine",
+        "erapooletu olema",
         "välja kuulutama"
       ],
       "repeat": [
         "istungjärk",
-        "riigisaladus",
+        "sisepoliitika",
         "korraline istungjärk",
-        "valima kellegi hulgast",
-        "umbusaldust avaldama",
-        "diplomaat",
-        "valija",
+        "Eesti Panga president",
+        "eelistama",
+        "vastane",
         "kinnine istung",
         "Vabariigi Valitsuse istung",
         "avaldamine",
-        "valitus",
-        "Riigikogu erakorralised valimised"
+        "viibimine",
+        "Riigikogu korralised valimised",
+        "Riigikogu valimised"
       ],
       "characters": [],
       "idea": "",
@@ -8602,26 +8844,26 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "erapooletu",
-        "ülalpeetav"
+        "föderatiivne",
+        "üldjuht"
       ],
       "phrases": [
-        "erapooletu olema",
+        "seaduslik viibimine",
         "äranägemise järgi"
       ],
       "repeat": [
         "viiendik",
-        "seadusandlus",
+        "suhtlema",
         "erakorraline istungjärk",
-        "moodustamise kord",
-        "tagasi astuma",
+        "kriminaalvastutusele võtma",
+        "asendama",
         "avaldamine",
-        "valitus",
-        "Riigikogu erakorralised valimised",
+        "viibimine",
+        "Riigikogu korralised valimised",
         "Riigikogu valimised",
         "riigielu küsimus",
-        "usaldusküsimus",
-        "vastane"
+        "üldiste huvide vastane",
+        "usaldusküsimus"
       ],
       "characters": [],
       "idea": "",
@@ -8656,18 +8898,18 @@
         "varaliste kohustuste võtmine",
         "hulgast",
         "Riigikogu liige",
-        "viiendik Riigikogu koosseisust",
-        "diplomaatiline esindaja",
+        "seadlus",
+        "ülesandeid täitma",
         "riigielu küsimus",
+        "üldiste huvide vastane",
         "usaldusküsimus",
-        "vastane",
+        "võrdsus",
         "riiklik autasu",
         "vastu võtma",
-        "eelistama",
-        "viibimine",
+        "eelkõige",
+        "võrdõiguslikkus",
         "riigiametis olema",
-        "üldiste huvide vastane",
-        "eelkõige"
+        "elanikkond"
       ],
       "characters": [],
       "idea": "",
@@ -8693,8 +8935,8 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "föderatiivne",
-        "üldjoon"
+        "iseloomustama",
+        "ülemjuhataja"
       ],
       "phrases": [
         "sisse seadma"
@@ -8703,14 +8945,14 @@
         "kodukord",
         "töökord",
         "kodukorra seadus",
-        "volitusi andma",
-        "asendama",
+        "suhtlemine",
+        "valija",
         "usaldusküsimus",
-        "vastane",
+        "võrdsus",
         "riiklik autasu",
         "vastu võtma",
-        "eelistama",
-        "viibimine",
+        "eelkõige",
+        "võrdõiguslikkus",
         "riigiametis olema"
       ],
       "characters": [],
@@ -8738,25 +8980,24 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "hümn",
-        "üldjuht"
+        "juhtkond"
       ],
       "phrases": [
-        "sünnijärgne kodakondsus"
+        "kaitseväe juhtkond"
       ],
       "repeat": [
         "otsustusvõimelisus",
-        "sisepoliitika",
+        "sünnijärgne",
         "olulised riigielu küsimused",
-        "Eesti Panga president",
-        "usund",
-        "eelistama",
-        "viibimine",
-        "riigiametis olema",
-        "üldiste huvide vastane",
+        "agressioon",
+        "rahvusvaheline suhtlemine",
         "eelkõige",
-        "võrdsus",
-        "salajane hääletus"
+        "võrdõiguslikkus",
+        "riigiametis olema",
+        "elanikkond",
+        "õigustama",
+        "salajane hääletus",
+        "seadusi vastu võtma"
       ],
       "characters": [],
       "idea": "",
@@ -8783,8 +9024,7 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "kulu",
-        "ülemjuhataja"
+        "kulu"
       ],
       "phrases": [
         "kulude hüvitamine",
@@ -8794,14 +9034,14 @@
         "moodustamine",
         "fraktsioon",
         "ühinema",
-        "kriminaalvastutusele võtma",
+        "auaste",
         "riigieelarve täitmine",
-        "eelkõige",
-        "võrdsus",
+        "elanikkond",
+        "õigustama",
         "salajane hääletus",
         "seadusi vastu võtma",
-        "elanikkond",
-        "võrdõiguslikkus",
+        "elukeskkond",
+        "õigusvastane",
         "seaduste avaldamine ettenähtud korras"
       ],
       "characters": [],
@@ -8829,23 +9069,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "iseloomustama"
+        "järjepidavus"
       ],
       "phrases": [
-        "volituste taastumine"
+        "sünnijärgne kodakondsus"
       ],
       "repeat": [
         "häälteenamus",
         "kahekolmandikuline",
         "avalik istung",
-        "seadlus",
-        "Riigikogu korralised valimised",
-        "elanikkond",
-        "võrdõiguslikkus",
+        "esindama",
+        "diplomaat",
+        "elukeskkond",
+        "õigusvastane",
         "seaduste avaldamine ettenähtud korras",
         "seaduseelnõu algatama",
         "kohtumenetlus",
-        "õigustama",
+        "äranägemine",
         "erakorraline seisukord"
       ],
       "characters": [],
@@ -8874,23 +9114,23 @@
       "newWordCount": 6,
       "newWords": [],
       "phrases": [
-        "tagasi kutsuma"
+        "volituste taastumine"
       ],
       "repeat": [
         "peaministri kandidaat",
         "volituste lõppemine",
         "poolthääl",
         "Eesti Panga nõukogu",
-        "suhtlemine",
-        "hääletusvoor",
-        "avaldamine",
+        "sõjaväeline",
+        "umbusaldus",
+        "viibimine",
         "seaduseelnõu algatama",
         "kohtumenetlus",
-        "õigustama",
+        "äranägemine",
         "erakorraline seisukord",
         "Riigikogu liikme tasu",
-        "elukeskkond",
-        "õigusvastane",
+        "eralelu",
+        "ülalpeetav",
         "kohustuslik olema",
         "poolthäälte enamus"
       ],
@@ -8930,15 +9170,15 @@
         "enamus",
         "akt",
         "arupärimine",
-        "agressioon",
-        "avalikkus",
-        "riigielu küsimus",
+        "armuandmine",
+        "valitus",
+        "üldiste huvide vastane",
         "kohtumenetlus",
-        "õigustama",
+        "äranägemine",
         "erakorraline seisukord",
         "Riigikogu liikme tasu",
-        "elukeskkond",
-        "õigusvastane"
+        "eralelu",
+        "ülalpeetav"
       ],
       "characters": [],
       "idea": "",
@@ -8965,25 +9205,25 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "juhtkond"
+        "kauaks"
       ],
       "phrases": [
-        "kaitseväe juhtkond",
+        "kui kauaks?",
         "Riigikogu akt"
       ],
       "repeat": [
         "töötulu",
-        "suhtlema",
+        "tabama",
         "koosseisu enamus",
-        "auaste",
-        "usuvabadus",
+        "ametist vabastama",
+        "muud ülesanded",
         "usaldusküsimus",
-        "elukeskkond",
-        "õigusvastane",
+        "eralelu",
+        "ülalpeetav",
         "kohustuslik olema",
         "poolthäälte enamus",
-        "eralelu",
-        "äranägemine"
+        "erapooletu",
+        "üldjoon"
       ],
       "characters": [],
       "idea": "",
@@ -9010,7 +9250,7 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "järjepidavus"
+        "kogunemine"
       ],
       "phrases": [
         "kõrgeim juht",
@@ -9020,15 +9260,15 @@
         "algatama",
         "demobilisatsioon",
         "mobilisatsioon",
-        "esindama",
-        "muud ülesanded",
-        "vastane",
-        "eralelu",
-        "äranägemine",
-        "seaduslik viibimine",
-        "välja kuulutama",
+        "diplomaatiline esindaja",
+        "Vabariigi Valituse määrus",
+        "võrdsus",
         "erapooletu",
-        "ülalpeetav"
+        "üldjoon",
+        "erapooletu olema",
+        "välja kuulutama",
+        "föderatiivne",
+        "üldjuht"
       ],
       "characters": [],
       "idea": "",
@@ -9055,24 +9295,24 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "kauaks"
+        "kohtuprotsess"
       ],
       "phrases": [
-        "kui kauaks?"
+        "tagasi kutsuma"
       ],
       "repeat": [
-        "hääletama",
         "hääletus",
         "seadma",
         "ülesseadmine",
-        "ülesandeid täitma",
+        "hääletusvoor",
+        "sõnaõigus",
         "riiklik autasu",
-        "seaduste avaldamine ettenähtud korras",
-        "erapooletu",
-        "ülalpeetav",
-        "erapooletu olema",
+        "föderatiivne",
+        "üldjuht",
+        "seaduslik viibimine",
         "äranägemise järgi",
-        "kellegi eralellu sekkuma"
+        "kellegi eralellu sekkuma",
+        "iseloomustama"
       ],
       "characters": [],
       "idea": "",
@@ -9103,22 +9343,22 @@
         "täidesaatev riigivõim"
       ],
       "repeat": [
-        "põhimõtte alusel",
+        "kurjategijat tabama",
         "volituste peatumine",
-        "põhiseaduse muutmist algatama",
+        "ametist tagasiastuma",
         "Eesti rahvas",
         "surma korral",
-        "üle poole",
-        "valitus",
-        "seadusi vastu võtma",
+        "usuvabadus",
+        "Riigikogu korralised valimised",
+        "elukeskkond",
         "seaduseelnõu algatama",
         "kellegi eralellu sekkuma",
-        "föderatiivne",
-        "üldjoon",
+        "iseloomustama",
+        "ülemjuhataja",
         "sisse seadma",
-        "hümn",
-        "üldjuht",
-        "sünnijärgne kodakondsus"
+        "juhtkond",
+        "kaitseväe juhtkond",
+        "kulu"
       ],
       "characters": [],
       "idea": "",
@@ -9145,24 +9385,24 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "kogunemine"
+        "koosesis"
       ],
       "phrases": [
         "töökorra seadus"
       ],
       "repeat": [
         "ametiaeg",
-        "sünnijärgne",
+        "tagasiastuma",
         "seadusi välja kuulutama",
-        "kestvalt võimetu olema",
-        "sõnaõigus",
+        "Riigikogu erakorralised valimised",
+        "riigisekretär",
         "vastu võtma",
         "kohtumenetlus",
-        "föderatiivne",
-        "üldjoon",
+        "iseloomustama",
+        "ülemjuhataja",
         "sisse seadma",
-        "hümn",
-        "üldjuht"
+        "juhtkond",
+        "kaitseväe juhtkond"
       ],
       "characters": [],
       "idea": "",
@@ -9189,7 +9429,7 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "kohtuprotsess"
+        "kritiseerima"
       ],
       "phrases": [
         "tegevuses sõltumatu olema",
@@ -9200,14 +9440,14 @@
         "pühalik",
         "ametisse astuma",
         "sise",
-        "riigisekretär",
-        "eelistama",
-        "õigustama",
-        "hümn",
-        "üldjuht",
-        "sünnijärgne kodakondsus",
+        "osa võtma",
+        "eelkõige",
+        "äranägemine",
+        "juhtkond",
+        "kaitseväe juhtkond",
         "kulu",
-        "ülemjuhataja"
+        "kulude hüvitamine",
+        "riigieelarve eelnõu"
       ],
       "characters": [],
       "idea": "",
@@ -9242,17 +9482,17 @@
       ],
       "repeat": [
         "riigilaen",
-        "tabama",
+        "teovõimetus",
         "kohtuotsuse jõustumine",
         "algatama seaduseelnõu",
-        "osa võtma",
-        "viibimine",
+        "vabastama ametist",
+        "võrdõiguslikkus",
         "erakorraline seisukord",
         "kulu",
-        "ülemjuhataja",
         "kulude hüvitamine",
         "riigieelarve eelnõu",
-        "iseloomustama"
+        "järjepidavus",
+        "sünnijärgne kodakondsus"
       ],
       "characters": [],
       "idea": "",
@@ -9289,16 +9529,16 @@
       ],
       "repeat": [
         "keelduma",
-        "tagasiastuma",
-        "ametist tagasiastuma",
+        "tähtsam",
+        "kestvalt võimetu olema",
         "ellu viima",
-        "vabastama ametist",
+        "eelistama",
         "riigiametis olema",
         "Riigikogu liikme tasu",
-        "erapooletu",
-        "iseloomustama",
+        "föderatiivne",
+        "järjepidavus",
+        "sünnijärgne kodakondsus",
         "volituste taastumine",
-        "tagasi kutsuma",
         "ratifitseerima"
       ],
       "characters": [],
@@ -9330,22 +9570,22 @@
         "ustavaks jääma"
       ],
       "repeat": [
-        "kurjategijat tabama",
+        "kõige tähtsam",
         "valimistulemusi välja kuulutama",
         "erakondlik kuuluvus",
         "Riigikogu koosseisu enamus",
         "viia ellu riigi sise- ja välispoliitikat",
-        "umbusaldus",
-        "Riigikogu erakorralised valimised",
-        "elanikkond",
-        "elukeskkond",
-        "seaduslik viibimine",
-        "tagasi kutsuma",
+        "umbusaldust avaldama",
+        "Riigikogu valimised",
+        "õigusvastane",
+        "eralelu",
+        "erapooletu olema",
+        "volituste taastumine",
         "ratifitseerima",
         "denonsseerima",
         "ette nägema",
         "rahvusvahelised organisatsioonid",
-        "juhtkond"
+        "kauaks"
       ],
       "characters": [],
       "idea": "",
@@ -9384,13 +9624,13 @@
       "repeat": [
         "erakondlik",
         "kuuluvus",
-        "õigus hääletada",
+        "õiguslikku vastutust kandma",
         "avalik hääletus",
-        "diplomaat",
-        "üldiste huvide vastane",
-        "õigusvastane",
+        "vastane",
+        "elanikkond",
         "ülalpeetav",
-        "üldjoon",
+        "üldjuht",
+        "ülemjuhataja",
         "ratifitseerima",
         "denonsseerima",
         "ette nägema"
@@ -9421,23 +9661,23 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "koosesis"
+        "käsitlema"
       ],
       "phrases": [
-        "ustavus põhiseaduslikule korrale"
+        "käsitlema kuriteos süüdi olevana"
       ],
       "repeat": [
         "volikiri",
-        "teovõimetus",
-        "põhiseadusliku järelevalve kohus",
+        "umbusaldama",
+        "põhimõtte alusel",
         "Vabariigi Valitsuse koosseis",
-        "valija",
-        "eelkõige",
+        "kinnine istung",
+        "õigustama",
         "kohustuslik olema",
-        "erapooletu olema",
+        "seaduslik viibimine",
         "sisse seadma",
-        "juhtkond",
-        "kaitseväe juhtkond",
+        "kauaks",
+        "kui kauaks?",
         "Riigikogu akt"
       ],
       "characters": [],
@@ -9465,7 +9705,7 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "kritiseerima"
+        "kättesaadavus"
       ],
       "phrases": [
         "kehtetuks tunnistama"
@@ -9475,13 +9715,13 @@
         "välispoliitika",
         "eriolukord",
         "muudatus",
-        "kinnine istung",
-        "võrdsus",
+        "Vabariigi Valitsuse istung",
+        "salajane hääletus",
         "poolthäälte enamus",
         "äranägemise järgi",
-        "hümn",
-        "kulu",
-        "järjepidavus",
+        "juhtkond",
+        "kulude hüvitamine",
+        "kogunemine",
         "kõrgeim juht"
       ],
       "characters": [],
@@ -9509,24 +9749,24 @@
       ],
       "newWordCount": 10,
       "newWords": [
-        "käsitlema"
+        "lapsendatud"
       ],
       "phrases": [
-        "käsitlema kuriteos süüdi olevana"
+        "lapsendatud laps"
       ],
       "repeat": [
-        "autonoomia",
-        "tähtsam",
-        "kõige tähtsam",
+        "avalikkus",
         "usaldus",
-        "Vabariigi Valitsuse istung",
-        "salajane hääletus",
-        "eralelu",
+        "põhiseaduse muutmist algatama",
+        "usund",
+        "avaldamine",
+        "seadusi vastu võtma",
+        "erapooletu",
         "kellegi eralellu sekkuma",
-        "üldjuht",
-        "ülemjuhataja",
-        "iseloomustama",
-        "kauaks"
+        "kaitseväe juhtkond",
+        "riigieelarve eelnõu",
+        "kohtuprotsess",
+        "tagasi kutsuma"
       ],
       "characters": [],
       "idea": "",
@@ -9555,25 +9795,25 @@
       "newWordCount": 6,
       "newWords": [],
       "phrases": [
-        "Vabariigi Valituse määrus"
+        "ustavus põhiseaduslikule korrale"
       ],
       "repeat": [
-        "pühalik tõotus",
-        "õiguslikku vastutust kandma",
+        "põhiseadusliku järelevalve kohus",
+        "üle poole",
         "läbirääkimine",
-        "umbusaldama",
-        "rahvusvaheline suhtlemine",
         "ustavus",
-        "Riigikogu valimised",
-        "võrdõiguslikkus",
-        "äranägemine",
+        "pühalik tõotus",
+        "tagasi astuma",
+        "riigielu küsimus",
+        "seaduste avaldamine ettenähtud korras",
+        "üldjoon",
         "välja kuulutama",
-        "föderatiivne",
+        "iseloomustama",
+        "kulu",
+        "järjepidavus",
         "sünnijärgne kodakondsus",
-        "kulude hüvitamine",
-        "riigieelarve eelnõu",
         "volituste taastumine",
-        "tagasi kutsuma"
+        "täidesaatev riigivõim"
       ],
       "characters": [],
       "idea": "",
@@ -10248,24 +10488,24 @@
       "repeat": [
         "kuuluma",
         "saal",
-        "ühetaoline",
-        "Riigikogu koosseis",
-        "kestvalt",
-        "peaminister",
-        "ametisse nimetama",
-        "viiendik",
-        "Riigikogu liige",
-        "häälteenamus",
-        "Eesti Panga nõukogu",
-        "suhtlemine",
-        "seadma",
-        "üle poole",
-        "usuvabadus",
-        "Vabariigi Valitsuse istung",
-        "eelistama",
-        "seaduste avaldamine ettenähtud korras",
-        "eralelu",
-        "üldjoon"
+        "järgnema",
+        "riigiamet",
+        "võimetu",
+        "nõukogu",
+        "deklaratsioon",
+        "erakorraline istungjärk",
+        "sünnijärgne",
+        "avalik istung",
+        "töötulu",
+        "auaste",
+        "kahekolmandikuline enamus",
+        "umbusaldust avaldama",
+        "sõnaõigus",
+        "Riigikogu korralised valimised",
+        "riigiametis olema",
+        "äranägemine",
+        "välja kuulutama",
+        "kaitseväe juhtkond"
       ],
       "characters": [],
       "idea": "",
@@ -10298,24 +10538,24 @@
       "repeat": [
         "seadusandlik",
         "vaikne",
-        "järgnema",
-        "riigiamet",
-        "nimetamine",
-        "esimees",
-        "Eesti Pank",
+        "kandideerima",
+        "mandaat",
+        "asendusliige",
+        "aruanne",
         "seadusandlus",
-        "otsustusvõimelisus",
-        "kahekolmandikuline",
-        "Eesti Panga president",
-        "agressioon",
-        "ülesseadmine",
-        "umbusaldus",
-        "muud ülesanded",
-        "avaldamine",
-        "viibimine",
-        "seaduseelnõu algatama",
-        "äranägemine",
-        "sisse seadma"
+        "Riigikogu esimees",
+        "olulised riigielu küsimused",
+        "volitusi andma",
+        "tabama",
+        "esindama",
+        "kandidaatide ülesseadmine",
+        "tagasi astuma",
+        "riigisekretär",
+        "Riigikogu valimised",
+        "elanikkond",
+        "erakorraline seisukord",
+        "föderatiivne",
+        "kulu"
       ],
       "characters": [],
       "idea": "",
@@ -10348,24 +10588,24 @@
       "repeat": [
         "täidesaatev",
         "otsus",
-        "kandideerima",
-        "mandaat",
-        "võimetu",
-        "nõukogu",
-        "deklaratsioon",
-        "erakorraline istungjärk",
-        "sisepoliitika",
-        "avalik istung",
-        "töötulu",
-        "auaste",
-        "hääletusvoor",
-        "ustavus",
-        "ülesandeid täitma",
-        "valitus",
-        "riigiametis olema",
-        "kohtumenetlus",
-        "seaduslik viibimine",
-        "hümn"
+        "proportsionaalsus",
+        "organ",
+        "ennetähtaegne",
+        "autasu",
+        "aruannet kinnitama",
+        "peaministri kandidaati määrama",
+        "valima kellegi hulgast",
+        "peaministri kandidaat",
+        "koosseisu enamus",
+        "sõjaväeline",
+        "kurjategijat tabama",
+        "asendama",
+        "osa võtma",
+        "riigielu küsimus",
+        "õigustama",
+        "Riigikogu liikme tasu",
+        "üldjuht",
+        "kulude hüvitamine"
       ],
       "characters": [],
       "idea": "",
@@ -10398,24 +10638,24 @@
       "repeat": [
         "riigipea",
         "juus",
-        "proportsionaalsus",
-        "organ",
-        "asendusliige",
-        "aruanne",
-        "registrerim",
-        "Riigikogu esimees",
-        "olulised riigielu küsimused",
-        "volitusi andma",
-        "suhtlema",
-        "esindama",
-        "kahekolmandikuline enamus",
-        "umbusaldust avaldama",
-        "sõnaõigus",
-        "Riigikogu erakorralised valimised",
+        "erakorralised valimised",
+        "kaitseväeteenistuse kohustus",
+        "peatumine",
+        "diplomaatiline",
+        "kokku kutsuma",
+        "varaliste kohustuste võtmine",
+        "moodustamine",
+        "volituste lõppemine",
+        "kriminaalvastutusele võtma",
+        "armuandmine",
+        "volituste peatumine",
+        "valija",
+        "vabastama ametist",
         "üldiste huvide vastane",
-        "õigustama",
-        "välja kuulutama",
-        "üldjuht"
+        "salajane hääletus",
+        "eralelu",
+        "seaduslik viibimine",
+        "riigieelarve eelnõu"
       ],
       "characters": [],
       "idea": "",
@@ -10448,24 +10688,24 @@
       "repeat": [
         "jalutama",
         "sõltumatu olema",
-        "erakorralised valimised",
-        "poliitiline",
-        "ennetähtaegne",
-        "autasu",
-        "aruannet kinnitama",
-        "peaministri kandidaati määrama",
-        "valima kellegi hulgast",
-        "peaministri kandidaat",
-        "koosseisu enamus",
-        "sõjaväeline",
-        "kandidaatide ülesseadmine",
-        "tagasi astuma",
-        "riigisekretär",
-        "Riigikogu valimised",
-        "eelkõige",
-        "erakorraline seisukord",
-        "erapooletu",
-        "sünnijärgne kodakondsus"
+        "korralised valimised",
+        "mandaadiga seotud olema",
+        "asumine teise riigiametisse",
+        "riigielu",
+        "istungjärk",
+        "kodukord",
+        "fraktsioon",
+        "enamus",
+        "algatama",
+        "ametist vabastama",
+        "muudatus",
+        "rahvusvaheline suhtlemine",
+        "eelistama",
+        "usaldusküsimus",
+        "seadusi vastu võtma",
+        "ülalpeetav",
+        "äranägemise järgi",
+        "järjepidavus"
       ],
       "characters": [],
       "idea": "",
@@ -10498,24 +10738,24 @@
       "repeat": [
         "loss",
         "erakorraline",
-        "korralised valimised",
-        "kaitseväeteenistuse kohustus",
-        "peatumine",
-        "diplomaatiline",
-        "kokku kutsuma",
-        "varaliste kohustuste võtmine",
-        "moodustamine",
-        "volituste lõppemine",
-        "kriminaalvastutusele võtma",
-        "armuandmine",
-        "põhimõtte alusel",
-        "asendama",
-        "osa võtma",
-        "riigielu küsimus",
+        "volitus",
+        "taastumine",
+        "enne tähtaega",
+        "riigikontrolör",
+        "sisepoliitika",
+        "töökord",
+        "ühinema",
+        "akt",
+        "demobilisatsioon",
+        "diplomaatiline esindaja",
+        "usund",
+        "riigieelarve täitmine",
+        "vastane",
         "võrdsus",
-        "Riigikogu liikme tasu",
-        "ülalpeetav",
-        "kulu"
+        "elukeskkond",
+        "kohustuslik olema",
+        "kellegi eralellu sekkuma",
+        "sünnijärgne kodakondsus"
       ],
       "characters": [],
       "idea": "",
@@ -10547,25 +10787,25 @@
       "phrases": [],
       "repeat": [
         "Eesti Vabariik",
-        "korraline",
-        "volitus",
-        "mandaadiga seotud olema",
-        "asumine teise riigiametisse",
-        "riigielu",
-        "istungjärk",
-        "kodukord",
-        "fraktsioon",
-        "enamus",
-        "algatama",
-        "ametist vabastama",
-        "volituste peatumine",
-        "usund",
-        "vabastama ametist",
-        "usaldusküsimus",
-        "salajane hääletus",
-        "elukeskkond",
-        "erapooletu olema",
-        "ülemjuhataja"
+        "salajane",
+        "valimistulemus",
+        "riigikohus",
+        "kõrgeim kohus",
+        "seisukord",
+        "korraline istungjärk",
+        "hulgast",
+        "moodustamise kord",
+        "poolthääl",
+        "mobilisatsioon",
+        "hääletus",
+        "pühalik tõotus",
+        "diplomaat",
+        "kinnine istung",
+        "riiklik autasu",
+        "õigusvastane",
+        "poolthäälte enamus",
+        "iseloomustama",
+        "volituste taastumine"
       ],
       "characters": [],
       "idea": "",
@@ -10597,25 +10837,25 @@
       "phrases": [],
       "repeat": [
         "tegevus",
-        "salajane",
-        "valimistulemus",
-        "taastumine",
-        "enne tähtaega",
-        "riigikontrolör",
-        "riigisaladus",
-        "töökord",
-        "ühinema",
-        "akt",
-        "demobilisatsioon",
-        "diplomaatiline esindaja",
-        "muudatus",
-        "riigieelarve täitmine",
-        "diplomaat",
-        "vastane",
-        "seadusi vastu võtma",
-        "õigusvastane",
-        "äranägemise järgi",
-        "kulude hüvitamine"
+        "väljakuulutamine",
+        "ametivanne",
+        "lõppemine",
+        "valimiste väljakuulutamine",
+        "sõjaseisukord",
+        "valitsust moodustama",
+        "kodukorra seadus",
+        "viiendik Riigikogu koosseisust",
+        "arupärimine",
+        "seadlus",
+        "seadma",
+        "ülesandeid täitma",
+        "valitus",
+        "Vabariigi Valitsuse istung",
+        "vastu võtma",
+        "seaduste avaldamine ettenähtud korras",
+        "erapooletu",
+        "ülemjuhataja",
+        "ratifitseerima"
       ],
       "characters": [],
       "idea": "",
@@ -10647,25 +10887,25 @@
       "phrases": [],
       "repeat": [
         "kooskõla",
-        "väljakuulutamine",
-        "ametivanne",
-        "riigikohus",
-        "kõrgeim kohus",
-        "seisukord",
-        "korraline istungjärk",
-        "hulgast",
-        "moodustamise kord",
-        "poolthääl",
-        "mobilisatsioon",
-        "hääletama",
-        "usaldus",
-        "Riigikogu korralised valimised",
-        "valija",
-        "riiklik autasu",
-        "elanikkond",
-        "kohustuslik olema",
-        "kellegi eralellu sekkuma",
-        "riigieelarve eelnõu"
+        "otsene",
+        "Riigikogu istungit kokku kutsuma",
+        "kestvalt",
+        "peaminister",
+        "ametisse nimetama",
+        "viiendik",
+        "Riigikogu liige",
+        "häälteenamus",
+        "Eesti Panga nõukogu",
+        "suhtlemine",
+        "ülesseadmine",
+        "umbusaldus",
+        "muud ülesanded",
+        "avaldamine",
+        "eelkõige",
+        "seaduseelnõu algatama",
+        "üldjoon",
+        "sisse seadma",
+        "ratifitseerima"
       ],
       "characters": [],
       "idea": "",
@@ -10696,25 +10936,25 @@
       "phrases": [],
       "repeat": [
         "ekskursioon",
-        "otsene",
-        "Riigikogu istungit kokku kutsuma",
-        "lõppemine",
-        "valimiste väljakuulutamine",
-        "sõjaseisukord",
-        "valitsust moodustama",
-        "kodukorra seadus",
-        "viiendik Riigikogu koosseisust",
-        "arupärimine",
-        "seadlus",
-        "hääletus",
-        "rahvusvaheline suhtlemine",
-        "avalikkus",
-        "kinnine istung",
-        "vastu võtma",
+        "ühetaoline",
+        "Riigikogu koosseis",
+        "nimetamine",
+        "esimees",
+        "Eesti Pank",
+        "suhtlema",
+        "otsustusvõimelisus",
+        "kahekolmandikuline",
+        "Eesti Panga president",
+        "agressioon",
+        "hääletusvoor",
+        "usuvabadus",
+        "Vabariigi Valituse määrus",
+        "viibimine",
         "võrdõiguslikkus",
-        "poolthäälte enamus",
-        "föderatiivne",
-        "iseloomustama"
+        "kohtumenetlus",
+        "erapooletu olema",
+        "juhtkond",
+        "denonsseerima"
       ],
       "characters": [],
       "idea": "",
@@ -10754,20 +10994,20 @@
         "noorus",
         "vabastamine",
         "minister",
-        "piiramine",
-        "lojaalsus",
-        "valitsusasutus",
-        "alaline elamisõigus",
-        "makstav",
-        "keeleseadus",
+        "läbiotsimine",
+        "kodakondsuse seadus",
+        "kirjalik",
+        "legaalne püsiv sissetulek",
+        "saadav",
+        "selgitama",
         "aegumatu",
-        "seadusi täitma",
-        "riigikord",
-        "otsustamine",
-        "pikaajalise elaniku elamisluba",
-        "piiratud olema",
+        "läbima",
+        "põhiõigus",
+        "kohaldamata jätma",
+        "moodus",
         "parlament",
-        "pereliige"
+        "trahv",
+        "õigussüsteem"
       ],
       "characters": [],
       "idea": "",
@@ -10804,22 +11044,22 @@
         "pikaajaline",
         "Eesti Vabariigi põhiseadus",
         "taastamine",
-        "kättesaadavus",
+        "lojaalsus",
         "tähtaeg",
-        "lapsendatud",
-        "kodakondsuse seadus",
-        "kirjalik",
-        "legaalne püsiv sissetulek",
-        "saadav",
-        "selgitama",
-        "läbiotsimine",
-        "tingimused ning kord",
-        "pädevusse kuuluma",
-        "vabastatud",
-        "püsivalt elama",
-        "ära võtma",
-        "kodakondsuse taastamise otsustamine",
-        "kuriteos süüdi mõistma"
+        "lojaalne olema",
+        "Vabariigi Valitsuse määrus",
+        "kirjalikku nõuet esitama",
+        "omavalitsuse asutus",
+        "stipendium",
+        "õiguste piiramine",
+        "meelevaldne",
+        "seadusi täitma",
+        "riigikord",
+        "otsustamine",
+        "pikaajalise elaniku elamisluba",
+        "piiratud olema",
+        "pereliige",
+        "positsioon"
       ],
       "characters": [],
       "idea": "",
@@ -10858,20 +11098,20 @@
         "taastama",
         "kodakondsusest vabastamine",
         "esindaja",
-        "lapsendatud laps",
-        "Vabariigi Valitsuse määrus",
-        "kirjalikku nõuet esitama",
-        "õiguste piiramine",
-        "stipendium",
-        "registreeritud elukoht",
-        "seadusandlik riigivõim",
-        "koosseis",
-        "vastavalt põhiseadusele",
-        "kodakondsuse andmise otsustamine",
-        "jagamatu",
-        "tervik",
-        "vabastatud olema",
-        "ühtne"
+        "õigus hääletada",
+        "loobuma",
+        "kodakondsuse andmine",
+        "ülal pidama",
+        "äritegevus",
+        "välja selgitama",
+        "seaduse alusel makstavad toetused",
+        "tingimused ning kord",
+        "pädevusse kuuluma",
+        "vabastatud",
+        "püsivalt elama",
+        "ära võtma",
+        "kodakondsuse taastamise otsustamine",
+        "sünnilt Eesti kodanik"
       ],
       "characters": [],
       "idea": "",
@@ -10910,20 +11150,20 @@
         "jõustumine",
         "omandama kodakondsust",
         "loobumine",
-        "ära hoidma",
-        "loobuma",
-        "kodakondsuse andmine",
-        "üldistes huvides olema",
-        "äritegevus",
-        "välja selgitama",
-        "sisemine asjaajamine",
-        "pädevus",
-        "teene",
-        "vabastama kodakondsusest",
-        "menetlema",
-        "omandiõigus",
-        "õhuruum",
-        "piinamine"
+        "maa-ala",
+        "kodakondsustunnistus",
+        "alaline",
+        "tulu",
+        "omandist saadav tulu",
+        "kinnitama",
+        "üldtunnustatud põhimõte",
+        "koosseis",
+        "vastavalt põhiseadusele",
+        "kodakondsuse andmise otsustamine",
+        "jagamatu",
+        "tervik",
+        "vabastatud olema",
+        "ühtne"
       ],
       "characters": [],
       "idea": "",
@@ -10961,21 +11201,21 @@
         "keeruline",
         "kaotamine",
         "määrus",
-        "sõjavägi",
-        "lojaalne olema",
-        "kodakondsustunnistus",
-        "alaline",
-        "tulu",
-        "omandist saadav tulu",
-        "kinnitama",
-        "vabastama",
-        "seotud",
-        "maakohus",
-        "kodakondsuse saamine eriliste teenete eest",
-        "säästlikult kasutama",
-        "omandiõiguse seadus",
+        "kodakondsuse taastamine",
+        "ära hoidma",
+        "loobuma kodakondsusest",
+        "legaalne",
+        "toetus",
+        "püsiv sissetulek",
+        "hüvitis",
+        "seadusandlik riigivõim",
+        "pädevus",
+        "teene",
+        "vabastama kodakondsusest",
+        "omandiõigus",
         "perekonnaelu",
-        "kuriteos süüdi olema"
+        "õhuruum",
+        "prokurör"
       ],
       "characters": [],
       "idea": "",
@@ -11013,21 +11253,21 @@
         "kontrollima",
         "kodakondsuse kaotamine",
         "esitama",
-        "kodakondsuse taastamine",
+        "kodakondsusest loobumine",
+        "üksus",
         "üks ja sama",
-        "loobuma kodakondsusest",
-        "legaalne",
-        "toetus",
-        "püsiv sissetulek",
-        "hüvitis",
-        "riigieelarve",
-        "koordineerima",
-        "eriline teene",
-        "haldusjaotus",
-        "piiratud",
-        "südametunnistuse vabadus",
-        "sünnilt Eesti kodanik",
-        "Vabariigi Valitsuse korraldus"
+        "elamisõigus",
+        "elatis",
+        "koostama",
+        "registreeritud elukoht",
+        "vabastama",
+        "seotud",
+        "menetlema",
+        "kodakondsuse saamine eriliste teenete eest",
+        "omandiõiguse seadus",
+        "sisemine asjaajamine",
+        "piinamine",
+        "kuriteos süüdi mõistma"
       ],
       "characters": [],
       "idea": "",
@@ -11065,21 +11305,21 @@
         "võitma",
         "kodakondsuse saamine",
         "kehtestama",
-        "kodakondsusest loobumine",
-        "üksus",
-        "ülal pidama",
-        "elamisõigus",
-        "elatis",
-        "koostama",
-        "seaduse alusel makstavad toetused",
-        "läbima",
-        "põhiõigus",
-        "kohaldamata jätma",
-        "meelevaldne",
-        "moodus",
-        "trahv",
-        "õigussüsteem",
-        "teine kohtuaste"
+        "piiramine",
+        "maakohus",
+        "valitsusasutus",
+        "alaline elamisõigus",
+        "makstav",
+        "keeleseadus",
+        "üldistes huvides olema",
+        "riigieelarve",
+        "koordineerima",
+        "eriline teene",
+        "haldusjaotus",
+        "piiratud",
+        "säästlikult kasutama",
+        "südametunnistuse vabadus",
+        "Vabariigi Valitsuse korraldus"
       ],
       "characters": [],
       "idea": "",

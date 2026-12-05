@@ -1,0 +1,2809 @@
+{
+  "id": "0083",
+  "slot": "s083",
+  "stage": 1,
+  "area": 2,
+  "type": "serial",
+  "title": "Viimane tants",
+  "law": [
+    "ps-50"
+  ],
+  "editions": {
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "cast": {
+    "organiser": {
+      "name": "Halyna",
+      "voice": "vesta",
+      "note": "a teacher at a Ukrainian Sunday school in Tallinn, organiser of a Ukrainian cultural evening"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Laupäeva õhtul, 20. veebruaril, viisid Katja ja Maksim Lisa ühte Tallinna kultuurimajja, kus oli ukraina kultuuriõhtu.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Laupäeva",
+          "l": "laupäev",
+          "p": "S",
+          "parts": [
+            "laug",
+            "päev"
+          ]
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "20.",
+          "l": "20.",
+          "p": "O"
+        },
+        {
+          "f": "veebruaril",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "viisid",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "Katja",
+          "l": "Katja",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Maksim",
+          "l": "Maksim",
+          "p": "H"
+        },
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "ühte",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "Tallinna",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": "kultuurimajja",
+          "l": "kultuurimaja",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "maja"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": "kultuuriõhtu",
+          "l": "kultuuriõhtu",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "õhtu"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saal oli peaaegu täis.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Saal",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "peaaegu",
+          "l": "peaaegu",
+          "p": "D",
+          "parts": [
+            "pea",
+            "aegu"
+          ]
+        },
+        {
+          "f": "täis",
+          "l": "täis",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Saalis räägiti ukraina, vene ja eesti keelt.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Saalis",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": "räägiti",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vene",
+          "l": "vene",
+          "p": "G"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Katja oli küpsetanud kolm kooki: need olid tema kingitus kõigile.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Katja",
+          "l": "Katja",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "küpsetanud",
+          "l": "küpsetama",
+          "p": "V",
+          "alt": [
+            "küpsetanud"
+          ]
+        },
+        {
+          "f": "kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "kooki",
+          "l": "kook",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "kingitus",
+          "l": "kingitus",
+          "p": "S"
+        },
+        {
+          "f": "kõigile",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Õhtu korraldas Halyna, kes oli ukraina pühapäevakooli õpetaja.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Õhtu",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "korraldas",
+          "l": "korraldama",
+          "p": "V"
+        },
+        {
+          "f": "Halyna",
+          "l": "Halyna",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": "pühapäevakooli",
+          "l": "pühapäevakool",
+          "p": "S",
+          "parts": [
+            "püha",
+            "päev",
+            "kool"
+          ]
+        },
+        {
+          "f": "õpetaja",
+          "l": "õpetaja",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Enne algust tervitas korraldaja pealtvaatajaid, kes olid tulnud vaatama ja kuulama.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Enne",
+          "l": "enne",
+          "p": "K"
+        },
+        {
+          "f": "algust",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": "tervitas",
+          "l": "tervitama",
+          "p": "V"
+        },
+        {
+          "f": "korraldaja",
+          "l": "korraldaja",
+          "p": "S"
+        },
+        {
+          "f": "pealtvaatajaid",
+          "l": "pealtvaataja",
+          "p": "S",
+          "parts": [
+            "pealt",
+            "vaataja"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tulnud",
+          "l": "tulema",
+          "p": "V",
+          "alt": [
+            "tulnud"
+          ]
+        },
+        {
+          "f": "vaatama",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kuulama",
+          "l": "kuulama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "katja",
+      "text": "„Halyna pühapäevakoolis õpetatakse lastele ukraina keelt ja laule.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Halyna",
+          "l": "Halyna",
+          "p": "H"
+        },
+        {
+          "f": "pühapäevakoolis",
+          "l": "pühapäevakool",
+          "p": "S",
+          "parts": [
+            "püha",
+            "päev",
+            "kool"
+          ]
+        },
+        {
+          "f": "õpetatakse",
+          "l": "õpetama",
+          "p": "V"
+        },
+        {
+          "f": "lastele",
+          "l": "laps",
+          "p": "S"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "organiser",
+      "text": "„Tere tulemast! Täna on laval meie esinejad: koor ja rahvatantsurühm.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tere",
+          "l": "tere",
+          "p": "I"
+        },
+        {
+          "f": "tulemast",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Täna",
+          "l": "täna",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "laval",
+          "l": "lava",
+          "p": "S"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "esinejad",
+          "l": "esineja",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "koor",
+          "l": "koor",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "rahvatantsurühm",
+          "l": "rahvatantsurühm",
+          "p": "S",
+          "parts": [
+            "rahvas",
+            "tants",
+            "rühm"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõigepealt lauldi vanu ukraina laule.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Kõigepealt",
+          "l": "kõigepealt",
+          "p": "D",
+          "parts": [
+            "kõige",
+            "pealt"
+          ]
+        },
+        {
+          "f": "lauldi",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "vanu",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "ukraina",
+          "l": "ukraina",
+          "p": "G"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Halyna laulis koos kooriga mälu järgi, ilma paberita.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Halyna",
+          "l": "Halyna",
+          "p": "H"
+        },
+        {
+          "f": "laulis",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "koos",
+          "l": "koos",
+          "p": "K"
+        },
+        {
+          "f": "kooriga",
+          "l": "koor",
+          "p": "S"
+        },
+        {
+          "f": "mälu",
+          "l": "mälu",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "paberita",
+          "l": "paber",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lisa ei mõistnud kõiki sõnu, aga meloodiad olid ilusad ja natuke kurvad.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "mõistnud",
+          "l": "mõistma",
+          "p": "V",
+          "alt": [
+            "mõistnud"
+          ]
+        },
+        {
+          "f": "kõiki",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "sõnu",
+          "l": "sõna",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "meloodiad",
+          "l": "meloodia",
+          "p": "S"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ilusad",
+          "l": "ilus",
+          "p": "A"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "natuke",
+          "l": "natuke",
+          "p": "D"
+        },
+        {
+          "f": "kurvad",
+          "l": "kurb",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Üks laul rääkis mehest, kes istus kaugel vanglas ja mõtles oma emale.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "laul",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "mehest",
+          "l": "mees",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "istus",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "kaugel",
+          "l": "kaugel",
+          "p": "D"
+        },
+        {
+          "f": "vanglas",
+          "l": "vangla",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "mõtles",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "emale",
+          "l": "ema",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "katja",
+      "text": "„Seda meloodiat laulis mulle vanaema.“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "meloodiat",
+          "l": "meloodia",
+          "p": "S"
+        },
+        {
+          "f": "laulis",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "mulle",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis tulid lavale tantsijad.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "tulid",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "lavale",
+          "l": "lava",
+          "p": "S"
+        },
+        {
+          "f": "tantsijad",
+          "l": "tantsija",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Neil olid valged kostüümid punaste lilledega ja tüdrukutel olid lilled ka juustes.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Neil",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "valged",
+          "l": "valge",
+          "p": "A"
+        },
+        {
+          "f": "kostüümid",
+          "l": "kostüüm",
+          "p": "S"
+        },
+        {
+          "f": "punaste",
+          "l": "punane",
+          "p": "A"
+        },
+        {
+          "f": "lilledega",
+          "l": "lill",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tüdrukutel",
+          "l": "tüdruk",
+          "p": "S"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "lilled",
+          "l": "lill",
+          "p": "S"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "juustes",
+          "l": "juus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Kas need on rahvuslikud kostüümid?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "rahvuslikud",
+          "l": "rahvuslik",
+          "p": "A"
+        },
+        {
+          "f": "kostüümid",
+          "l": "kostüüm",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "organiser",
+      "text": "„Jah. Iga esineja hoiab oma kostüümi nagu kallist asja. Rahvatants on meie jaoks rohkem kui tants.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "esineja",
+          "l": "esineja",
+          "p": "S"
+        },
+        {
+          "f": "hoiab",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "kostüümi",
+          "l": "kostüüm",
+          "p": "S"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "kallist",
+          "l": "kallis",
+          "p": "A"
+        },
+        {
+          "f": "asja",
+          "l": "asi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Rahvatants",
+          "l": "rahvatants",
+          "p": "S",
+          "parts": [
+            "rahvas",
+            "tants"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "jaoks",
+          "l": "jaoks",
+          "p": "K"
+        },
+        {
+          "f": "rohkem",
+          "l": "rohkem",
+          "p": "D"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "tants",
+          "l": "tants",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast esimest osa pakuti teed ja Katja koogid söödi nii kiiresti ära, et peaaegu midagi ei jäänud järele.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "esimest",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "osa",
+          "l": "osa",
+          "p": "S"
+        },
+        {
+          "f": "pakuti",
+          "l": "pakkuma",
+          "p": "V"
+        },
+        {
+          "f": "teed",
+          "l": "tee",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Katja",
+          "l": "Katja",
+          "p": "H"
+        },
+        {
+          "f": "koogid",
+          "l": "kook",
+          "p": "S"
+        },
+        {
+          "f": "söödi",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "kiiresti",
+          "l": "kiiresti",
+          "p": "D"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "peaaegu",
+          "l": "peaaegu",
+          "p": "D",
+          "parts": [
+            "pea",
+            "aegu"
+          ]
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "jäänud",
+          "l": "jääma",
+          "p": "V",
+          "alt": [
+            "jäänud"
+          ]
+        },
+        {
+          "f": "järele",
+          "l": "järele",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Halyna tuli nende lauda.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Halyna",
+          "l": "Halyna",
+          "p": "H"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "nende",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "lauda",
+          "l": "laud",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "organiser",
+      "text": "„Sellised üritused hoiavad elus meie rahvuskultuuri: keelt, laule ja rahvatantsu. Iga üritus on väike pühapäevakool.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sellised",
+          "l": "selline",
+          "p": "P"
+        },
+        {
+          "f": "üritused",
+          "l": "üritus",
+          "p": "S"
+        },
+        {
+          "f": "hoiavad",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "elus",
+          "l": "elu",
+          "p": "S"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "rahvuskultuuri",
+          "l": "rahvuskultuur",
+          "p": "S",
+          "parts": [
+            "rahvus",
+            "kultuur"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "rahvatantsu",
+          "l": "rahvatants",
+          "p": "S",
+          "parts": [
+            "rahvas",
+            "tants"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "üritus",
+          "l": "üritus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "pühapäevakool",
+          "l": "pühapäevakool",
+          "p": "S",
+          "parts": [
+            "püha",
+            "päev",
+            "kool"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "katja",
+      "text": "„Minu vanaema ütles: kes laulab oma vanaema laule, see ei ole kunagi kodust kaugel.“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "laulab",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "kodust",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "kaugel",
+          "l": "kaugel",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Minu vanaisa laulis mulle eesti laule, mida ta oli Tartus õppinud. Neid ma mäletan veel praegu.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vanaisa",
+          "l": "vanaisa",
+          "p": "S",
+          "parts": [
+            "vana",
+            "isa"
+          ]
+        },
+        {
+          "f": "laulis",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "mulle",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "laule",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Tartus",
+          "l": "Tartu",
+          "p": "H"
+        },
+        {
+          "f": "õppinud",
+          "l": "õppima",
+          "p": "V",
+          "alt": [
+            "õppinud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Neid",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "mäletan",
+          "l": "mäletama",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "praegu",
+          "l": "praegu",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Eile kirjutasin sellest kirjandi. Paragrahv 49: igaühel on õigus säilitada oma rahvuskuuluvus. Ja paragrahv 50 ütleb, et vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eile",
+          "l": "eile",
+          "p": "D"
+        },
+        {
+          "f": "kirjutasin",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "sellest",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kirjandi",
+          "l": "kirjand",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "49",
+          "l": "49",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "igaühel",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "säilitada",
+          "l": "säilitama",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "rahvuskuuluvus",
+          "l": "rahvuskuuluvus",
+          "p": "S",
+          "parts": [
+            "rahvus",
+            "kuuluvus"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "50",
+          "l": "50",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "vähemusrahvustel",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "luua",
+          "l": "looma",
+          "p": "V"
+        },
+        {
+          "f": "rahvuskultuuri",
+          "l": "rahvuskultuur",
+          "p": "S",
+          "parts": [
+            "rahvus",
+            "kultuur"
+          ]
+        },
+        {
+          "f": "huvides",
+          "l": "huvi",
+          "p": "S"
+        },
+        {
+          "f": "omavalitsusasutusi",
+          "l": "omavalitsusasutus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus",
+            "asutus"
+          ]
+        },
+        {
+          "f": "vähemusrahvuste",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "kultuurautonoomia",
+          "l": "kultuurautonoomia",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "autonoomia"
+          ]
+        },
+        {
+          "f": "seaduses",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "sätestatud",
+          "l": "sätestatud",
+          "p": "A",
+          "alt": [
+            "sätestama"
+          ]
+        },
+        {
+          "f": "tingimustel",
+          "l": "tingimus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "korras",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Kultuurautonoomia? Mis see on?“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kultuurautonoomia",
+          "l": "kultuurautonoomia",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "autonoomia"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "organiser",
+      "text": "„Kultuurautonoomia tähendab, et vähemusrahvus võib oma rahvuskultuuri huvides luua omavalitsusasutusi. Aga kes võib omavalitsusasutuse luua, seda ütlevad selle seaduse tingimused, mitte mina. Mina olen õpetaja, mitte seadusandlik võim.“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kultuurautonoomia",
+          "l": "kultuurautonoomia",
+          "p": "S",
+          "parts": [
+            "kultuur",
+            "autonoomia"
+          ]
+        },
+        {
+          "f": "tähendab",
+          "l": "tähendama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "vähemusrahvus",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "rahvuskultuuri",
+          "l": "rahvuskultuur",
+          "p": "S",
+          "parts": [
+            "rahvus",
+            "kultuur"
+          ]
+        },
+        {
+          "f": "huvides",
+          "l": "huvi",
+          "p": "S"
+        },
+        {
+          "f": "luua",
+          "l": "looma",
+          "p": "V"
+        },
+        {
+          "f": "omavalitsusasutusi",
+          "l": "omavalitsusasutus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus",
+            "asutus"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "omavalitsusasutuse",
+          "l": "omavalitsusasutus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus",
+            "asutus"
+          ]
+        },
+        {
+          "f": "luua",
+          "l": "looma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ütlevad",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "seaduse",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "tingimused",
+          "l": "tingimus",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õpetaja",
+          "l": "õpetaja",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": "seadusandlik",
+          "l": "seadusandlik",
+          "p": "A",
+          "parts": [
+            "seadus",
+            "andlik"
+          ]
+        },
+        {
+          "f": "võim",
+          "l": "võim",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Õhtu lõpus ei saanud tantsijad kokku leppida, kas viimane tants on kiire või aeglane.",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "Õhtu",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "saanud",
+          "l": "saama",
+          "p": "V",
+          "alt": [
+            "saanud"
+          ]
+        },
+        {
+          "f": "tantsijad",
+          "l": "tantsija",
+          "p": "S"
+        },
+        {
+          "f": "kokku",
+          "l": "kokku",
+          "p": "D"
+        },
+        {
+          "f": "leppida",
+          "l": "leppima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "viimane",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "tants",
+          "l": "tants",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kiire",
+          "l": "kiire",
+          "p": "A"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "aeglane",
+          "l": "aeglane",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis korraldas Halyna pealtvaatajate seas rahvahääletuse.",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "korraldas",
+          "l": "korraldama",
+          "p": "V"
+        },
+        {
+          "f": "Halyna",
+          "l": "Halyna",
+          "p": "H"
+        },
+        {
+          "f": "pealtvaatajate",
+          "l": "pealtvaataja",
+          "p": "S",
+          "parts": [
+            "pealt",
+            "vaataja"
+          ]
+        },
+        {
+          "f": "seas",
+          "l": "seas",
+          "p": "K"
+        },
+        {
+          "f": "rahvahääletuse",
+          "l": "rahvahääletus",
+          "p": "S",
+          "parts": [
+            "rahvas",
+            "hääletus"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "organiser",
+      "text": "„Kes tahab kiiret tantsu, tõstke käsi!“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "tahab",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "kiiret",
+          "l": "kiire",
+          "p": "A"
+        },
+        {
+          "f": "tantsu",
+          "l": "tants",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tõstke",
+          "l": "tõstma",
+          "p": "V"
+        },
+        {
+          "f": "käsi",
+          "l": "käsi",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Peaaegu kõik käed tõusid üles.",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "Peaaegu",
+          "l": "peaaegu",
+          "p": "D",
+          "parts": [
+            "pea",
+            "aegu"
+          ]
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "käed",
+          "l": "käsi",
+          "p": "S"
+        },
+        {
+          "f": "tõusid",
+          "l": "tõusma",
+          "p": "V"
+        },
+        {
+          "f": "üles",
+          "l": "üles",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Korraldaja luges käed kokku ja naeris.",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "Korraldaja",
+          "l": "korraldaja",
+          "p": "S"
+        },
+        {
+          "f": "luges",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "käed",
+          "l": "käsi",
+          "p": "S"
+        },
+        {
+          "f": "kokku",
+          "l": "kokku",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "naeris",
+          "l": "naerma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Demokraatlik vabariik, nagu põhiseaduses!“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Demokraatlik",
+          "l": "demokraatlik",
+          "p": "A",
+          "parts": [
+            "demo",
+            "kraatlik"
+          ]
+        },
+        {
+          "f": "vabariik",
+          "l": "vabariik",
+          "p": "S",
+          "parts": [
+            "vaba",
+            "riik"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "põhiseaduses",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lisa läks muidugi tantsu.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "läks",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "muidugi",
+          "l": "muidugi",
+          "p": "D"
+        },
+        {
+          "f": "tantsu",
+          "l": "tants",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tantsijad võtsid tal käest kinni ja kogu saal laulis kaasa.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Tantsijad",
+          "l": "tantsija",
+          "p": "S"
+        },
+        {
+          "f": "võtsid",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "tal",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "käest",
+          "l": "käsi",
+          "p": "S"
+        },
+        {
+          "f": "kinni",
+          "l": "kinni",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kogu",
+          "l": "kogu",
+          "p": "A"
+        },
+        {
+          "f": "saal",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": "laulis",
+          "l": "laulma",
+          "p": "V"
+        },
+        {
+          "f": "kaasa",
+          "l": "kaasa",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Pärast koolivaheaega, 1. märtsil, räägin gümnaasiumis, et olin esimest korda esineja!“",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "koolivaheaega",
+          "l": "koolivaheaeg",
+          "p": "S",
+          "parts": [
+            "kool",
+            "vahe",
+            "aeg"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "1.",
+          "l": "1.",
+          "p": "O"
+        },
+        {
+          "f": "märtsil",
+          "l": "märts",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "räägin",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "gümnaasiumis",
+          "l": "gümnaasium",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "olin",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "esimest",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "korda",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "esineja",
+          "l": "esineja",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "kultuurautonoomia",
+      "lemma": "kultuurautonoomia",
+      "translation": "культурная автономия"
+    },
+    {
+      "form": "rahvuskultuuri",
+      "lemma": "rahvuskultuur",
+      "translation": "национальная культура"
+    },
+    {
+      "form": "Rahvatants",
+      "lemma": "rahvatants",
+      "translation": "народный танец"
+    },
+    {
+      "form": "tantsijad",
+      "lemma": "tantsija",
+      "translation": "танцор, танцовщица"
+    },
+    {
+      "form": "esinejad",
+      "lemma": "esineja",
+      "translation": "исполнитель, выступающий"
+    },
+    {
+      "form": "pealtvaatajaid",
+      "lemma": "pealtvaataja",
+      "translation": "зритель"
+    },
+    {
+      "form": "kostüümid",
+      "lemma": "kostüüm",
+      "translation": "костюм"
+    },
+    {
+      "form": "meloodiad",
+      "lemma": "meloodia",
+      "translation": "мелодия"
+    },
+    {
+      "form": "korraldaja",
+      "lemma": "korraldaja",
+      "translation": "организатор"
+    },
+    {
+      "form": "üritused",
+      "lemma": "üritus",
+      "translation": "мероприятие"
+    },
+    {
+      "form": "korraldas rahvahääletuse",
+      "lemma": "rahvahääletust korraldama",
+      "translation": "проводить референдум (народное голосование)"
+    },
+    {
+      "form": "vähemusrahvuste kultuurautonoomia",
+      "lemma": "vähemusrahvuste kultuurautonoomia",
+      "translation": "культурная автономия национальных меньшинств"
+    },
+    {
+      "form": "omavalitsusasutusi",
+      "lemma": "omavalitsusasutus",
+      "translation": "учреждение самоуправления"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras. (§ 50)",
+      "ref": "ps-50"
+    },
+    {
+      "text": "Igaühel on õigus säilitada oma rahvuskuuluvus. (§ 49)",
+      "ref": "ps-49"
+    },
+    {
+      "text": "Riigiasutused, kohalikud omavalitsused ja nende ametiisikud ei tohi Eesti kodaniku vaba tahte vastaselt koguda ega talletada andmeid tema veendumuste kohta. (§ 42)",
+      "ref": "ps-42"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kellel on põhiseaduse § 50 järgi õigus luua rahvuskultuuri huvides omavalitsusasutusi?",
+      "options": [
+        "vähemusrahvustel",
+        "kirikutel ja usuühingutel",
+        "kohalikel omavalitsustel",
+        "Vabariigi Valitsusel"
+      ],
+      "answer": 0,
+      "explanation": "§ 50 ütleb: vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras.",
+      "ref": "ps-50"
+    },
+    {
+      "type": "truefalse",
+      "text": "Kohalik omavalitsus tohib Eesti kodaniku vaba tahte vastaselt koguda andmeid tema veendumuste kohta.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "§ 42 ütleb: riigiasutused, kohalikud omavalitsused ja nende ametiisikud ei tohi Eesti kodaniku vaba tahte vastaselt koguda ega talletada andmeid tema veendumuste kohta.",
+      "ref": "ps-42"
+    }
+  ],
+  "audio": {
+    "story": "audio/0083/story.mp3",
+    "law": "audio/0083/law.mp3",
+    "timings": "audio/0083/timings.json"
+  }
+}

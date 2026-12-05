@@ -1,0 +1,178 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 148.295,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 6.914
+      },
+      {
+        "segment": 1,
+        "start": 7.214,
+        "end": 11.208
+      },
+      {
+        "segment": 2,
+        "start": 11.908,
+        "end": 16.459
+      },
+      {
+        "segment": 3,
+        "start": 16.759,
+        "end": 21.926
+      },
+      {
+        "segment": 4,
+        "start": 22.226,
+        "end": 25.639
+      },
+      {
+        "segment": 5,
+        "start": 26.339,
+        "end": 30.981
+      },
+      {
+        "segment": 6,
+        "start": 31.681,
+        "end": 35.036
+      },
+      {
+        "segment": 7,
+        "start": 35.736,
+        "end": 41.541
+      },
+      {
+        "segment": 8,
+        "start": 42.241,
+        "end": 49.275
+      },
+      {
+        "segment": 9,
+        "start": 49.975,
+        "end": 52.657
+      },
+      {
+        "segment": 10,
+        "start": 53.357,
+        "end": 64.118
+      },
+      {
+        "segment": 11,
+        "start": 64.418,
+        "end": 67.436
+      },
+      {
+        "segment": 12,
+        "start": 68.136,
+        "end": 70.363
+      },
+      {
+        "segment": 13,
+        "start": 71.063,
+        "end": 75.649
+      },
+      {
+        "segment": 14,
+        "start": 76.349,
+        "end": 79.192
+      },
+      {
+        "segment": 15,
+        "start": 79.892,
+        "end": 81.32
+      },
+      {
+        "segment": 16,
+        "start": 82.02,
+        "end": 86.71
+      },
+      {
+        "segment": 17,
+        "start": 87.41,
+        "end": 95.617
+      },
+      {
+        "segment": 18,
+        "start": 95.917,
+        "end": 105.47
+      },
+      {
+        "segment": 19,
+        "start": 106.17,
+        "end": 110.082
+      },
+      {
+        "segment": 20,
+        "start": 110.782,
+        "end": 123.318
+      },
+      {
+        "segment": 21,
+        "start": 124.018,
+        "end": 126.827
+      },
+      {
+        "segment": 22,
+        "start": 127.527,
+        "end": 130.857
+      },
+      {
+        "segment": 23,
+        "start": 131.557,
+        "end": 132.602
+      },
+      {
+        "segment": 24,
+        "start": 133.302,
+        "end": 141.24
+      },
+      {
+        "segment": 25,
+        "start": 141.94,
+        "end": 144.9
+      },
+      {
+        "segment": 26,
+        "start": 145.2,
+        "end": 148.045
+      }
+    ]
+  },
+  "law": {
+    "file": "law.mp3",
+    "duration": 34.717,
+    "segments": [
+      {
+        "ref": "ps-46-lg1",
+        "from": 0,
+        "to": 120,
+        "start": 0.25,
+        "end": 7.529
+      },
+      {
+        "ref": "ps-46-lg1",
+        "from": 121,
+        "to": 153,
+        "start": 7.829,
+        "end": 9.617
+      },
+      {
+        "fact": 0,
+        "start": 10.317,
+        "end": 19.638
+      },
+      {
+        "fact": 1,
+        "start": 20.338,
+        "end": 26.049
+      },
+      {
+        "fact": 2,
+        "start": 26.749,
+        "end": 34.467
+      }
+    ]
+  }
+}
