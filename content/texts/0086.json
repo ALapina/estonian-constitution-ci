@@ -1,0 +1,3000 @@
+{
+  "id": "0086",
+  "slot": "s086",
+  "stage": 1,
+  "area": 2,
+  "type": "serial",
+  "title": "Ilma tõlgita",
+  "law": [
+    "ps-52"
+  ],
+  "editions": {
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Esmaspäeval, 22. veebruaril, tuli Nikolai pärast lõunat Ivanovite juurde.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Esmaspäeval",
+          "l": "esmaspäev",
+          "p": "S",
+          "parts": [
+            "esmas",
+            "päev"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "22.",
+          "l": "22.",
+          "p": "O"
+        },
+        {
+          "f": "veebruaril",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "lõunat",
+          "l": "lõuna",
+          "p": "S"
+        },
+        {
+          "f": "Ivanovite",
+          "l": "Ivanov",
+          "p": "H",
+          "alt": [
+            "Ivanovite"
+          ]
+        },
+        {
+          "f": "juurde",
+          "l": "juurde",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta hoidis käes valget ümbrikku ja tema nägu oli tõsine.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "hoidis",
+          "l": "hoidma",
+          "p": "V"
+        },
+        {
+          "f": "käes",
+          "l": "käsi",
+          "p": "S"
+        },
+        {
+          "f": "valget",
+          "l": "valge",
+          "p": "A"
+        },
+        {
+          "f": "ümbrikku",
+          "l": "ümbrik",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "nägu",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tõsine",
+          "l": "tõsine",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Sotsiaalkindlustusamet kirjutas mulle. Miks kutsub amet pensionäri bankettile?“",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sotsiaalkindlustusamet",
+          "l": "sotsiaalkindlustusamet",
+          "p": "S",
+          "parts": [
+            "sotsiaal",
+            "kindlustus",
+            "amet"
+          ]
+        },
+        {
+          "f": "kirjutas",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "mulle",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Miks",
+          "l": "miks",
+          "p": "D"
+        },
+        {
+          "f": "kutsub",
+          "l": "kutsuma",
+          "p": "V"
+        },
+        {
+          "f": "amet",
+          "l": "amet",
+          "p": "S"
+        },
+        {
+          "f": "pensionäri",
+          "l": "pensionär",
+          "p": "S"
+        },
+        {
+          "f": "bankettile",
+          "l": "bankett",
+          "p": "S",
+          "alt": [
+            "banketti"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kiri teavitas Nikolaid tema pensionist ja selle lõpus oli kirjas: „Palun täitke blankett.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Kiri",
+          "l": "Kiri",
+          "p": "H"
+        },
+        {
+          "f": "teavitas",
+          "l": "teavitama",
+          "p": "V"
+        },
+        {
+          "f": "Nikolaid",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "pensionist",
+          "l": "pension",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "lõpus",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kirjas",
+          "l": "kirjas",
+          "p": "D"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Palun",
+          "l": "paluma",
+          "p": "V"
+        },
+        {
+          "f": "täitke",
+          "l": "täitma",
+          "p": "V"
+        },
+        {
+          "f": "blankett",
+          "l": "blankett",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Vanaisa, see ei ole bankett, vaid blankett! Blankett on trükitud paber, kuhu tuleb kirjutada oma andmed.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vanaisa",
+          "l": "vanaisa",
+          "p": "S",
+          "parts": [
+            "vana",
+            "isa"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "bankett",
+          "l": "bankett",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vaid",
+          "l": "vaid",
+          "p": "J"
+        },
+        {
+          "f": "blankett",
+          "l": "blankett",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Blankett",
+          "l": "blankett",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "trükitud",
+          "l": "trükkima",
+          "p": "V",
+          "alt": [
+            "trükitud"
+          ]
+        },
+        {
+          "f": "paber",
+          "l": "paber",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kuhu",
+          "l": "kuhu",
+          "p": "D"
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "kirjutada",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "andmed",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ja mina tahtsin hommikul juba linnaosa valitsusse minna ja küsida, mis kell pidu algab!“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tahtsin",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "linnaosa",
+          "l": "linnaosa",
+          "p": "S",
+          "parts": [
+            "linn",
+            "osa"
+          ]
+        },
+        {
+          "f": "valitsusse",
+          "l": "valitsus",
+          "p": "S"
+        },
+        {
+          "f": "minna",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "küsida",
+          "l": "küsima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "kell",
+          "l": "kell",
+          "p": "S"
+        },
+        {
+          "f": "pidu",
+          "l": "pidu",
+          "p": "S"
+        },
+        {
+          "f": "algab",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "olga",
+      "text": "„Üks on pidu, teine on paber. Mõlemad on võõrsõnad: need on tulnud eesti keelde teistest keeltest.“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "pidu",
+          "l": "pidu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "paber",
+          "l": "paber",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mõlemad",
+          "l": "mõlema",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "võõrsõnad",
+          "l": "võõrsõna",
+          "p": "S",
+          "parts": [
+            "võõr",
+            "sõna"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tulnud",
+          "l": "tulema",
+          "p": "V",
+          "alt": [
+            "tulnud"
+          ]
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keelde",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "teistest",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "keeltest",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõik naersid ja Nikolai võttis jope sisemisest taskust oma vihiku.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "naersid",
+          "l": "naerma",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "võttis",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "jope",
+          "l": "jope",
+          "p": "S"
+        },
+        {
+          "f": "sisemisest",
+          "l": "sisemine",
+          "p": "A"
+        },
+        {
+          "f": "taskust",
+          "l": "tasku",
+          "p": "S"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "vihiku",
+          "l": "vihik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vihiku esimestel lehtedel olid eksami paragrahvid ja viimastel lehtedel oli tema enda sõnastik: uued sõnad ja nende tõlked.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Vihiku",
+          "l": "vihik",
+          "p": "S"
+        },
+        {
+          "f": "esimestel",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "lehtedel",
+          "l": "leht",
+          "p": "S"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eksami",
+          "l": "eksam",
+          "p": "S"
+        },
+        {
+          "f": "paragrahvid",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "viimastel",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "lehtedel",
+          "l": "leht",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "enda",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": "sõnastik",
+          "l": "sõnastik",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "uued",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "sõnad",
+          "l": "sõna",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nende",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "tõlked",
+          "l": "tõlge",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Panen sõnastikku kaks uut võõrsõna. Aga mis on teave?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Panen",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "sõnastikku",
+          "l": "sõnastik",
+          "p": "S"
+        },
+        {
+          "f": "kaks",
+          "l": "kaks",
+          "p": "N"
+        },
+        {
+          "f": "uut",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "võõrsõna",
+          "l": "võõrsõna",
+          "p": "S",
+          "parts": [
+            "võõr",
+            "sõna"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "teave",
+          "l": "teave",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Teave on sama mis informatsioon. Kui amet sind teavitab, annab ta sulle teavet.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teave",
+          "l": "teave",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sama",
+          "l": "sama",
+          "p": "P"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "informatsioon",
+          "l": "informatsioon",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "amet",
+          "l": "amet",
+          "p": "S"
+        },
+        {
+          "f": "sind",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "teavitab",
+          "l": "teavitama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "annab",
+          "l": "andma",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "sulle",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "teavet",
+          "l": "teave",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis peatus Nikolai sõrm kirja viimasel real.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "peatus",
+          "l": "peatuma",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "sõrm",
+          "l": "sõrm",
+          "p": "S"
+        },
+        {
+          "f": "kirja",
+          "l": "kiri",
+          "p": "S"
+        },
+        {
+          "f": "viimasel",
+          "l": "viimane",
+          "p": "A"
+        },
+        {
+          "f": "real",
+          "l": "rida",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Aga miks kirjutab riik mulle ainult eesti keeles? Ma olen ju kodakondsuseta.“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "miks",
+          "l": "miks",
+          "p": "D"
+        },
+        {
+          "f": "kirjutab",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "riik",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "mulle",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keeles",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ju",
+          "l": "ju",
+          "p": "D"
+        },
+        {
+          "f": "kodakondsuseta",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lisa otsis telefonist üles põhiseaduse ja luges ekraanilt paragrahvi 52.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "otsis",
+          "l": "otsima",
+          "p": "V"
+        },
+        {
+          "f": "telefonist",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "üles",
+          "l": "üles",
+          "p": "D"
+        },
+        {
+          "f": "põhiseaduse",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "luges",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "ekraanilt",
+          "l": "ekraan",
+          "p": "S"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "52.",
+          "l": "52.",
+          "p": "O"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Esimene lõige: riigiasutuste ja kohalike omavalitsuste asjaajamiskeel on eesti keel. See on keel, milles riigiasutus või omavalitsus oma tööd teeb.“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "riigiasutuste",
+          "l": "riigiasutus",
+          "p": "S",
+          "parts": [
+            "riik",
+            "asutus"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kohalike",
+          "l": "kohalik",
+          "p": "A"
+        },
+        {
+          "f": "omavalitsuste",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "asjaajamiskeel",
+          "l": "asjaajamiskeel",
+          "p": "S",
+          "parts": [
+            "asi",
+            "ajam",
+            "keel"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "milles",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "riigiasutus",
+          "l": "riigiasutus",
+          "p": "S",
+          "parts": [
+            "riik",
+            "asutus"
+          ]
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "omavalitsus",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "tööd",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ja kui inimesed räägivad mõnes kohas teist keelt?“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "inimesed",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "räägivad",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "mõnes",
+          "l": "mõni",
+          "p": "P"
+        },
+        {
+          "f": "kohas",
+          "l": "koht",
+          "p": "S",
+          "alt": [
+            "koha"
+          ]
+        },
+        {
+          "f": "teist",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Teine lõige: paikkondades, kus elanike enamiku keel ei ole eesti keel, võivad kohalikud omavalitsused seaduses sätestatud ulatuses ja korras kasutada sisemise asjaajamiskeelena selle paikkonna püsielanike enamiku keelt.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "paikkondades",
+          "l": "paikkond",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "elanike",
+          "l": "elanik",
+          "p": "S"
+        },
+        {
+          "f": "enamiku",
+          "l": "enamik",
+          "p": "S"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "võivad",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "kohalikud",
+          "l": "kohalik",
+          "p": "A"
+        },
+        {
+          "f": "omavalitsused",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "seaduses",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "sätestatud",
+          "l": "sätestatud",
+          "p": "A",
+          "alt": [
+            "sätestama"
+          ]
+        },
+        {
+          "f": "ulatuses",
+          "l": "ulatus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "korras",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "kasutada",
+          "l": "kasutama",
+          "p": "V"
+        },
+        {
+          "f": "sisemise",
+          "l": "sisemine",
+          "p": "A"
+        },
+        {
+          "f": "asjaajamiskeelena",
+          "l": "asjaajamiskeel",
+          "p": "S",
+          "parts": [
+            "asi",
+            "ajam",
+            "keel"
+          ]
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "paikkonna",
+          "l": "paikkond",
+          "p": "S"
+        },
+        {
+          "f": "püsielanike",
+          "l": "püsielanik",
+          "p": "S",
+          "parts": [
+            "püsi",
+            "elanik"
+          ]
+        },
+        {
+          "f": "enamiku",
+          "l": "enamik",
+          "p": "S"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "olga",
+      "text": "„Sisemine nagu sinu jope sisemine tasku: see on maja sees, omavalitsuse enda töö jaoks. Ja see lõige räägib kohalikest omavalitsustest, mitte riigiasutustest.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sisemine",
+          "l": "sisemine",
+          "p": "A"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "jope",
+          "l": "jope",
+          "p": "S"
+        },
+        {
+          "f": "sisemine",
+          "l": "sisemine",
+          "p": "A"
+        },
+        {
+          "f": "tasku",
+          "l": "tasku",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "maja",
+          "l": "maja",
+          "p": "S"
+        },
+        {
+          "f": "sees",
+          "l": "sees",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "omavalitsuse",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "enda",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": "töö",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": "jaoks",
+          "l": "jaoks",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "kohalikest",
+          "l": "kohalik",
+          "p": "A"
+        },
+        {
+          "f": "omavalitsustest",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": "riigiasutustest",
+          "l": "riigiasutus",
+          "p": "S",
+          "parts": [
+            "riik",
+            "asutus"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis rääkis Nikolai ühe vana loo.",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "ühe",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "loo",
+          "l": "lugu",
+          "p": "S",
+          "alt": [
+            "lood",
+            "loog"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ammu oli minu sõber Vassili kohtus. Kohtus räägiti eesti keelt, aga Vassili ei osanud seda. Talle anti tõlk, kes ütles talle kõik vene keeles. Vassili ei olnud süüdi ja karistust ta ei kandnud.“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ammu",
+          "l": "ammu",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "sõber",
+          "l": "sõber",
+          "p": "S"
+        },
+        {
+          "f": "Vassili",
+          "l": "Vassili",
+          "p": "H"
+        },
+        {
+          "f": "kohtus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kohtus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "räägiti",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keelt",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "Vassili",
+          "l": "Vassili",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "osanud",
+          "l": "oskama",
+          "p": "V",
+          "alt": [
+            "osanud"
+          ]
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Talle",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "anti",
+          "l": "andma",
+          "p": "V"
+        },
+        {
+          "f": "tõlk",
+          "l": "tõlk",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "talle",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "vene",
+          "l": "vene",
+          "p": "G"
+        },
+        {
+          "f": "keeles",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vassili",
+          "l": "Vassili",
+          "p": "H"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": "süüdi",
+          "l": "süüdi",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "karistust",
+          "l": "karistus",
+          "p": "S"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "kandnud",
+          "l": "kandma",
+          "p": "V",
+          "alt": [
+            "kandnud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Kas tõlk peab olema igas kohtus?“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "tõlk",
+          "l": "tõlk",
+          "p": "S"
+        },
+        {
+          "f": "peab",
+          "l": "pidama",
+          "p": "V"
+        },
+        {
+          "f": "olema",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "igas",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "kohtus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "olga",
+      "text": "„Kolmas lõige ütleb: võõrkeelte, sealhulgas vähemusrahvuste keelte kasutamise riigiasutuses ning kohtu- ja kohtueelses menetluses sätestab seadus. Põhiseadus jätab selle seadusele.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kolmas",
+          "l": "kolmas",
+          "p": "O"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "võõrkeelte",
+          "l": "võõrkeel",
+          "p": "S",
+          "parts": [
+            "võõr",
+            "keel"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sealhulgas",
+          "l": "sealhulgas",
+          "p": "D",
+          "parts": [
+            "seal",
+            "hulgas"
+          ]
+        },
+        {
+          "f": "vähemusrahvuste",
+          "l": "vähemusrahvus",
+          "p": "S",
+          "parts": [
+            "vähemus",
+            "rahvus"
+          ]
+        },
+        {
+          "f": "keelte",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "kasutamise",
+          "l": "kasutamine",
+          "p": "S"
+        },
+        {
+          "f": "riigiasutuses",
+          "l": "riigiasutus",
+          "p": "S",
+          "parts": [
+            "riik",
+            "asutus"
+          ]
+        },
+        {
+          "f": "ning",
+          "l": "ning",
+          "p": "J"
+        },
+        {
+          "f": "kohtu-",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kohtueelses",
+          "l": "kohtueelne",
+          "p": "A",
+          "parts": [
+            "kohus",
+            "eelne"
+          ]
+        },
+        {
+          "f": "menetluses",
+          "l": "menetlus",
+          "p": "S"
+        },
+        {
+          "f": "sätestab",
+          "l": "sätestama",
+          "p": "V"
+        },
+        {
+          "f": "seadus",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Põhiseadus",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": "jätab",
+          "l": "jätma",
+          "p": "V"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "seadusele",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ja paragrahv 12 ütleb: kõik on seaduse ees võrdsed.“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "12",
+          "l": "12",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "seaduse",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "ees",
+          "l": "ees",
+          "p": "K"
+        },
+        {
+          "f": "võrdsed",
+          "l": "võrdne",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Ja paragrahv 44: igaühel on õigus vabalt saada üldiseks kasutamiseks levitatavat informatsiooni. Pensionide kohta on internetis palju teavet kõigile.“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "44",
+          "l": "44",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "igaühel",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "vabalt",
+          "l": "vabalt",
+          "p": "D"
+        },
+        {
+          "f": "saada",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "üldiseks",
+          "l": "üldine",
+          "p": "A"
+        },
+        {
+          "f": "kasutamiseks",
+          "l": "kasutamine",
+          "p": "S"
+        },
+        {
+          "f": "levitatavat",
+          "l": "levitatav",
+          "p": "A"
+        },
+        {
+          "f": "informatsiooni",
+          "l": "informatsioon",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Pensionide",
+          "l": "pension",
+          "p": "S"
+        },
+        {
+          "f": "kohta",
+          "l": "kohta",
+          "p": "K"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "internetis",
+          "l": "internet",
+          "p": "S"
+        },
+        {
+          "f": "palju",
+          "l": "palju",
+          "p": "D"
+        },
+        {
+          "f": "teavet",
+          "l": "teave",
+          "p": "S"
+        },
+        {
+          "f": "kõigile",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Võib olla, et minu silmad on vanad, mitte minu eesti keel.“",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "olla",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "silmad",
+          "l": "silm",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nikolai täitis blanketi ise.",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "täitis",
+          "l": "täitma",
+          "p": "V"
+        },
+        {
+          "f": "blanketi",
+          "l": "blankett",
+          "p": "S"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta järgis Olga reeglit: tumeda pastakaga, aeglaselt ja ilma parandusteta.",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "järgis",
+          "l": "järgima",
+          "p": "V"
+        },
+        {
+          "f": "Olga",
+          "l": "Olga",
+          "p": "H"
+        },
+        {
+          "f": "reeglit",
+          "l": "reegel",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tumeda",
+          "l": "tume",
+          "p": "A"
+        },
+        {
+          "f": "pastakaga",
+          "l": "pastakas",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aeglaselt",
+          "l": "aeglaselt",
+          "p": "D"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "parandusteta",
+          "l": "parandus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mari oli veel tööl, Õiguskantsleri Kantseleis.",
+      "para": 22,
+      "tokens": [
+        {
+          "f": "Mari",
+          "l": "mari",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "tööl",
+          "l": "töö",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Õiguskantsleri",
+          "l": "õiguskantsler",
+          "p": "S",
+          "parts": [
+            "õigus",
+            "kantsler"
+          ]
+        },
+        {
+          "f": "Kantseleis",
+          "l": "kantselei",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kui ta õhtul kantseleist koju tuli, vaatas ta blanketti ega leidnud ühtegi viga.",
+      "para": 22,
+      "tokens": [
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "kantseleist",
+          "l": "kantselei",
+          "p": "S"
+        },
+        {
+          "f": "koju",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vaatas",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "blanketti",
+          "l": "blankett",
+          "p": "S"
+        },
+        {
+          "f": "ega",
+          "l": "ega",
+          "p": "J"
+        },
+        {
+          "f": "leidnud",
+          "l": "leidma",
+          "p": "V",
+          "alt": [
+            "leidnud"
+          ]
+        },
+        {
+          "f": "ühtegi",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "viga",
+          "l": "viga",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Hea, et ma linnaosa valitsusse ei läinud!“",
+      "para": 23,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "linnaosa",
+          "l": "linnaosa",
+          "p": "S",
+          "parts": [
+            "linn",
+            "osa"
+          ]
+        },
+        {
+          "f": "valitsusse",
+          "l": "valitsus",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "läinud",
+          "l": "minema",
+          "p": "V",
+          "alt": [
+            "läinud"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "teavitas",
+      "lemma": "teavitama",
+      "translation": "информировать, уведомлять"
+    },
+    {
+      "form": "blankett",
+      "lemma": "blankett",
+      "translation": "бланк"
+    },
+    {
+      "form": "linnaosa",
+      "lemma": "linnaosa",
+      "translation": "район города"
+    },
+    {
+      "form": "sisemisest",
+      "lemma": "sisemine",
+      "translation": "внутренний"
+    },
+    {
+      "form": "võõrsõnad",
+      "lemma": "võõrsõna",
+      "translation": "иноязычное (заимствованное) слово"
+    },
+    {
+      "form": "sõnastik",
+      "lemma": "sõnastik",
+      "translation": "словарь, словарик (список слов с переводом)"
+    },
+    {
+      "form": "teave",
+      "lemma": "teave",
+      "translation": "информация, сведения"
+    },
+    {
+      "form": "asjaajamiskeel",
+      "lemma": "asjaajamiskeel",
+      "translation": "язык делопроизводства"
+    },
+    {
+      "form": "tõlk",
+      "lemma": "tõlk",
+      "translation": "переводчик (устный)"
+    },
+    {
+      "form": "Kantseleis",
+      "lemma": "kantselei",
+      "translation": "канцелярия"
+    },
+    {
+      "form": "seaduse ees",
+      "lemma": "seaduse ees",
+      "translation": "перед законом"
+    },
+    {
+      "form": "Võib olla",
+      "lemma": "võib olla",
+      "translation": "может быть"
+    },
+    {
+      "form": "Sotsiaalkindlustusamet",
+      "lemma": "sotsiaalkindlustusamet",
+      "translation": "Департамент социального страхования"
+    },
+    {
+      "form": "bankettile",
+      "lemma": "bankett",
+      "translation": "банкет"
+    },
+    {
+      "form": "trükitud",
+      "lemma": "trükkima",
+      "translation": "печатать (trükitud — печатный, напечатанный)"
+    },
+    {
+      "form": "enamiku",
+      "lemma": "enamik",
+      "translation": "большинство"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Riigiasutuste ja kohalike omavalitsuste asjaajamiskeel on eesti keel. (§ 52)",
+      "ref": "ps-52-lg1"
+    },
+    {
+      "text": "Paikkondades, kus elanike enamiku keel ei ole eesti keel, võivad kohalikud omavalitsused seaduses sätestatud ulatuses ja korras kasutada sisemise asjaajamiskeelena selle paikkonna püsielanike enamiku keelt. (§ 52)",
+      "ref": "ps-52-lg2"
+    },
+    {
+      "text": "Võõrkeelte, sealhulgas vähemusrahvuste keelte kasutamise riigiasutuses ning kohtu- ja kohtueelses menetluses sätestab seadus. (§ 52)",
+      "ref": "ps-52-lg3"
+    },
+    {
+      "text": "Igaühel on õigus vabalt saada üldiseks kasutamiseks levitatavat informatsiooni. (§ 44)",
+      "ref": "ps-44-lg1"
+    },
+    {
+      "text": "Kõik on seaduse ees võrdsed. (§ 12)",
+      "ref": "ps-12-lg1"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Mis on põhiseaduse § 52 järgi riigiasutuste ja kohalike omavalitsuste asjaajamiskeel?",
+      "options": [
+        "eesti keel",
+        "eesti keel ja inglise keel",
+        "iga paikkonna püsielanike enamiku keel",
+        "keel, mille valib iga asutus ise"
+      ],
+      "answer": 0,
+      "explanation": "§ 52 lõige 1 ütleb: riigiasutuste ja kohalike omavalitsuste asjaajamiskeel on eesti keel. Lõige 2 lubab kohalikel omavalitsustel paikkondades, kus elanike enamiku keel ei ole eesti keel, kasutada püsielanike enamiku keelt sisemise asjaajamiskeelena, seaduses sätestatud ulatuses ja korras.",
+      "ref": "ps-52-lg1"
+    },
+    {
+      "type": "truefalse",
+      "text": "Põhiseaduse § 44 järgi on õigus vabalt saada üldiseks kasutamiseks levitatavat informatsiooni ainult Eesti kodanikul.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "§ 44 lõige 1 ütleb: igaühel on õigus vabalt saada üldiseks kasutamiseks levitatavat informatsiooni. Igaüks tähendab ka välisriigi kodanikku ja kodakondsuseta isikut.",
+      "ref": "ps-44-lg1"
+    }
+  ],
+  "audio": {
+    "story": "audio/0086/story.mp3",
+    "law": "audio/0086/law.mp3",
+    "timings": "audio/0086/timings.json"
+  }
+}

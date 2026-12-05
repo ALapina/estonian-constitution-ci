@@ -1,0 +1,2999 @@
+{
+  "id": "0089",
+  "slot": "s089",
+  "stage": 1,
+  "area": 2,
+  "type": "side",
+  "title": "Mis tegelikult juhtus?",
+  "law": [
+    "ps-55"
+  ],
+  "editions": {
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "cast": {
+    "judge": {
+      "name": "Lepp",
+      "voice": "albert",
+      "note": "a judge in Tallinn who showed courtrooms to visitors in texts 0017 and 0043"
+    },
+    "students": {
+      "name": "Tudengid",
+      "voice": "indrek",
+      "note": "a group of foreign students from an Estonian language course"
+    },
+    "lucia": {
+      "name": "Lucía",
+      "voice": "kylli",
+      "note": "a Spanish exchange student in Tallinn"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Ühel veebruari hommikul tuli Tallinna kohtumajja rühm tudengeid, kes õppisid eesti keele kursusel.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Ühel",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "veebruari",
+          "l": "veebruar",
+          "p": "S"
+        },
+        {
+          "f": "hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "Tallinna",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": "kohtumajja",
+          "l": "kohtumaja",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "maja"
+          ]
+        },
+        {
+          "f": "rühm",
+          "l": "rühm",
+          "p": "S"
+        },
+        {
+          "f": "tudengeid",
+          "l": "tudeng",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "õppisid",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keele",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "kursusel",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Üks neist oli Lucía, tudeng Hispaaniast, kes õppis aasta aega Tallinnas.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "neist",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Lucía",
+          "l": "Lucía",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tudeng",
+          "l": "tudeng",
+          "p": "S"
+        },
+        {
+          "f": "Hispaaniast",
+          "l": "Hispaania",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "õppis",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "aega",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": "Tallinnas",
+          "l": "Tallinn",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Hispaanias õppis ta õigusteadust, sest ta tahtis tulevikus töötada kuritegevuse vastu.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Hispaanias",
+          "l": "Hispaania",
+          "p": "H"
+        },
+        {
+          "f": "õppis",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "õigusteadust",
+          "l": "õigusteadus",
+          "p": "S",
+          "parts": [
+            "õigus",
+            "teadus"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "sest",
+          "l": "sest",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "tahtis",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "tulevikus",
+          "l": "tulevik",
+          "p": "S"
+        },
+        {
+          "f": "töötada",
+          "l": "töötama",
+          "p": "V"
+        },
+        {
+          "f": "kuritegevuse",
+          "l": "kuritegevus",
+          "p": "S",
+          "parts": [
+            "kuri",
+            "tegevus"
+          ]
+        },
+        {
+          "f": "vastu",
+          "l": "vastu",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Neid võttis vastu kohtunik Lepp, kes oli siin töötanud üle kahekümne aasta ja oli oma kohtumaja üle väga uhke.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Neid",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "võttis",
+          "l": "võtma",
+          "p": "V"
+        },
+        {
+          "f": "vastu",
+          "l": "vastu",
+          "p": "D"
+        },
+        {
+          "f": "kohtunik",
+          "l": "kohtunik",
+          "p": "S"
+        },
+        {
+          "f": "Lepp",
+          "l": "Lepp",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "töötanud",
+          "l": "töötama",
+          "p": "V",
+          "alt": [
+            "töötanud"
+          ]
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "kahekümne",
+          "l": "kakskümmend",
+          "p": "N",
+          "parts": [
+            "kaks",
+            "kümmend"
+          ]
+        },
+        {
+          "f": "aasta",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "kohtumaja",
+          "l": "kohtumaja",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "maja"
+          ]
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "uhke",
+          "l": "uhke",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Tere tulemast maakohtusse! Põhiseaduse paragrahv 149 ütleb, et maa- ja linnakohtud ning halduskohtud on esimese astme kohtud. Nad on esimene kohtuaste.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tere",
+          "l": "tere",
+          "p": "I"
+        },
+        {
+          "f": "tulemast",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "maakohtusse",
+          "l": "maakohus",
+          "p": "S",
+          "parts": [
+            "maa",
+            "kohus"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Põhiseaduse",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "149",
+          "l": "149",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "maa-",
+          "l": "maa",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "linnakohtud",
+          "l": "linnakohus",
+          "p": "S",
+          "parts": [
+            "linn",
+            "kohus"
+          ]
+        },
+        {
+          "f": "ning",
+          "l": "ning",
+          "p": "J"
+        },
+        {
+          "f": "halduskohtud",
+          "l": "halduskohus",
+          "p": "S",
+          "parts": [
+            "haldus",
+            "kohus"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "esimese",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "astme",
+          "l": "aste",
+          "p": "S"
+        },
+        {
+          "f": "kohtud",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "kohtuaste",
+          "l": "kohtuaste",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "aste"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lucia",
+      "text": "„Mis on kohtuaste?“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kohtuaste",
+          "l": "kohtuaste",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "aste"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Kohtud on nagu maja korrused. Esimene kohtuaste on esimene korrus: siin arutatakse asja kõigepealt.“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kohtud",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "maja",
+          "l": "maja",
+          "p": "S"
+        },
+        {
+          "f": "korrused",
+          "l": "korrus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "kohtuaste",
+          "l": "kohtuaste",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "aste"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "korrus",
+          "l": "korrus",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "arutatakse",
+          "l": "arutama",
+          "p": "V"
+        },
+        {
+          "f": "asja",
+          "l": "asi",
+          "p": "S"
+        },
+        {
+          "f": "kõigepealt",
+          "l": "kõigepealt",
+          "p": "D",
+          "parts": [
+            "kõige",
+            "pealt"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis läksid tudengid saali, kus oli istung.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "läksid",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "tudengid",
+          "l": "tudeng",
+          "p": "S"
+        },
+        {
+          "f": "saali",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "istung",
+          "l": "istung",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Istungit juhtis teine kohtunik ja alguses andis ta korralduse: kõik telefonid kinni.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Istungit",
+          "l": "istung",
+          "p": "S"
+        },
+        {
+          "f": "juhtis",
+          "l": "juhtima",
+          "p": "V"
+        },
+        {
+          "f": "teine",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "kohtunik",
+          "l": "kohtunik",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "alguses",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": "andis",
+          "l": "andma",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "korralduse",
+          "l": "korraldus",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "telefonid",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "kinni",
+          "l": "kinni",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kõigepealt loeti ette süüdistus.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Kõigepealt",
+          "l": "kõigepealt",
+          "p": "D",
+          "parts": [
+            "kõige",
+            "pealt"
+          ]
+        },
+        {
+          "f": "loeti",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "ette",
+          "l": "ette",
+          "p": "D"
+        },
+        {
+          "f": "süüdistus",
+          "l": "süüdistus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Süüdistuse järgi oli üks turist võtnud vanalinna väikesest poest kalli jope ja maksmata välja läinud.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Süüdistuse",
+          "l": "süüdistus",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "turist",
+          "l": "turist",
+          "p": "S"
+        },
+        {
+          "f": "võtnud",
+          "l": "võtma",
+          "p": "V",
+          "alt": [
+            "võtnud"
+          ]
+        },
+        {
+          "f": "vanalinna",
+          "l": "vanalinn",
+          "p": "S",
+          "parts": [
+            "vana",
+            "linn"
+          ]
+        },
+        {
+          "f": "väikesest",
+          "l": "väike",
+          "p": "A",
+          "alt": [
+            "väikene"
+          ]
+        },
+        {
+          "f": "poest",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "kalli",
+          "l": "kallis",
+          "p": "A"
+        },
+        {
+          "f": "jope",
+          "l": "jope",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "maksmata",
+          "l": "maksma",
+          "p": "V"
+        },
+        {
+          "f": "välja",
+          "l": "välja",
+          "p": "D"
+        },
+        {
+          "f": "läinud",
+          "l": "minema",
+          "p": "V",
+          "alt": [
+            "läinud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Turist ütles, et see ei olnud vargus: ta unustas lihtsalt maksta.",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "Turist",
+          "l": "turist",
+          "p": "S"
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "olnud",
+          "l": "olema",
+          "p": "V",
+          "alt": [
+            "olnud"
+          ]
+        },
+        {
+          "f": "vargus",
+          "l": "vargus",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "unustas",
+          "l": "unustama",
+          "p": "V"
+        },
+        {
+          "f": "lihtsalt",
+          "l": "lihtsalt",
+          "p": "D"
+        },
+        {
+          "f": "maksta",
+          "l": "maksma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis rääkis tunnistaja, poe müüja, mida ta oli näinud.",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "tunnistaja",
+          "l": "tunnistaja",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "poe",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "müüja",
+          "l": "müüja",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "näinud",
+          "l": "nägema",
+          "p": "V",
+          "alt": [
+            "näinud",
+            "näima"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Süüdistuse järgi oli ohver tema pood ja poe varaline kahju oli üks jope.",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "Süüdistuse",
+          "l": "süüdistus",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ohver",
+          "l": "ohver",
+          "p": "S"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "pood",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "poe",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "varaline",
+          "l": "varaline",
+          "p": "A"
+        },
+        {
+          "f": "kahju",
+          "l": "kahju",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "jope",
+          "l": "jope",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Müüja ütles ka, et turist ei osutanud vastupanu, kui politsei tuli.",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "Müüja",
+          "l": "müüja",
+          "p": "S"
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "turist",
+          "l": "turist",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "osutanud",
+          "l": "osutama",
+          "p": "V",
+          "alt": [
+            "osutanud"
+          ]
+        },
+        {
+          "f": "vastupanu",
+          "l": "vastupanu",
+          "p": "S",
+          "parts": [
+            "vastu",
+            "panu"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "politsei",
+          "l": "politsei",
+          "p": "S"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lõpuks rääkis ekspert, kes oli vaadanud poe kaamera videot.",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "Lõpuks",
+          "l": "lõpuks",
+          "p": "D"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "ekspert",
+          "l": "ekspert",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaadanud",
+          "l": "vaatama",
+          "p": "V",
+          "alt": [
+            "vaadanud"
+          ]
+        },
+        {
+          "f": "poe",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "kaamera",
+          "l": "kaamera",
+          "p": "S"
+        },
+        {
+          "f": "videot",
+          "l": "video",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kohtunik ütles, et otsus kuulutatakse välja hiljem.",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "Kohtunik",
+          "l": "kohtunik",
+          "p": "S"
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "otsus",
+          "l": "otsus",
+          "p": "S"
+        },
+        {
+          "f": "kuulutatakse",
+          "l": "kuulutama",
+          "p": "V"
+        },
+        {
+          "f": "välja",
+          "l": "välja",
+          "p": "D"
+        },
+        {
+          "f": "hiljem",
+          "l": "hiljem",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast istungit oli tudengitel kümme minutit aega.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "istungit",
+          "l": "istung",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tudengitel",
+          "l": "tudeng",
+          "p": "S"
+        },
+        {
+          "f": "kümme",
+          "l": "kümme",
+          "p": "N"
+        },
+        {
+          "f": "minutit",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": "aega",
+          "l": "aeg",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "students",
+      "text": "„Kümme minutit vabadust!“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kümme",
+          "l": "kümme",
+          "p": "N"
+        },
+        {
+          "f": "minutit",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": "vabadust",
+          "l": "vabadus",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lucia",
+      "text": "„Aga mis siis tegelikult juhtus? Kas pood on varguse ohver või unustas turist tõesti maksta?“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "tegelikult",
+          "l": "tegelikult",
+          "p": "D"
+        },
+        {
+          "f": "juhtus",
+          "l": "juhtuma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "pood",
+          "l": "pood",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "varguse",
+          "l": "vargus",
+          "p": "S"
+        },
+        {
+          "f": "ohver",
+          "l": "ohver",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "unustas",
+          "l": "unustama",
+          "p": "V"
+        },
+        {
+          "f": "turist",
+          "l": "turist",
+          "p": "S"
+        },
+        {
+          "f": "tõesti",
+          "l": "tõesti",
+          "p": "D"
+        },
+        {
+          "f": "maksta",
+          "l": "maksma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Seda ei tea veel keegi. Mis tegelikult juhtus, see peab kohtus selguma. Ekspert, tunnistaja ja video aitavad, aga mina ei välista praegu midagi.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tea",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "keegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "tegelikult",
+          "l": "tegelikult",
+          "p": "D"
+        },
+        {
+          "f": "juhtus",
+          "l": "juhtuma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "peab",
+          "l": "pidama",
+          "p": "V"
+        },
+        {
+          "f": "kohtus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "selguma",
+          "l": "selguma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ekspert",
+          "l": "ekspert",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tunnistaja",
+          "l": "tunnistaja",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "video",
+          "l": "video",
+          "p": "S"
+        },
+        {
+          "f": "aitavad",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "välista",
+          "l": "välistama",
+          "p": "V"
+        },
+        {
+          "f": "praegu",
+          "l": "praegu",
+          "p": "D"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lucia",
+      "text": "„Ma olen ka välismaalane. Kas Eesti seadused on ka minu jaoks? Ma ei taha seadust rikkuda.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "välismaalane",
+          "l": "välismaalane",
+          "p": "S",
+          "parts": [
+            "välis",
+            "maalane"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "seadused",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "jaoks",
+          "l": "jaoks",
+          "p": "K"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "taha",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "seadust",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "rikkuda",
+          "l": "rikkuma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Põhiseaduse paragrahv 55 ütleb: Eestis viibivad teiste riikide kodanikud ja kodakondsuseta isikud on kohustatud järgima Eesti põhiseaduslikku korda.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Põhiseaduse",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "55",
+          "l": "55",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "viibivad",
+          "l": "viibiv",
+          "p": "A"
+        },
+        {
+          "f": "teiste",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "riikide",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "kodanikud",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kodakondsuseta",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": "isikud",
+          "l": "isik",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kohustatud",
+          "l": "kohustama",
+          "p": "V",
+          "alt": [
+            "kohustatud"
+          ]
+        },
+        {
+          "f": "järgima",
+          "l": "järgima",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "põhiseaduslikku",
+          "l": "põhiseaduslik",
+          "p": "A",
+          "parts": [
+            "põhi",
+            "seaduslik"
+          ]
+        },
+        {
+          "f": "korda",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lucia",
+      "text": "„Nii et see paragrahv räägib ka minust. Järgima tähendab, et ma ei riku seda korda.“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "minust",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Järgima",
+          "l": "järgima",
+          "p": "V"
+        },
+        {
+          "f": "tähendab",
+          "l": "tähendama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "riku",
+          "l": "rikkuma",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "korda",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "students",
+      "text": "„Ja kui keegi kirjutab internetis, et välismaalasi tuleb vihata?“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "keegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": "kirjutab",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "internetis",
+          "l": "internet",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "välismaalasi",
+          "l": "välismaalane",
+          "p": "S",
+          "parts": [
+            "välis",
+            "maalane"
+          ]
+        },
+        {
+          "f": "tuleb",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "vihata",
+          "l": "vihkama",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Paragrahv 12 ütleb: rahvusliku, rassilise, usulise või poliitilise vihkamise, vägivalla ja diskrimineerimise õhutamine on seadusega keelatud ja karistatav.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "12",
+          "l": "12",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "rahvusliku",
+          "l": "rahvuslik",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "rassilise",
+          "l": "rassiline",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "usulise",
+          "l": "usuline",
+          "p": "A"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "poliitilise",
+          "l": "poliitiline",
+          "p": "A"
+        },
+        {
+          "f": "vihkamise",
+          "l": "vihkamine",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vägivalla",
+          "l": "vägivald",
+          "p": "S",
+          "parts": [
+            "vägi",
+            "vald"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "diskrimineerimise",
+          "l": "diskrimineerimine",
+          "p": "S",
+          "parts": [
+            "dis",
+            "krimineerimine"
+          ]
+        },
+        {
+          "f": "õhutamine",
+          "l": "õhutamine",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "seadusega",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "keelatud",
+          "l": "keelama",
+          "p": "V",
+          "alt": [
+            "keelatud"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "karistatav",
+          "l": "karistatav",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "students",
+      "text": "„Meil on veel üks küsimus. Me tahame teha ettepaneku, et kohtumaja ette tänavale tuleks rattaparkla. Kuidas me saame kirjutada?“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Meil",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "veel",
+          "l": "veel",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "küsimus",
+          "l": "küsimus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tahame",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "teha",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "ettepaneku",
+          "l": "ettepanek",
+          "p": "S",
+          "parts": [
+            "ette",
+            "panek"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "kohtumaja",
+          "l": "kohtumaja",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "maja"
+          ]
+        },
+        {
+          "f": "ette",
+          "l": "ette",
+          "p": "K"
+        },
+        {
+          "f": "tänavale",
+          "l": "tänav",
+          "p": "S"
+        },
+        {
+          "f": "tuleks",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "rattaparkla",
+          "l": "rattaparkla",
+          "p": "S",
+          "parts": [
+            "ratas",
+            "parkla"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kuidas",
+          "l": "kuidas",
+          "p": "D"
+        },
+        {
+          "f": "me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "saame",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "kirjutada",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "judge",
+      "text": "„Tänav on linna asi. Kirjutage linnavalitsusele märgukiri. Paragrahv 46: igaühel on õigus pöörduda märgukirjade ja avaldustega riigiasutuste, kohalike omavalitsuste ja nende ametiisikute poole. Vastamise korra sätestab seadus.“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tänav",
+          "l": "tänav",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "linna",
+          "l": "linn",
+          "p": "S"
+        },
+        {
+          "f": "asi",
+          "l": "asi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kirjutage",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "linnavalitsusele",
+          "l": "linnavalitsus",
+          "p": "S",
+          "parts": [
+            "linn",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "märgukiri",
+          "l": "märgukiri",
+          "p": "S",
+          "parts": [
+            "märk",
+            "kiri"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "46",
+          "l": "46",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "igaühel",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "pöörduda",
+          "l": "pöörduma",
+          "p": "V"
+        },
+        {
+          "f": "märgukirjade",
+          "l": "märgukiri",
+          "p": "S",
+          "parts": [
+            "märk",
+            "kiri"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "avaldustega",
+          "l": "avaldus",
+          "p": "S"
+        },
+        {
+          "f": "riigiasutuste",
+          "l": "riigiasutus",
+          "p": "S",
+          "parts": [
+            "riik",
+            "asutus"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kohalike",
+          "l": "kohalik",
+          "p": "A"
+        },
+        {
+          "f": "omavalitsuste",
+          "l": "omavalitsus",
+          "p": "S",
+          "parts": [
+            "oma",
+            "valitsus"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "nende",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ametiisikute",
+          "l": "ametiisik",
+          "p": "S",
+          "parts": [
+            "amet",
+            "isik"
+          ]
+        },
+        {
+          "f": "poole",
+          "l": "poole",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vastamise",
+          "l": "vastamine",
+          "p": "S"
+        },
+        {
+          "f": "korra",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "sätestab",
+          "l": "sätestama",
+          "p": "V"
+        },
+        {
+          "f": "seadus",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kohtumaja kõrval oli suur haigla.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Kohtumaja",
+          "l": "kohtumaja",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "maja"
+          ]
+        },
+        {
+          "f": "kõrval",
+          "l": "kõrval",
+          "p": "K"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suur",
+          "l": "suur",
+          "p": "A"
+        },
+        {
+          "f": "haigla",
+          "l": "haigla",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Lucía mõtles: seal ravitakse inimesi, siin otsitakse tõde.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Lucía",
+          "l": "Lucía",
+          "p": "H"
+        },
+        {
+          "f": "mõtles",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "ravitakse",
+          "l": "ravima",
+          "p": "V"
+        },
+        {
+          "f": "inimesi",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siin",
+          "l": "siin",
+          "p": "D"
+        },
+        {
+          "f": "otsitakse",
+          "l": "otsima",
+          "p": "V"
+        },
+        {
+          "f": "tõde",
+          "l": "tõde",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lucia",
+      "text": "„Ma tulen tagasi, kui tõde selgub. Kuritegevuse vastu töötab ka aus kohus.“",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tulen",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "tagasi",
+          "l": "tagasi",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "tõde",
+          "l": "tõde",
+          "p": "S"
+        },
+        {
+          "f": "selgub",
+          "l": "selguma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kuritegevuse",
+          "l": "kuritegevus",
+          "p": "S",
+          "parts": [
+            "kuri",
+            "tegevus"
+          ]
+        },
+        {
+          "f": "vastu",
+          "l": "vastu",
+          "p": "K"
+        },
+        {
+          "f": "töötab",
+          "l": "töötama",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "aus",
+          "l": "aus",
+          "p": "A"
+        },
+        {
+          "f": "kohus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "kuritegevuse",
+      "lemma": "kuritegevus",
+      "translation": "преступность"
+    },
+    {
+      "form": "kohtuaste",
+      "lemma": "kohtuaste",
+      "translation": "судебная инстанция"
+    },
+    {
+      "form": "esimene kohtuaste",
+      "lemma": "esimene kohtuaste",
+      "translation": "первая судебная инстанция"
+    },
+    {
+      "form": "süüdistus",
+      "lemma": "süüdistus",
+      "translation": "обвинение"
+    },
+    {
+      "form": "vargus",
+      "lemma": "vargus",
+      "translation": "кража"
+    },
+    {
+      "form": "tunnistaja",
+      "lemma": "tunnistaja",
+      "translation": "свидетель"
+    },
+    {
+      "form": "ohver",
+      "lemma": "ohver",
+      "translation": "жертва; потерпевший"
+    },
+    {
+      "form": "ekspert",
+      "lemma": "ekspert",
+      "translation": "эксперт"
+    },
+    {
+      "form": "tegelikult",
+      "lemma": "tegelikult",
+      "translation": "на самом деле"
+    },
+    {
+      "form": "selguma",
+      "lemma": "selguma",
+      "translation": "выясняться"
+    },
+    {
+      "form": "rikkuda",
+      "lemma": "rikkuma",
+      "translation": "нарушать"
+    },
+    {
+      "form": "seadusega keelatud ja karistatav",
+      "lemma": "seadusega keelatud ja karistatav",
+      "translation": "запрещено и наказуемо по закону"
+    },
+    {
+      "form": "halduskohtud",
+      "lemma": "halduskohus",
+      "translation": "административный суд"
+    },
+    {
+      "form": "astme",
+      "lemma": "aste",
+      "translation": "ступень, инстанция (esimese astme kohus — суд первой инстанции)"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Eestis viibivad teiste riikide kodanikud ja kodakondsuseta isikud on kohustatud järgima Eesti põhiseaduslikku korda. (§ 55)",
+      "ref": "ps-55"
+    },
+    {
+      "text": "Maa- ja linnakohtud ning halduskohtud on esimese astme kohtud. (§ 149)",
+      "ref": "ps-149-lg1"
+    },
+    {
+      "text": "Rahvusliku, rassilise, usulise või poliitilise vihkamise, vägivalla ja diskrimineerimise õhutamine on seadusega keelatud ja karistatav. (§ 12)",
+      "ref": "ps-12-lg2"
+    },
+    {
+      "text": "Igaühel on õigus pöörduda märgukirjade ja avaldustega riigiasutuste, kohalike omavalitsuste ja nende ametiisikute poole. Vastamise korra sätestab seadus. (§ 46)",
+      "ref": "ps-46"
+    }
+  ],
+  "questions": [
+    {
+      "type": "truefalse",
+      "text": "Põhiseaduse § 55 järgi peavad Eesti põhiseaduslikku korda järgima ainult Eesti kodanikud.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "§ 55 ütleb: Eestis viibivad teiste riikide kodanikud ja kodakondsuseta isikud on kohustatud järgima Eesti põhiseaduslikku korda. Nii et see kohustus on ka välisriigi kodanikul ja kodakondsuseta isikul, kes on Eestis.",
+      "ref": "ps-55"
+    },
+    {
+      "type": "choice",
+      "text": "Kellel on põhiseaduse § 46 järgi õigus pöörduda märgukirjade ja avaldustega riigiasutuste, kohalike omavalitsuste ja nende ametiisikute poole?",
+      "options": [
+        "igaühel",
+        "ainult Eesti kodanikul",
+        "ainult täisealisel Eesti kodanikul",
+        "ainult Eestis elaval inimesel"
+      ],
+      "answer": 0,
+      "explanation": "§ 46 ütleb: igaühel on õigus pöörduda märgukirjade ja avaldustega riigiasutuste, kohalike omavalitsuste ja nende ametiisikute poole. Vastamise korra sätestab seadus.",
+      "ref": "ps-46"
+    }
+  ],
+  "audio": {
+    "story": "audio/0089/story.mp3",
+    "law": "audio/0089/law.mp3",
+    "timings": "audio/0089/timings.json"
+  }
+}

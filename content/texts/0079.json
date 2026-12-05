@@ -1,0 +1,2389 @@
+{
+  "id": "0079",
+  "slot": "s079",
+  "stage": 1,
+  "area": 2,
+  "type": "side",
+  "title": "Lossi sõbrad",
+  "law": [
+    "ps-48-lg1",
+    "ps-48-lg2"
+  ],
+  "editions": {
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "cast": {
+    "tonu": {
+      "name": "Tõnu",
+      "voice": "albert",
+      "note": "an Estonian citizen, a retired history teacher in Kuressaare"
+    },
+    "juha": {
+      "name": "Juha",
+      "voice": "indrek",
+      "note": "a Finnish citizen who has lived and worked in Kuressaare for years"
+    },
+    "ene": {
+      "name": "Ene",
+      "voice": "vesta",
+      "note": "Tõnu's wife"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Kuressaare loss on vana kivist loss Saaremaal ja selles on muuseum.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Kuressaare",
+          "l": "Kuressaare",
+          "p": "H"
+        },
+        {
+          "f": "loss",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "kivist",
+          "l": "kivi",
+          "p": "S"
+        },
+        {
+          "f": "loss",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "Saaremaal",
+          "l": "Saaremaa",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "selles",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "muuseum",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Juha oli Soome kodanik, kes oli juba aastaid Kuressaares elanud ja töötanud.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Juha",
+          "l": "Juha",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Soome",
+          "l": "Soome",
+          "p": "H"
+        },
+        {
+          "f": "kodanik",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "aastaid",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "Kuressaares",
+          "l": "Kuressaare",
+          "p": "H"
+        },
+        {
+          "f": "elanud",
+          "l": "elama",
+          "p": "V",
+          "alt": [
+            "elanud"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "töötanud",
+          "l": "töötama",
+          "p": "V",
+          "alt": [
+            "töötanud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta armastas lossi ja peatus iga päev selle juures.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "armastas",
+          "l": "armastama",
+          "p": "V"
+        },
+        {
+          "f": "lossi",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "peatus",
+          "l": "peatuma",
+          "p": "V"
+        },
+        {
+          "f": "iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "päev",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "juures",
+          "l": "juures",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ühel õhtul istus ta sõprade Tõnu ja Ene köögis.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Ühel",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "istus",
+          "l": "istuma",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "sõprade",
+          "l": "sõber",
+          "p": "S"
+        },
+        {
+          "f": "Tõnu",
+          "l": "Tõnu",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Ene",
+          "l": "Ene",
+          "p": "H"
+        },
+        {
+          "f": "köögis",
+          "l": "köök",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tõnu oli Eesti kodanik ja pensionil olev ajalooõpetaja, Ene oli tema naine.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Tõnu",
+          "l": "Tõnu",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kodanik",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "pensionil",
+          "l": "pension",
+          "p": "S"
+        },
+        {
+          "f": "olev",
+          "l": "olev",
+          "p": "A"
+        },
+        {
+          "f": "ajalooõpetaja",
+          "l": "ajalooõpetaja",
+          "p": "S",
+          "parts": [
+            "aeg",
+            "lugu",
+            "õpetaja"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ene",
+          "l": "Ene",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "naine",
+          "l": "naine",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Teeme oma ühingu! Asutame mittetulundusühingu.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teeme",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "ühingu",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Asutame",
+          "l": "asutama",
+          "p": "V"
+        },
+        {
+          "f": "mittetulundusühingu",
+          "l": "mittetulundusühing",
+          "p": "S",
+          "parts": [
+            "mitte",
+            "tulundus",
+            "ühing"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "ene",
+      "text": "„Mittetulundusühingu eesmärk ei ole raha teenida. Me korraldame kontserte ja loenguid ning aitame muuseumi.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mittetulundusühingu",
+          "l": "mittetulundusühing",
+          "p": "S",
+          "parts": [
+            "mitte",
+            "tulundus",
+            "ühing"
+          ]
+        },
+        {
+          "f": "eesmärk",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "raha",
+          "l": "raha",
+          "p": "S"
+        },
+        {
+          "f": "teenida",
+          "l": "teenima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Me",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "korraldame",
+          "l": "korraldama",
+          "p": "V"
+        },
+        {
+          "f": "kontserte",
+          "l": "kontsert",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "loenguid",
+          "l": "loeng",
+          "p": "S"
+        },
+        {
+          "f": "ning",
+          "l": "ning",
+          "p": "J"
+        },
+        {
+          "f": "aitame",
+          "l": "aitama",
+          "p": "V"
+        },
+        {
+          "f": "muuseumi",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Aga mina olen Soome kodanik. Kas ma võin teiega liituda?“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Soome",
+          "l": "Soome",
+          "p": "H"
+        },
+        {
+          "f": "kodanik",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "võin",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "teiega",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "liituda",
+          "l": "liituma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tõnu luges paragrahvi 48 esimest lõiget.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Tõnu",
+          "l": "Tõnu",
+          "p": "H"
+        },
+        {
+          "f": "luges",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "48",
+          "l": "48",
+          "p": "N"
+        },
+        {
+          "f": "esimest",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "lõiget",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Igaühel on õigus koonduda mittetulundusühingutesse ja -liitudesse. Erakondadesse võivad kuuluda ainult Eesti kodanikud.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Igaühel",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "koonduda",
+          "l": "koonduma",
+          "p": "V"
+        },
+        {
+          "f": "mittetulundusühingutesse",
+          "l": "mittetulundusühing",
+          "p": "S",
+          "parts": [
+            "mitte",
+            "tulundus",
+            "ühing"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "-",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "liitudesse",
+          "l": "liit",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Erakondadesse",
+          "l": "erakond",
+          "p": "S"
+        },
+        {
+          "f": "võivad",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "kuuluda",
+          "l": "kuuluma",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kodanikud",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Igaühel, Juha! Sa võid meiega liituda ja kuuluda ühingusse või liitu. Aga Eesti erakonda sa kuuluda ei saa.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Igaühel",
+          "l": "igaüks",
+          "p": "P",
+          "parts": [
+            "iga",
+            "üks"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Juha",
+          "l": "Juha",
+          "p": "H"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "võid",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "meiega",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "liituda",
+          "l": "liituma",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kuuluda",
+          "l": "kuuluma",
+          "p": "V"
+        },
+        {
+          "f": "ühingusse",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "liitu",
+          "l": "liit",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "erakonda",
+          "l": "erakond",
+          "p": "S"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "kuuluda",
+          "l": "kuuluma",
+          "p": "V"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "saa",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Erakonda ma ei tahagi. Mind huvitab ainult loss.“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Erakonda",
+          "l": "Erakond",
+          "p": "H"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tahagi",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mind",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "huvitab",
+          "l": "huvitama",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "loss",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "ene",
+      "text": "„Meie ühing jääb sõltumatuks, ilma poliitikata.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ühing",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": "jääb",
+          "l": "jääma",
+          "p": "V"
+        },
+        {
+          "f": "sõltumatuks",
+          "l": "sõltumatu",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "poliitikata",
+          "l": "poliitika",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seinal oli pilt lossi muuseumist: vanad mõõgad ja muud relvad.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Seinal",
+          "l": "sein",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "pilt",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": "lossi",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "muuseumist",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vanad",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "mõõgad",
+          "l": "mõõk",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "muud",
+          "l": "muu",
+          "p": "P"
+        },
+        {
+          "f": "relvad",
+          "l": "relv",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Teeme ka klubi päris mõõkadega ja trenni nagu sõduritel!“",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teeme",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "klubi",
+          "l": "klubi",
+          "p": "S"
+        },
+        {
+          "f": "päris",
+          "l": "päris",
+          "p": "D"
+        },
+        {
+          "f": "mõõkadega",
+          "l": "mõõk",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "trenni",
+          "l": "trenn",
+          "p": "S"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "sõduritel",
+          "l": "sõdur",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ene rääkis teisest lõikest lihtsate sõnadega.",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "Ene",
+          "l": "Ene",
+          "p": "H"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "teisest",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "lõikest",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "lihtsate",
+          "l": "lihtne",
+          "p": "A"
+        },
+        {
+          "f": "sõnadega",
+          "l": "sõna",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "ene",
+      "text": "„Kui ühing valdab relvi, on korraldatud nagu sõjavägi või teeb harjutusi nagu sõdurid, siis on vaja eelnevat luba, et seda asutada. Loa andmise tingimused ja korra sätestab seadus.“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "ühing",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": "valdab",
+          "l": "valdama",
+          "p": "V"
+        },
+        {
+          "f": "relvi",
+          "l": "relv",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "korraldatud",
+          "l": "korraldatud",
+          "p": "A",
+          "alt": [
+            "korraldama"
+          ]
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "sõjavägi",
+          "l": "sõjavägi",
+          "p": "S",
+          "parts": [
+            "sõda",
+            "vägi"
+          ]
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "harjutusi",
+          "l": "harjutus",
+          "p": "S"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "sõdurid",
+          "l": "sõdur",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "J"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "eelnevat",
+          "l": "eelnev",
+          "p": "A"
+        },
+        {
+          "f": "luba",
+          "l": "luba",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "asutada",
+          "l": "asutama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Loa",
+          "l": "Loa",
+          "p": "H",
+          "alt": [
+            "Luba",
+            "Luga"
+          ]
+        },
+        {
+          "f": "andmise",
+          "l": "andmine",
+          "p": "S"
+        },
+        {
+          "f": "tingimused",
+          "l": "tingimus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "korra",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "sätestab",
+          "l": "sätestama",
+          "p": "V"
+        },
+        {
+          "f": "seadus",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Eelnev luba mõõkade pärast? Siis ilma relvadeta! Ma kordan: ainult muusika ja loengud.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eelnev",
+          "l": "eelnev",
+          "p": "A"
+        },
+        {
+          "f": "luba",
+          "l": "luba",
+          "p": "S"
+        },
+        {
+          "f": "mõõkade",
+          "l": "mõõk",
+          "p": "S"
+        },
+        {
+          "f": "pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "ilma",
+          "l": "ilma",
+          "p": "K"
+        },
+        {
+          "f": "relvadeta",
+          "l": "relv",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kordan",
+          "l": "kordama",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "muusika",
+          "l": "muusika",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "loengud",
+          "l": "loeng",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Kolmas lõige on väga tõsine. Keelatud on ühingud, liidud ja erakonnad, kelle eesmärgid või tegevus on suunatud Eesti põhiseadusliku korra vägivaldsele muutmisele või on muul viisil vastuolus kriminaalvastutust sätestava seadusega.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kolmas",
+          "l": "kolmas",
+          "p": "O"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "tõsine",
+          "l": "tõsine",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Keelatud",
+          "l": "keelama",
+          "p": "V",
+          "alt": [
+            "keelatud"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ühingud",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "liidud",
+          "l": "liit",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "erakonnad",
+          "l": "erakond",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kelle",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "eesmärgid",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "tegevus",
+          "l": "tegevus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suunatud",
+          "l": "suunatud",
+          "p": "A",
+          "alt": [
+            "suunama"
+          ]
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "põhiseadusliku",
+          "l": "põhiseaduslik",
+          "p": "A",
+          "parts": [
+            "põhi",
+            "seaduslik"
+          ]
+        },
+        {
+          "f": "korra",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "vägivaldsele",
+          "l": "vägivaldne",
+          "p": "A",
+          "parts": [
+            "vägi",
+            "valdne"
+          ]
+        },
+        {
+          "f": "muutmisele",
+          "l": "muutmine",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "muul",
+          "l": "muu",
+          "p": "P"
+        },
+        {
+          "f": "viisil",
+          "l": "viis",
+          "p": "S"
+        },
+        {
+          "f": "vastuolus",
+          "l": "vastuolu",
+          "p": "S",
+          "parts": [
+            "vastu",
+            "olu"
+          ]
+        },
+        {
+          "f": "kriminaalvastutust",
+          "l": "kriminaalvastutus",
+          "p": "S",
+          "parts": [
+            "kriminaal",
+            "vastutus"
+          ]
+        },
+        {
+          "f": "sätestava",
+          "l": "sätestav",
+          "p": "A"
+        },
+        {
+          "f": "seadusega",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "ene",
+      "text": "„Kriminaalvastutus tähendab, et kuriteo eest võib kohus karistada.“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kriminaalvastutus",
+          "l": "Kriminaalvastutus",
+          "p": "H"
+        },
+        {
+          "f": "tähendab",
+          "l": "tähendama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "kuriteo",
+          "l": "kuritegu",
+          "p": "S",
+          "parts": [
+            "kuri",
+            "tegu"
+          ]
+        },
+        {
+          "f": "eest",
+          "l": "eest",
+          "p": "K"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "kohus",
+          "l": "kohus",
+          "p": "S"
+        },
+        {
+          "f": "karistada",
+          "l": "karistama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Meie tegevus on suunatud ainult kontsertidele. Kriminaalvastutust ei karda lossi sõbrad!“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tegevus",
+          "l": "tegevus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "suunatud",
+          "l": "suunatud",
+          "p": "A",
+          "alt": [
+            "suunama"
+          ]
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "kontsertidele",
+          "l": "kontsert",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kriminaalvastutust",
+          "l": "kriminaalvastutus",
+          "p": "S",
+          "parts": [
+            "kriminaal",
+            "vastutus"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "karda",
+          "l": "kartma",
+          "p": "V"
+        },
+        {
+          "f": "lossi",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "sõbrad",
+          "l": "sõber",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Ajaloolised mõõgad jäävad muuseumisse. Meie mängime ajaloolist muusikat.“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ajaloolised",
+          "l": "ajalooline",
+          "p": "A",
+          "parts": [
+            "aeg",
+            "looline"
+          ]
+        },
+        {
+          "f": "mõõgad",
+          "l": "mõõk",
+          "p": "S"
+        },
+        {
+          "f": "jäävad",
+          "l": "jääma",
+          "p": "V"
+        },
+        {
+          "f": "muuseumisse",
+          "l": "muuseum",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "mängime",
+          "l": "mängima",
+          "p": "V"
+        },
+        {
+          "f": "ajaloolist",
+          "l": "ajalooline",
+          "p": "A",
+          "parts": [
+            "aeg",
+            "looline"
+          ]
+        },
+        {
+          "f": "muusikat",
+          "l": "muusika",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "ene",
+      "text": "„Ja mina kirjutan lossist laulu.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kirjutan",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "lossist",
+          "l": "loss",
+          "p": "S"
+        },
+        {
+          "f": "laulu",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "tonu",
+      "text": "„Paragrahv 39: autoril on võõrandamatu õigus oma loomingule.“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "39",
+          "l": "39",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "autoril",
+          "l": "autor",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "võõrandamatu",
+          "l": "võõrandamatu",
+          "p": "A"
+        },
+        {
+          "f": "õigus",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "loomingule",
+          "l": "looming",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "juha",
+      "text": "„Kui laul on halb, on süüdi autor!“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "laul",
+          "l": "laul",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "halb",
+          "l": "halb",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "süüdi",
+          "l": "süüdi",
+          "p": "D"
+        },
+        {
+          "f": "autor",
+          "l": "autor",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nii otsustasid nad ühingu asutada ja kirjutasid paberile esimesed liikmed: Tõnu, Ene ja Juha.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "otsustasid",
+          "l": "otsustama",
+          "p": "V"
+        },
+        {
+          "f": "nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "ühingu",
+          "l": "ühing",
+          "p": "S"
+        },
+        {
+          "f": "asutada",
+          "l": "asutama",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kirjutasid",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "paberile",
+          "l": "paber",
+          "p": "S"
+        },
+        {
+          "f": "esimesed",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "liikmed",
+          "l": "liige",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tõnu",
+          "l": "Tõnu",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ene",
+          "l": "Ene",
+          "p": "H"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Juha",
+          "l": "Juha",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Üldine arvamus oli, et kolm liiget on hea algus.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Üldine",
+          "l": "üldine",
+          "p": "A"
+        },
+        {
+          "f": "arvamus",
+          "l": "arvamus",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "kolm",
+          "l": "kolm",
+          "p": "N"
+        },
+        {
+          "f": "liiget",
+          "l": "liige",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "algus",
+          "l": "algus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "Asutame",
+      "lemma": "asutama",
+      "translation": "учреждать, основывать"
+    },
+    {
+      "form": "mittetulundusühingu",
+      "lemma": "mittetulundusühing",
+      "translation": "некоммерческое объединение (MTÜ)"
+    },
+    {
+      "form": "teenida",
+      "lemma": "teenima",
+      "translation": "зарабатывать (raha teenima — зарабатывать деньги)"
+    },
+    {
+      "form": "liituda",
+      "lemma": "liituma",
+      "translation": "присоединяться, вступать"
+    },
+    {
+      "form": "kuuluda ühingusse või liitu",
+      "lemma": "kuuluma liitu",
+      "translation": "состоять в союзе, быть членом союза"
+    },
+    {
+      "form": "erakonda sa kuuluda",
+      "lemma": "kuuluma erakonda",
+      "translation": "состоять в партии, быть членом партии"
+    },
+    {
+      "form": "mõõgad",
+      "lemma": "mõõk",
+      "translation": "меч"
+    },
+    {
+      "form": "relvad",
+      "lemma": "relv",
+      "translation": "оружие"
+    },
+    {
+      "form": "sõjavägi",
+      "lemma": "sõjavägi",
+      "translation": "армия, вооружённые силы"
+    },
+    {
+      "form": "suunatud",
+      "lemma": "suunama",
+      "translation": "направлять (on suunatud — направлен)"
+    },
+    {
+      "form": "kriminaalvastutust",
+      "lemma": "kriminaalvastutus",
+      "translation": "уголовная ответственность"
+    },
+    {
+      "form": "sätestava",
+      "lemma": "sätestav",
+      "translation": "устанавливающий, предусматривающий (sätestama — устанавливать)"
+    },
+    {
+      "form": "Ajaloolised",
+      "lemma": "ajalooline",
+      "translation": "исторический"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Igaühel on õigus koonduda mittetulundusühingutesse ja -liitudesse. (§ 48)",
+      "ref": "ps-48-lg1"
+    },
+    {
+      "text": "Erakondadesse võivad kuuluda ainult Eesti kodanikud. (§ 48)",
+      "ref": "ps-48-lg1"
+    },
+    {
+      "text": "Relvi valdavate, samuti sõjaväeliselt korraldatud või sõjalisi harjutusi harrastavate ühingute ja liitude loomiseks on nõutav eelnev luba, mille andmise tingimused ja korra sätestab seadus. (§ 48)",
+      "ref": "ps-48-lg2"
+    },
+    {
+      "text": "Autoril on võõrandamatu õigus oma loomingule. Riik kaitseb autori õigusi. (§ 39)",
+      "ref": "ps-39-lg1"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kes võivad põhiseaduse § 48 järgi kuuluda erakondadesse?",
+      "options": [
+        "ainult Eesti kodanikud",
+        "kõik, kes elavad Eestis",
+        "Eesti kodanikud ja teiste Euroopa Liidu riikide kodanikud",
+        "kõik, kes on vähemalt 18-aastased"
+      ],
+      "answer": 0,
+      "explanation": "§ 48 lõige 1 ütleb: igaühel on õigus koonduda mittetulundusühingutesse ja -liitudesse. Erakondadesse võivad kuuluda ainult Eesti kodanikud.",
+      "ref": "ps-48-lg1"
+    },
+    {
+      "type": "truefalse",
+      "text": "Relvi valdava ühingu loomiseks on nõutav eelnev luba.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 0,
+      "explanation": "§ 48 lõige 2 ütleb: relvi valdavate, samuti sõjaväeliselt korraldatud või sõjalisi harjutusi harrastavate ühingute ja liitude loomiseks on nõutav eelnev luba, mille andmise tingimused ja korra sätestab seadus.",
+      "ref": "ps-48-lg2"
+    }
+  ],
+  "audio": {
+    "story": "audio/0079/story.mp3",
+    "law": "audio/0079/law.mp3",
+    "timings": "audio/0079/timings.json"
+  }
+}

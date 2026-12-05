@@ -847,12 +847,12 @@
     "lemma": "õigusaktide andmine",
     "multiword": true,
     "parent": "ev-0030",
-    "translation": "",
+    "translation": "издание правовых актов",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0076",
     "target": 12,
     "page": 1,
     "tags": [],
@@ -1094,12 +1094,12 @@
     "lemma": "asjaajamine",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "делопроизводство; дела, бумажная работа",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0081",
     "target": 12,
     "page": 2,
     "tags": [],
@@ -1112,7 +1112,7 @@
     "lemma": "asjaajamiskeel",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "язык делопроизводства",
     "level": null,
     "areas": [
       2
@@ -1121,7 +1121,7 @@
       "ps-52"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0086",
     "target": 12,
     "page": 2,
     "tags": [],
@@ -1814,7 +1814,7 @@
     "lemma": "diskrimineerima",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "дискриминировать",
     "level": null,
     "areas": [
       2
@@ -1823,7 +1823,7 @@
       "ps-12"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0081",
     "target": 12,
     "page": 2,
     "tags": [],
@@ -3224,12 +3224,12 @@
     "lemma": "esimene kohtuaste",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "первая судебная инстанция",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0089",
     "target": 12,
     "page": 4,
     "tags": [],
@@ -3473,7 +3473,7 @@
     "lemma": "halduskohus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "административный суд",
     "level": null,
     "areas": [
       3,
@@ -3485,7 +3485,7 @@
       "ps-149"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0089",
     "target": 12,
     "page": 4,
     "tags": [],
@@ -3783,7 +3783,7 @@
     "lemma": "hääletama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "голосовать",
     "level": "B1",
     "areas": [
       3
@@ -3793,7 +3793,7 @@
       "ps-97"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0090",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -3858,12 +3858,12 @@
     "lemma": "hääleõigus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "право голоса",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -3876,12 +3876,12 @@
     "lemma": "hääleõigust saama",
     "multiword": true,
     "parent": "ev-0153",
-    "translation": "",
+    "translation": "получать право голоса",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -3952,12 +3952,12 @@
     "lemma": "hümn",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "гимн",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -3970,7 +3970,7 @@
     "lemma": "hüvitama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "возмещать",
     "level": null,
     "areas": [
       2,
@@ -3982,7 +3982,7 @@
       "ps-53"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0087",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -4266,7 +4266,7 @@
     "lemma": "iseseisvust kaitsma",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "защищать независимость",
     "level": null,
     "areas": [
       2
@@ -4275,7 +4275,7 @@
       "ps-54"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -4505,7 +4505,7 @@
     "lemma": "julgeolek",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "безопасность (riigi julgeolek — государственная безопасность)",
     "level": null,
     "areas": [
       2,
@@ -4520,7 +4520,7 @@
       "ps-130"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0078",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -4781,7 +4781,7 @@
     "lemma": "kahju hüvitama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "возмещать ущерб",
     "level": null,
     "areas": [
       2
@@ -4790,7 +4790,7 @@
       "ps-53"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0087",
     "target": 12,
     "page": 6,
     "tags": [],
@@ -4804,12 +4804,12 @@
     "lemma": "kaitseväe juhataja",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "командующий Силами обороны",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0077",
     "target": 12,
     "page": 6,
     "tags": [],
@@ -5629,7 +5629,7 @@
     "lemma": "keskkond",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "(окружающая) среда",
     "level": "B1",
     "areas": [
       2
@@ -5638,7 +5638,7 @@
       "ps-53"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0087",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -7465,7 +7465,7 @@
     "lemma": "koosolekut pidama",
     "multiword": true,
     "parent": "ev-0285",
-    "translation": "",
+    "translation": "проводить собрания",
     "level": null,
     "areas": [
       2
@@ -7474,7 +7474,7 @@
       "ps-47"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0078",
     "target": 12,
     "page": 8,
     "tags": [],
@@ -7782,7 +7782,7 @@
     "lemma": "korraline",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "очередной",
     "level": null,
     "areas": [
       3
@@ -7794,7 +7794,7 @@
       "ps-80"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 9,
     "tags": [],
@@ -7883,7 +7883,7 @@
     "lemma": "kriminaalvastutus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "уголовная ответственность",
     "level": null,
     "areas": [
       2,
@@ -7901,7 +7901,7 @@
       "ps-153"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 9,
     "tags": [],
@@ -8207,7 +8207,7 @@
     "lemma": "kuuluma erakonda",
     "multiword": true,
     "parent": "ev-0311",
-    "translation": "",
+    "translation": "состоять в партии, быть членом партии",
     "level": null,
     "areas": [
       2
@@ -8217,7 +8217,7 @@
       "ps-48"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 9,
     "tags": [],
@@ -8250,7 +8250,7 @@
     "lemma": "kuuluma liitu",
     "multiword": true,
     "parent": "ev-0311",
-    "translation": "",
+    "translation": "состоять в союзе, быть членом союза",
     "level": null,
     "areas": [
       2
@@ -8259,7 +8259,7 @@
       "ps-48"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 9,
     "tags": [],
@@ -9963,7 +9963,7 @@
     "lemma": "mittetulundusühing",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "некоммерческое объединение (MTÜ)",
     "level": null,
     "areas": [
       2
@@ -9972,7 +9972,7 @@
       "ps-48"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 11,
     "tags": [],
@@ -10306,7 +10306,7 @@
     "lemma": "märgukiri",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "меморандум, письменное предложение (обращение)",
     "level": null,
     "areas": [
       2
@@ -10315,7 +10315,7 @@
       "ps-46"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0077",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -11021,7 +11021,7 @@
     "lemma": "osavõtt hääletamisest",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "участие в голосовании",
     "level": null,
     "areas": [
       1
@@ -11030,7 +11030,7 @@
       "ps-58"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0081",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -11176,7 +11176,7 @@
     "lemma": "paikkond",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "местность",
     "level": null,
     "areas": [
       2
@@ -11186,7 +11186,7 @@
       "ps-52"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0084",
     "target": 12,
     "page": 13,
     "tags": [],
@@ -11658,7 +11658,7 @@
     "lemma": "poliitiline",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "политический",
     "level": "B1",
     "areas": [
       2,
@@ -11669,7 +11669,7 @@
       "ps-62"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0088",
     "target": 12,
     "page": 13,
     "tags": [],
@@ -12140,7 +12140,7 @@
     "lemma": "põhiseaduslik kord",
     "multiword": true,
     "parent": "ev-0465",
-    "translation": "",
+    "translation": "конституционный строй",
     "level": null,
     "areas": [
       2,
@@ -12159,7 +12159,7 @@
       "ps-149"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0081",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12356,7 +12356,7 @@
     "lemma": "pöörduma kohtusse",
     "multiword": true,
     "parent": "ev-0478",
-    "translation": "",
+    "translation": "обращаться в суд",
     "level": null,
     "areas": [
       2
@@ -12365,7 +12365,7 @@
       "ps-32"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0082",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12426,7 +12426,7 @@
     "lemma": "püsielanik",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "постоянный житель",
     "level": null,
     "areas": [
       2
@@ -12436,7 +12436,7 @@
       "ps-52"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0084",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12594,12 +12594,12 @@
     "lemma": "rahvahääletust korraldama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "проводить референдум (народное голосование)",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0083",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12664,7 +12664,7 @@
     "lemma": "rahvuskultuur",
     "multiword": false,
     "parent": "ev-0491",
-    "translation": "",
+    "translation": "национальная культура",
     "level": null,
     "areas": [
       2
@@ -12673,7 +12673,7 @@
       "ps-50"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0083",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12686,7 +12686,7 @@
     "lemma": "rahvuskuuluvus",
     "multiword": false,
     "parent": "ev-0491",
-    "translation": "",
+    "translation": "национальная принадлежность",
     "level": null,
     "areas": [
       2
@@ -12695,7 +12695,7 @@
       "ps-49"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0082",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12811,7 +12811,7 @@
     "lemma": "rahvusvaheline õigus",
     "multiword": true,
     "parent": "ev-0496",
-    "translation": "",
+    "translation": "международное право",
     "level": null,
     "areas": [
       1
@@ -12820,7 +12820,7 @@
       "ps-3"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0084",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12982,7 +12982,7 @@
     "lemma": "relv",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "оружие",
     "level": "B1",
     "areas": [
       2,
@@ -12993,7 +12993,7 @@
       "ps-48"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 15,
     "tags": [],
@@ -13619,7 +13619,7 @@
     "lemma": "riigi abi",
     "multiword": true,
     "parent": "ev-0523",
-    "translation": "",
+    "translation": "помощь государства",
     "level": null,
     "areas": [
       2
@@ -13628,7 +13628,7 @@
       "ps-28"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0085",
     "target": 12,
     "page": 15,
     "tags": [],
@@ -14121,7 +14121,7 @@
     "lemma": "rikkuma",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "нарушать",
     "level": "B1",
     "areas": [
       2
@@ -14130,7 +14130,7 @@
       "ps-15"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0089",
     "target": 12,
     "page": 15,
     "tags": [],
@@ -14513,7 +14513,7 @@
     "lemma": "seaduse ees",
     "multiword": true,
     "parent": "ev-0553",
-    "translation": "",
+    "translation": "перед законом",
     "level": null,
     "areas": [
       2
@@ -14522,7 +14522,7 @@
       "ps-12"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0086",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -14536,12 +14536,12 @@
     "lemma": "seaduse järgi",
     "multiword": true,
     "parent": "ev-0553",
-    "translation": "",
+    "translation": "по закону",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0090",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -14644,7 +14644,7 @@
     "lemma": "seadusega keelatud ja karistatav",
     "multiword": true,
     "parent": "ev-0553",
-    "translation": "",
+    "translation": "запрещено и наказуемо по закону",
     "level": null,
     "areas": [
       2
@@ -14653,7 +14653,7 @@
       "ps-12"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0089",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -14669,7 +14669,7 @@
     "lemma": "seadusega piirama",
     "multiword": true,
     "parent": "ev-0553",
-    "translation": "",
+    "translation": "ограничивать законом",
     "level": null,
     "areas": [
       1,
@@ -14682,7 +14682,7 @@
       "ps-58"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0076",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -15425,7 +15425,7 @@
     "lemma": "suunama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "направлять (on suunatud — направлен)",
     "level": "B1",
     "areas": [
       2,
@@ -15441,7 +15441,7 @@
       "ps-128"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 17,
     "tags": [],
@@ -15526,7 +15526,7 @@
     "lemma": "sõjavägi",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "армия, вооружённые силы",
     "level": "B1",
     "areas": [
       4
@@ -15535,7 +15535,7 @@
       "kods-2_1"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0079",
     "target": 12,
     "page": 17,
     "tags": [],
@@ -15622,7 +15622,7 @@
     "lemma": "säilitama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "сохранять",
     "level": "B1",
     "areas": [
       2,
@@ -15635,7 +15635,7 @@
       "ps-49"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0082",
     "target": 12,
     "page": 17,
     "tags": [],
@@ -15773,7 +15773,7 @@
     "lemma": "säästma",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "беречь, сохранять",
     "level": "B1",
     "areas": [
       2
@@ -15782,7 +15782,7 @@
       "ps-53"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0087",
     "target": 12,
     "page": 17,
     "tags": [],
@@ -16935,7 +16935,7 @@
     "lemma": "tsensuur",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "цензура",
     "level": null,
     "areas": [
       2
@@ -16944,7 +16944,7 @@
       "ps-45"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0076",
     "target": 12,
     "page": 18,
     "tags": [],
@@ -18654,12 +18654,12 @@
     "lemma": "vajalik hulk",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "необходимое количество",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0077",
     "target": 12,
     "page": 20,
     "tags": [],
@@ -19242,12 +19242,12 @@
     "lemma": "vastav olema",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "соответствовать (paragrahvile 47 vastav — соответствующий § 47)",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0078",
     "target": 12,
     "page": 21,
     "tags": [],
@@ -19354,12 +19354,12 @@
     "lemma": "kodakondsust vastu võtma",
     "multiword": true,
     "parent": "ev-0738",
-    "translation": "",
+    "translation": "принимать гражданство",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0080",
     "target": 12,
     "page": 21,
     "tags": [],
@@ -19776,7 +19776,7 @@
     "lemma": "võib olla",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "может быть",
     "level": null,
     "areas": [
       2
@@ -19786,7 +19786,7 @@
       "ps-52"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0086",
     "target": 12,
     "page": 21,
     "tags": [],
@@ -20226,7 +20226,7 @@
     "lemma": "vähemusrahvuste kultuurautonoomia",
     "multiword": true,
     "parent": "ev-0774",
-    "translation": "",
+    "translation": "культурная автономия национальных меньшинств",
     "level": null,
     "areas": [
       2
@@ -20236,7 +20236,7 @@
       "ps-104"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0083",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20637,7 +20637,7 @@
     "lemma": "vägivalda õhutama",
     "multiword": true,
     "parent": "ev-0790",
-    "translation": "",
+    "translation": "разжигать насилие, подстрекать к насилию",
     "level": null,
     "areas": [
       2
@@ -20646,7 +20646,7 @@
       "ps-12"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0082",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20766,7 +20766,7 @@
     "lemma": "õigus elule",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право на жизнь",
     "level": null,
     "areas": [
       2
@@ -20775,7 +20775,7 @@
       "ps-16"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0084",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20808,7 +20808,7 @@
     "lemma": "õigus koonduda",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право объединяться",
     "level": null,
     "areas": [
       2
@@ -20819,7 +20819,7 @@
       "ps-48"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0085",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20833,7 +20833,7 @@
     "lemma": "õigus luua",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право создавать",
     "level": null,
     "areas": [
       2
@@ -20842,7 +20842,7 @@
       "ps-50"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0087",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20856,7 +20856,7 @@
     "lemma": "õigus riigi kaitsele",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право на защиту со стороны государства",
     "level": null,
     "areas": [
       2
@@ -20865,7 +20865,7 @@
       "ps-13"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0090",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20880,7 +20880,7 @@
     "lemma": "õigus seaduse kaitsele",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право на защиту закона",
     "level": null,
     "areas": [
       2
@@ -20890,7 +20890,7 @@
       "ps-45"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0080",
     "target": 12,
     "page": 22,
     "tags": [],
