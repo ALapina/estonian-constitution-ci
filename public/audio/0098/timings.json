@@ -1,0 +1,262 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 175.287,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 5.73
+      },
+      {
+        "segment": 1,
+        "start": 6.03,
+        "end": 10.07
+      },
+      {
+        "segment": 2,
+        "start": 10.37,
+        "end": 17.986
+      },
+      {
+        "segment": 3,
+        "start": 18.286,
+        "end": 21.955
+      },
+      {
+        "segment": 4,
+        "start": 22.255,
+        "end": 29.277
+      },
+      {
+        "segment": 5,
+        "start": 29.977,
+        "end": 34.677
+      },
+      {
+        "segment": 6,
+        "start": 35.377,
+        "end": 37.56
+      },
+      {
+        "segment": 7,
+        "start": 37.86,
+        "end": 40.972
+      },
+      {
+        "segment": 8,
+        "start": 41.672,
+        "end": 45.501
+      },
+      {
+        "segment": 9,
+        "start": 46.201,
+        "end": 47.258
+      },
+      {
+        "segment": 10,
+        "start": 47.958,
+        "end": 55.582
+      },
+      {
+        "segment": 11,
+        "start": 56.282,
+        "end": 59.695
+      },
+      {
+        "segment": 12,
+        "start": 60.395,
+        "end": 67.14
+      },
+      {
+        "segment": 13,
+        "start": 67.44,
+        "end": 71.074
+      },
+      {
+        "segment": 14,
+        "start": 71.774,
+        "end": 77.276
+      },
+      {
+        "segment": 15,
+        "start": 77.976,
+        "end": 91.337
+      },
+      {
+        "segment": 16,
+        "start": 92.037,
+        "end": 96.249
+      },
+      {
+        "segment": 17,
+        "start": 96.949,
+        "end": 101.373
+      },
+      {
+        "segment": 18,
+        "start": 102.073,
+        "end": 108.073
+      },
+      {
+        "segment": 19,
+        "start": 108.773,
+        "end": 118.5
+      },
+      {
+        "segment": 20,
+        "start": 119.2,
+        "end": 121.046
+      },
+      {
+        "segment": 21,
+        "start": 121.746,
+        "end": 127.339
+      },
+      {
+        "segment": 22,
+        "start": 128.039,
+        "end": 134.262
+      },
+      {
+        "segment": 23,
+        "start": 134.962,
+        "end": 138.919
+      },
+      {
+        "segment": 24,
+        "start": 139.219,
+        "end": 149.931
+      },
+      {
+        "segment": 25,
+        "start": 150.631,
+        "end": 151.722
+      },
+      {
+        "segment": 26,
+        "start": 152.422,
+        "end": 155.174
+      },
+      {
+        "segment": 27,
+        "start": 155.874,
+        "end": 157.325
+      },
+      {
+        "segment": 28,
+        "start": 158.025,
+        "end": 163.004
+      },
+      {
+        "segment": 29,
+        "start": 163.304,
+        "end": 168.262
+      },
+      {
+        "segment": 30,
+        "start": 168.962,
+        "end": 170.645
+      },
+      {
+        "segment": 31,
+        "start": 171.345,
+        "end": 175.037
+      }
+    ]
+  },
+  "law": {
+    "file": "law.mp3",
+    "duration": 114.198,
+    "segments": [
+      {
+        "ref": "kods-5-lg1",
+        "from": 0,
+        "to": 35,
+        "start": 0.25,
+        "end": 2.259
+      },
+      {
+        "ref": "kods-5-lg1-p1",
+        "from": 0,
+        "to": 79,
+        "start": 2.559,
+        "end": 6.634
+      },
+      {
+        "ref": "kods-5-lg1-p2",
+        "from": 0,
+        "to": 79,
+        "start": 6.934,
+        "end": 11.415
+      },
+      {
+        "ref": "kods-5-lg2",
+        "from": 0,
+        "to": 140,
+        "start": 12.115,
+        "end": 19.453
+      },
+      {
+        "ref": "kods-5-lg2_1",
+        "from": 0,
+        "to": 251,
+        "start": 20.153,
+        "end": 35.887
+      },
+      {
+        "ref": "kods-5-lg2_2",
+        "from": 0,
+        "to": 292,
+        "start": 36.587,
+        "end": 53.459
+      },
+      {
+        "ref": "kods-5-lg3",
+        "from": 0,
+        "to": 61,
+        "start": 54.159,
+        "end": 57.27
+      },
+      {
+        "ref": "kods-5-lg4",
+        "from": 0,
+        "to": 109,
+        "start": 57.97,
+        "end": 65.447
+      },
+      {
+        "ref": "kods-5-lg4",
+        "from": 110,
+        "to": 171,
+        "start": 65.747,
+        "end": 69.114
+      },
+      {
+        "fact": 0,
+        "start": 69.814,
+        "end": 77.765
+      },
+      {
+        "fact": 1,
+        "start": 78.465,
+        "end": 94.253
+      },
+      {
+        "fact": 2,
+        "start": 94.953,
+        "end": 99.885
+      },
+      {
+        "fact": 3,
+        "start": 100.585,
+        "end": 107.201
+      },
+      {
+        "fact": 4,
+        "start": 107.901,
+        "end": 113.948
+      }
+    ]
+  }
+}

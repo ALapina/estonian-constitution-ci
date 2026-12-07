@@ -93,7 +93,7 @@
     "lemma": "aegumatu",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "вечный, непреходящий",
     "level": null,
     "areas": [
       1
@@ -102,7 +102,7 @@
       "ps-1"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0104",
     "target": 12,
     "page": 1,
     "tags": [],
@@ -290,7 +290,7 @@
     "lemma": "alaline",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "постоянный",
     "level": "B1",
     "areas": [
       4
@@ -301,7 +301,7 @@
       "kods-33"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0099",
     "target": 12,
     "page": 1,
     "tags": [],
@@ -314,7 +314,7 @@
     "lemma": "alaline elamisõigus",
     "multiword": true,
     "parent": "ev-0012",
-    "translation": "",
+    "translation": "право на постоянное проживание",
     "level": null,
     "areas": [
       4
@@ -325,7 +325,7 @@
       "kods-33"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0099",
     "target": 12,
     "page": 1,
     "tags": [],
@@ -2569,7 +2569,7 @@
     "lemma": "elatis",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "алименты, содержание",
     "level": null,
     "areas": [
       4
@@ -2578,7 +2578,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 3,
     "tags": [],
@@ -3995,7 +3995,7 @@
     "lemma": "hüvitis",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "компенсация, возмещение",
     "level": null,
     "areas": [
       4
@@ -4006,7 +4006,7 @@
       "kods-8_3"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0103",
     "target": 12,
     "page": 5,
     "tags": [],
@@ -5440,7 +5440,7 @@
     "lemma": "keeleseadus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "Закон о языке",
     "level": null,
     "areas": [
       4
@@ -5449,7 +5449,7 @@
       "kods-8"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0102",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -5462,7 +5462,7 @@
     "lemma": "kehtestama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "устанавливать (вводить в действие)",
     "level": null,
     "areas": [
       3,
@@ -5490,7 +5490,7 @@
       "ps-157"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0093",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -5761,7 +5761,7 @@
     "lemma": "kinnitama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "подтверждать; заверять (ametlikult kinnitatud — официально заверенный)",
     "level": "B1",
     "areas": [
       3,
@@ -5774,7 +5774,7 @@
       "ps-65"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0103",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -5832,12 +5832,12 @@
     "lemma": "kirjalikku nõuet esitama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "предъявлять письменное требование",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0098",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -5949,7 +5949,7 @@
     "lemma": "kodakondsuse andmine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "предоставление гражданства",
     "level": null,
     "areas": [
       4
@@ -5967,7 +5967,7 @@
       "kods-35"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0098",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6007,7 +6007,7 @@
     "lemma": "kodakondsuse kaotamine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "утрата гражданства",
     "level": null,
     "areas": [
       2,
@@ -6018,7 +6018,7 @@
       "ps-8"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0091",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6052,7 +6052,7 @@
     "lemma": "kodakondsuse saamine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "получение гражданства",
     "level": null,
     "areas": [
       2,
@@ -6077,7 +6077,7 @@
       "ps-8"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0091",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6134,7 +6134,7 @@
     "lemma": "kodakondsuse seadus",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "Закон о гражданстве",
     "level": null,
     "areas": [
       2,
@@ -6155,7 +6155,7 @@
       "ps-104"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0096",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6169,7 +6169,7 @@
     "lemma": "kodakondsuse taastamine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "восстановление гражданства",
     "level": null,
     "areas": [
       2,
@@ -6192,7 +6192,7 @@
       "ps-8"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0093",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6251,7 +6251,7 @@
     "lemma": "kodakondsusest loobumine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "отказ от гражданства",
     "level": null,
     "areas": [
       4
@@ -6264,7 +6264,7 @@
       "kods-36_4"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0093",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6278,7 +6278,7 @@
     "lemma": "kodakondsusest vabastamine",
     "multiword": true,
     "parent": "ev-0232",
-    "translation": "",
+    "translation": "освобождение от гражданства",
     "level": null,
     "areas": [
       4
@@ -6296,7 +6296,7 @@
       "kods-31"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0092",
     "target": 12,
     "page": 7,
     "tags": [],
@@ -6356,7 +6356,7 @@
     "lemma": "kodakondsustunnistus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "свидетельство о гражданстве",
     "level": null,
     "areas": [
       4
@@ -6366,7 +6366,7 @@
       "kods-20"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0097",
     "target": 12,
     "page": 8,
     "tags": [],
@@ -7519,7 +7519,7 @@
     "lemma": "koostama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "составлять",
     "level": "B1",
     "areas": [
       3,
@@ -7530,7 +7530,7 @@
       "ps-87"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0102",
     "target": 12,
     "page": 8,
     "tags": [],
@@ -8992,7 +8992,7 @@
     "lemma": "legaalne",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "легальный, законный",
     "level": null,
     "areas": [
       4
@@ -9002,7 +9002,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0099",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9015,7 +9015,7 @@
     "lemma": "legaalne püsiv sissetulek",
     "multiword": true,
     "parent": "ev-0344",
-    "translation": "",
+    "translation": "легальный постоянный доход",
     "level": null,
     "areas": [
       4
@@ -9025,7 +9025,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0099",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9212,7 +9212,7 @@
     "lemma": "lojaalne olema",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "быть лояльным",
     "level": null,
     "areas": [
       4
@@ -9221,7 +9221,7 @@
       "kods-6"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0094",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9235,12 +9235,12 @@
     "lemma": "lojaalsus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "лояльность",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0092",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9253,7 +9253,7 @@
     "lemma": "loobuma",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "отказываться (от чего-либо)",
     "level": "B1",
     "areas": [
       3,
@@ -9264,7 +9264,7 @@
       "ps-89"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0097",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9277,7 +9277,7 @@
     "lemma": "loobuma kodakondsusest",
     "multiword": true,
     "parent": "ev-0354",
-    "translation": "",
+    "translation": "отказываться от гражданства",
     "level": null,
     "areas": [
       4
@@ -9286,7 +9286,7 @@
       "kods-3"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0097",
     "target": 12,
     "page": 10,
     "tags": [],
@@ -9614,12 +9614,12 @@
     "lemma": "läbiotsimine",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "обыск",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0094",
     "target": 12,
     "page": 11,
     "tags": [],
@@ -9696,12 +9696,12 @@
     "lemma": "maakohus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "уездный суд",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0096",
     "target": 12,
     "page": 11,
     "tags": [],
@@ -9783,12 +9783,12 @@
     "lemma": "meelevaldne",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "произвольный",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0104",
     "target": 12,
     "page": 11,
     "tags": [],
@@ -9881,7 +9881,7 @@
     "lemma": "minister",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "министр",
     "level": "B1",
     "areas": [
       3,
@@ -9909,7 +9909,7 @@
       "ps-141"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0093",
     "target": 12,
     "page": 11,
     "tags": [],
@@ -10384,7 +10384,7 @@
     "lemma": "määrus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "постановление (министра, правительства)",
     "level": null,
     "areas": [
       3,
@@ -10407,7 +10407,7 @@
       "ps-96"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0093",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -10420,7 +10420,7 @@
     "lemma": "Vabariigi Valitsuse määrus",
     "multiword": true,
     "parent": "ev-0400",
-    "translation": "",
+    "translation": "постановление Правительства Республики",
     "level": null,
     "areas": [
       4
@@ -10430,7 +10430,7 @@
       "kods-9"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0096",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -10687,7 +10687,7 @@
     "lemma": "omandama kodakondsust",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "приобретать гражданство",
     "level": null,
     "areas": [
       2,
@@ -10702,7 +10702,7 @@
       "ps-8"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0092",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -10740,7 +10740,7 @@
     "lemma": "omandist saadav tulu",
     "multiword": true,
     "parent": "ev-0413",
-    "translation": "",
+    "translation": "доход от собственности",
     "level": null,
     "areas": [
       4
@@ -10749,7 +10749,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -10905,12 +10905,12 @@
     "lemma": "omavalitsuse asutus",
     "multiword": true,
     "parent": "ev-0419",
-    "translation": "",
+    "translation": "учреждение (органа) местного самоуправления",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0100",
     "target": 12,
     "page": 12,
     "tags": [],
@@ -11512,12 +11512,12 @@
     "lemma": "piiramine",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "ограничение",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0094",
     "target": 12,
     "page": 13,
     "tags": [],
@@ -11530,12 +11530,12 @@
     "lemma": "õiguste piiramine",
     "multiword": true,
     "parent": "ev-0445",
-    "translation": "",
+    "translation": "ограничение прав",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0102",
     "target": 12,
     "page": 13,
     "tags": [],
@@ -12472,7 +12472,7 @@
     "lemma": "püsiv sissetulek",
     "multiword": true,
     "parent": "ev-0483",
-    "translation": "",
+    "translation": "постоянный доход",
     "level": null,
     "areas": [
       4
@@ -12482,7 +12482,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 14,
     "tags": [],
@@ -12941,7 +12941,7 @@
     "lemma": "registreeritud elukoht",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "зарегистрированное место жительства",
     "level": null,
     "areas": [
       4
@@ -12950,7 +12950,7 @@
       "kods-6"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0103",
     "target": 12,
     "page": 15,
     "tags": [],
@@ -14286,7 +14286,7 @@
     "lemma": "salajane",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "тайный",
     "level": "B1",
     "areas": [
       3
@@ -14298,7 +14298,7 @@
       "ps-156"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0095",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -14619,7 +14619,7 @@
     "lemma": "seaduse alusel makstavad toetused",
     "multiword": true,
     "parent": "ev-0553",
-    "translation": "",
+    "translation": "пособия, выплачиваемые на основании закона",
     "level": null,
     "areas": [
       4
@@ -14628,7 +14628,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0104",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -14906,7 +14906,7 @@
     "lemma": "seadusandlik riigivõim",
     "multiword": true,
     "parent": "ev-0565",
-    "translation": "",
+    "translation": "законодательная государственная власть",
     "level": null,
     "areas": [],
     "refs": [
@@ -14915,7 +14915,7 @@
       "ps-143"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0105",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -15292,7 +15292,7 @@
     "lemma": "stipendium",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "стипендия",
     "level": "B1",
     "areas": [
       4
@@ -15301,7 +15301,7 @@
       "kods-7"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 16,
     "tags": [],
@@ -16028,7 +16028,7 @@
     "lemma": "taastama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "восстанавливать",
     "level": null,
     "areas": [
       4
@@ -16045,7 +16045,7 @@
       "kods-36_5"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0091",
     "target": 12,
     "page": 17,
     "tags": [],
@@ -16791,7 +16791,7 @@
     "lemma": "toetus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "пособие",
     "level": "B1",
     "areas": [
       4
@@ -16801,7 +16801,7 @@
       "ps-165"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 18,
     "tags": [],
@@ -18362,7 +18362,7 @@
     "lemma": "vabastama",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "освобождать",
     "level": "B1",
     "areas": [
       3,
@@ -18386,7 +18386,7 @@
       "ps-134"
     ],
     "kind": "general",
-    "introducedIn": null,
+    "introducedIn": "0092",
     "target": 12,
     "page": 20,
     "tags": [],
@@ -18455,7 +18455,7 @@
     "lemma": "vabastamine",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "освобождение (от гражданства)",
     "level": null,
     "areas": [
       3,
@@ -18477,7 +18477,7 @@
       "ps-147"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0092",
     "target": 12,
     "page": 20,
     "tags": [],
@@ -18854,7 +18854,7 @@
     "lemma": "valimised",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "выборы",
     "level": null,
     "areas": [
       1,
@@ -18878,7 +18878,7 @@
       "ps-156"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0095",
     "target": 12,
     "page": 20,
     "tags": [],
@@ -19012,7 +19012,7 @@
     "lemma": "valitsusasutus",
     "multiword": false,
     "parent": "ev-0726",
-    "translation": "",
+    "translation": "правительственное учреждение",
     "level": null,
     "areas": [
       3,
@@ -19035,7 +19035,7 @@
       "ps-87"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0098",
     "target": 12,
     "page": 20,
     "tags": [],
@@ -20574,12 +20574,12 @@
     "lemma": "välja selgitama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "выяснять",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0102",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -20789,12 +20789,12 @@
     "lemma": "õigus hääletada",
     "multiword": true,
     "parent": "ev-0793",
-    "translation": "",
+    "translation": "право голосовать",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0094",
     "target": 12,
     "page": 22,
     "tags": [],
@@ -21299,12 +21299,12 @@
     "lemma": "ära hoidma",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "предотвращать",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0095",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21384,7 +21384,7 @@
     "lemma": "äritegevus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "предпринимательская деятельность",
     "level": null,
     "areas": [
       4
@@ -21393,7 +21393,7 @@
       "kods-7"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0101",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21520,12 +21520,12 @@
     "lemma": "üks ja sama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "один и тот же",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0097",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21569,7 +21569,7 @@
     "lemma": "üksus",
     "multiword": false,
     "parent": null,
-    "translation": "",
+    "translation": "подразделение; единица (kohaliku omavalitsuse üksus — единица местного самоуправления)",
     "level": null,
     "areas": [],
     "refs": [
@@ -21578,7 +21578,7 @@
       "ps-158"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0096",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21591,12 +21591,12 @@
     "lemma": "ülal pidama",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "содержать",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0100",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21744,12 +21744,12 @@
     "lemma": "üldistes huvides olema",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "быть в общих (общественных) интересах",
     "level": null,
     "areas": [],
     "refs": [],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0103",
     "target": 12,
     "page": 23,
     "tags": [],
@@ -21842,7 +21842,7 @@
     "lemma": "üldtunnustatud põhimõte",
     "multiword": true,
     "parent": null,
-    "translation": "",
+    "translation": "общепризнанный принцип",
     "level": null,
     "areas": [
       1
@@ -21851,7 +21851,7 @@
       "ps-3"
     ],
     "kind": "legal",
-    "introducedIn": null,
+    "introducedIn": "0104",
     "target": 12,
     "page": 24,
     "tags": [],

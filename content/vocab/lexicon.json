@@ -16,9 +16,18 @@
     "translation": "медленно",
     "introducedIn": "0071"
   },
+  "aegumatu": {
+    "translation": "вечный, непреходящий",
+    "introducedIn": "0104",
+    "exam": "ev-0005"
+  },
   "ajaleht": {
     "translation": "газета",
     "introducedIn": "0007"
+  },
+  "ajaloolane": {
+    "translation": "историк",
+    "introducedIn": "0098"
   },
   "ajalooline": {
     "translation": "исторический",
@@ -32,6 +41,16 @@
     "translation": "несовершеннолетний",
     "introducedIn": "0036",
     "exam": "ev-0011"
+  },
+  "alaline": {
+    "translation": "постоянный",
+    "introducedIn": "0099",
+    "exam": "ev-0012"
+  },
+  "alaline elamisõigus": {
+    "translation": "право на постоянное проживание",
+    "introducedIn": "0099",
+    "exam": "ev-0013"
   },
   "alandavalt": {
     "translation": "унизительно (väärikust alandavalt — унижая достоинство)",
@@ -74,6 +93,10 @@
     "translation": "чиновник, служащий",
     "introducedIn": "0026"
   },
+  "andmekogu": {
+    "translation": "база данных, реестр",
+    "introducedIn": "0093"
+  },
   "andmine": {
     "translation": "предоставление, дача (nõusoleku andmine — дача согласия)",
     "introducedIn": "0065",
@@ -105,6 +128,10 @@
     "translation": "учитывать, считаться (с кем-либо, чем-либо)",
     "introducedIn": "0033",
     "exam": "ev-0041"
+  },
+  "arvutama": {
+    "translation": "считать, подсчитывать",
+    "introducedIn": "0101"
   },
   "asendusteenistus": {
     "translation": "альтернативная служба",
@@ -201,6 +228,14 @@
     "translation": "банкет",
     "introducedIn": "0086"
   },
+  "beebi": {
+    "translation": "младенец, малыш",
+    "introducedIn": "0098"
+  },
+  "biomeetriline": {
+    "translation": "биометрический",
+    "introducedIn": "0093"
+  },
   "blankett": {
     "translation": "бланк",
     "introducedIn": "0086"
@@ -222,6 +257,10 @@
     "translation": "демократическая республика",
     "introducedIn": "0001",
     "exam": "ev-0070"
+  },
+  "digitaalne": {
+    "translation": "цифровой",
+    "introducedIn": "0096"
   },
   "diskrimineerima": {
     "translation": "дискриминировать",
@@ -254,6 +293,10 @@
   "eelarve": {
     "translation": "бюджет",
     "introducedIn": "0090"
+  },
+  "eelis": {
+    "translation": "преимущество",
+    "introducedIn": "0097"
   },
   "eelnev": {
     "translation": "предварительный (ilma eelneva loata — без предварительного разрешения)",
@@ -315,6 +358,10 @@
     "translation": "экзамен",
     "introducedIn": "0005"
   },
+  "eksima": {
+    "translation": "ошибаться",
+    "introducedIn": "0102"
+  },
   "ekskursioon": {
     "translation": "экскурсия",
     "introducedIn": "0017"
@@ -328,10 +375,19 @@
     "introducedIn": "0018",
     "exam": "ev-0097"
   },
+  "elamisõigus": {
+    "translation": "право на проживание",
+    "introducedIn": "0094"
+  },
   "elanik": {
     "translation": "житель",
     "introducedIn": "0018",
     "exam": "ev-0098"
+  },
+  "elatis": {
+    "translation": "алименты, содержание",
+    "introducedIn": "0101",
+    "exam": "ev-0100"
   },
   "elukutse": {
     "translation": "профессия",
@@ -346,6 +402,18 @@
   "eluruum": {
     "translation": "жилое помещение, жилище",
     "introducedIn": "0059"
+  },
+  "eluviis": {
+    "translation": "образ жизни",
+    "introducedIn": "0099"
+  },
+  "emakeelepäev": {
+    "translation": "День родного языка",
+    "introducedIn": "0100"
+  },
+  "emotsioon": {
+    "translation": "эмоция",
+    "introducedIn": "0100"
   },
   "enamik": {
     "translation": "большинство",
@@ -388,14 +456,34 @@
     "translation": "частным образом, не публично",
     "introducedIn": "0068"
   },
+  "erinevus": {
+    "translation": "разница, различие",
+    "introducedIn": "0092"
+  },
+  "eristama": {
+    "translation": "различать",
+    "introducedIn": "0092"
+  },
+  "erisus": {
+    "translation": "особенность, особое правило",
+    "introducedIn": "0095"
+  },
   "esimene kohtuaste": {
     "translation": "первая судебная инстанция",
     "introducedIn": "0089",
     "exam": "ev-0127"
   },
+  "esindaja": {
+    "translation": "представитель (seaduslik esindaja — законный представитель)",
+    "introducedIn": "0093"
+  },
   "esineja": {
     "translation": "исполнитель, выступающий",
     "introducedIn": "0083"
+  },
+  "esitama": {
+    "translation": "представлять, подавать (данные, документы)",
+    "introducedIn": "0093"
   },
   "esiteks": {
     "translation": "во-первых",
@@ -456,6 +544,10 @@
     "introducedIn": "0089",
     "exam": "ev-0137"
   },
+  "haldusmenetlus": {
+    "translation": "административное производство",
+    "introducedIn": "0095"
+  },
   "haldusõiguserikkumine": {
     "translation": "административное правонарушение",
     "introducedIn": "0034",
@@ -469,6 +561,14 @@
     "translation": "предоставление образования",
     "introducedIn": "0065",
     "exam": "ev-0032"
+  },
+  "harjumus": {
+    "translation": "привычка",
+    "introducedIn": "0099"
+  },
+  "harjutama": {
+    "translation": "упражняться, тренироваться",
+    "introducedIn": "0102"
   },
   "harjutamine": {
     "translation": "упражнение, практика (harjutamiseks — для практики)",
@@ -522,6 +622,10 @@
     "translation": "Центр тревоги (служба 112)",
     "introducedIn": "0029"
   },
+  "hääldama": {
+    "translation": "произносить",
+    "introducedIn": "0102"
+  },
   "hääletama": {
     "translation": "голосовать",
     "introducedIn": "0090",
@@ -561,9 +665,18 @@
     "translation": "возмещение, компенсация (kahju hüvitamine — возмещение вреда)",
     "introducedIn": "0046"
   },
+  "hüvitis": {
+    "translation": "компенсация, возмещение",
+    "introducedIn": "0103",
+    "exam": "ev-0159"
+  },
   "hüvitus": {
     "translation": "возмещение, компенсация",
     "introducedIn": "0057"
+  },
+  "igatsema": {
+    "translation": "скучать (по кому-либо), тосковать",
+    "introducedIn": "0097"
   },
   "igaühe õigus": {
     "translation": "право каждого",
@@ -617,6 +730,10 @@
     "introducedIn": "0016",
     "exam": "ev-0169"
   },
+  "isiklikult": {
+    "translation": "лично",
+    "introducedIn": "0096"
+  },
   "isikukood": {
     "translation": "личный код (идентификационный номер)",
     "introducedIn": "0071"
@@ -625,6 +742,10 @@
     "translation": "личная неприкосновенность",
     "introducedIn": "0034",
     "exam": "ev-0170"
+  },
+  "isikutunnistus": {
+    "translation": "удостоверение личности (ID-карта)",
+    "introducedIn": "0091"
   },
   "istung": {
     "translation": "заседание",
@@ -635,6 +756,10 @@
     "translation": "гулять",
     "introducedIn": "0014"
   },
+  "jaoskond": {
+    "translation": "участок (valimisjaoskond — избирательный участок)",
+    "introducedIn": "0095"
+  },
   "joonistama": {
     "translation": "рисовать",
     "introducedIn": "0008"
@@ -643,10 +768,18 @@
     "translation": "рисунок",
     "introducedIn": "0076"
   },
+  "julgelt": {
+    "translation": "смело",
+    "introducedIn": "0102"
+  },
   "julgeolek": {
     "translation": "безопасность (riigi julgeolek — государственная безопасность)",
     "introducedIn": "0078",
     "exam": "ev-0176"
+  },
+  "julgus": {
+    "translation": "смелость",
+    "introducedIn": "0094"
   },
   "julm": {
     "translation": "жестокий",
@@ -660,6 +793,10 @@
     "translation": "юридический (juriidiline isik — юридическое лицо)",
     "introducedIn": "0021",
     "exam": "ev-0177"
+  },
+  "juurdepääs": {
+    "translation": "доступ",
+    "introducedIn": "0096"
   },
   "juus": {
     "translation": "волос (hallide juustega — седой)",
@@ -691,6 +828,10 @@
     "introducedIn": "0041",
     "exam": "ev-0179"
   },
+  "jõustumine": {
+    "translation": "вступление в силу",
+    "introducedIn": "0091"
+  },
   "järelevalve": {
     "translation": "надзор",
     "introducedIn": "0036",
@@ -706,9 +847,29 @@
     "introducedIn": "0019",
     "exam": "ev-0182"
   },
+  "järglane": {
+    "translation": "потомок",
+    "introducedIn": "0092"
+  },
+  "järjekordne": {
+    "translation": "очередной",
+    "introducedIn": "0095"
+  },
+  "järjest": {
+    "translation": "подряд, один за другим",
+    "introducedIn": "0100"
+  },
+  "kaaskiri": {
+    "translation": "сопроводительное письмо",
+    "introducedIn": "0098"
+  },
   "kaebama": {
     "translation": "жаловаться, подавать жалобу",
     "introducedIn": "0044"
+  },
+  "kahetsema": {
+    "translation": "сожалеть",
+    "introducedIn": "0094"
   },
   "kahju hüvitama": {
     "translation": "возмещать ущерб",
@@ -722,6 +883,14 @@
   "kahjustama": {
     "translation": "наносить ущерб, вредить",
     "introducedIn": "0068"
+  },
+  "kahtlema": {
+    "translation": "сомневаться",
+    "introducedIn": "0097"
+  },
+  "kahtlus": {
+    "translation": "сомнение",
+    "introducedIn": "0098"
   },
   "kahtlustatav": {
     "translation": "подозреваемый",
@@ -769,9 +938,21 @@
     "introducedIn": "0043",
     "exam": "ev-0199"
   },
+  "kannatus": {
+    "translation": "терпение",
+    "introducedIn": "0098"
+  },
   "kantselei": {
     "translation": "канцелярия",
     "introducedIn": "0086"
+  },
+  "kaotamine": {
+    "translation": "утрата",
+    "introducedIn": "0091"
+  },
+  "kaotus": {
+    "translation": "поражение; потеря",
+    "introducedIn": "0097"
   },
   "kaplan": {
     "translation": "капеллан (священнослужитель в больнице)",
@@ -859,6 +1040,11 @@
     "translation": "владение языком, знание языка",
     "introducedIn": "0084"
   },
+  "keeleseadus": {
+    "translation": "Закон о языке",
+    "introducedIn": "0102",
+    "exam": "ev-0214"
+  },
   "keelt valdama": {
     "translation": "владеть (эстонским) языком",
     "introducedIn": "0057",
@@ -867,6 +1053,11 @@
   "keeruline": {
     "translation": "сложный",
     "introducedIn": "0020"
+  },
+  "kehtestama": {
+    "translation": "устанавливать (вводить в действие)",
+    "introducedIn": "0093",
+    "exam": "ev-0215"
   },
   "kehtima": {
     "translation": "действовать, иметь силу (о законе)",
@@ -901,6 +1092,10 @@
     "introducedIn": "0027",
     "exam": "ev-0220"
   },
+  "kesk": {
+    "translation": "средний (keskharidus — среднее образование)",
+    "introducedIn": "0102"
+  },
   "keskkond": {
     "translation": "(окружающая) среда",
     "introducedIn": "0087",
@@ -909,6 +1104,10 @@
   "keskkonnasõbralik": {
     "translation": "экологичный, не вредящий окружающей среде",
     "introducedIn": "0087"
+  },
+  "kevadine": {
+    "translation": "весенний",
+    "introducedIn": "0105"
   },
   "kiitma": {
     "translation": "хвалить",
@@ -931,6 +1130,24 @@
     "translation": "место лишения свободы (тюрьма и т. п.)",
     "introducedIn": "0070",
     "exam": "ev-0226"
+  },
+  "kinnitama": {
+    "translation": "подтверждать; заверять (ametlikult kinnitatud — официально заверенный)",
+    "introducedIn": "0103",
+    "exam": "ev-0227"
+  },
+  "kinnitus": {
+    "translation": "подтверждение",
+    "introducedIn": "0098"
+  },
+  "kirjalik": {
+    "translation": "письменный",
+    "introducedIn": "0098"
+  },
+  "kirjalikku nõuet esitama": {
+    "translation": "предъявлять письменное требование",
+    "introducedIn": "0098",
+    "exam": "ev-0230"
   },
   "kirjalikult": {
     "translation": "письменно, в письменной форме",
@@ -957,6 +1174,14 @@
     "introducedIn": "0057",
     "exam": "ev-0231"
   },
+  "klienditeenindaja": {
+    "translation": "работник обслуживания клиентов (официант, продавец)",
+    "introducedIn": "0104"
+  },
+  "kliinik": {
+    "translation": "клиника",
+    "introducedIn": "0099"
+  },
   "kodakondsus": {
     "translation": "гражданство",
     "introducedIn": "0013",
@@ -967,15 +1192,50 @@
     "introducedIn": "0039",
     "exam": "ev-0243"
   },
+  "kodakondsuse andmine": {
+    "translation": "предоставление гражданства",
+    "introducedIn": "0098",
+    "exam": "ev-0233"
+  },
+  "kodakondsuse kaotamine": {
+    "translation": "утрата гражданства",
+    "introducedIn": "0091",
+    "exam": "ev-0235"
+  },
   "kodakondsuse omandamine sünniga": {
     "translation": "приобретение гражданства по рождению",
     "introducedIn": "0032",
     "exam": "ev-0236"
   },
+  "kodakondsuse saamine": {
+    "translation": "получение гражданства",
+    "introducedIn": "0091",
+    "exam": "ev-0237"
+  },
   "kodakondsuse saamine naturalisatsiooni korras": {
     "translation": "получение гражданства в порядке натурализации",
     "introducedIn": "0033",
     "exam": "ev-0239"
+  },
+  "kodakondsuse seadus": {
+    "translation": "Закон о гражданстве",
+    "introducedIn": "0096",
+    "exam": "ev-0240"
+  },
+  "kodakondsuse taastamine": {
+    "translation": "восстановление гражданства",
+    "introducedIn": "0093",
+    "exam": "ev-0241"
+  },
+  "kodakondsusest loobumine": {
+    "translation": "отказ от гражданства",
+    "introducedIn": "0093",
+    "exam": "ev-0244"
+  },
+  "kodakondsusest vabastamine": {
+    "translation": "освобождение от гражданства",
+    "introducedIn": "0092",
+    "exam": "ev-0245"
   },
   "kodakondsuseta isik": {
     "translation": "лицо без гражданства",
@@ -986,6 +1246,11 @@
     "translation": "принимать гражданство",
     "introducedIn": "0080",
     "exam": "ev-0740"
+  },
+  "kodakondsustunnistus": {
+    "translation": "свидетельство о гражданстве",
+    "introducedIn": "0097",
+    "exam": "ev-0247"
   },
   "kodanik": {
     "translation": "гражданин",
@@ -1023,6 +1288,10 @@
     "translation": "решать вопросы местной жизни",
     "introducedIn": "0028",
     "exam": "ev-0255"
+  },
+  "kohanema": {
+    "translation": "приспосабливаться, адаптироваться",
+    "introducedIn": "0099"
   },
   "kohene": {
     "translation": "немедленный",
@@ -1125,6 +1394,10 @@
     "translation": "комментировать",
     "introducedIn": "0082"
   },
+  "kontonumber": {
+    "translation": "номер счёта",
+    "introducedIn": "0103"
+  },
   "kontrolli all olema": {
     "translation": "находиться под контролем, надзором",
     "introducedIn": "0053",
@@ -1137,6 +1410,10 @@
   "kooliealine": {
     "translation": "школьного возраста",
     "introducedIn": "0064"
+  },
+  "koolitus": {
+    "translation": "обучение, курсы",
+    "introducedIn": "0103"
   },
   "koolivaheaeg": {
     "translation": "школьные каникулы",
@@ -1164,6 +1441,11 @@
     "translation": "проводить собрания",
     "introducedIn": "0078",
     "exam": "ev-0286"
+  },
+  "koostama": {
+    "translation": "составлять",
+    "introducedIn": "0102",
+    "exam": "ev-0288"
   },
   "koputama": {
     "translation": "стучать",
@@ -1236,6 +1518,14 @@
     "translation": "культурная автономия",
     "introducedIn": "0083"
   },
+  "kulu": {
+    "translation": "расход, затраты",
+    "introducedIn": "0104"
+  },
+  "kulutama": {
+    "translation": "тратить",
+    "introducedIn": "0101"
+  },
   "kuritegevus": {
     "translation": "преступность",
     "introducedIn": "0089"
@@ -1258,6 +1548,10 @@
   "kurjategija": {
     "translation": "преступник",
     "introducedIn": "0047"
+  },
+  "kustutama": {
+    "translation": "удалять, стирать",
+    "introducedIn": "0093"
   },
   "kutseõpe": {
     "translation": "профессиональное обучение",
@@ -1297,9 +1591,17 @@
     "translation": "знаменитый, известный",
     "introducedIn": "0010"
   },
+  "kuupäev": {
+    "translation": "дата",
+    "introducedIn": "0094"
+  },
   "kvartal": {
     "translation": "квартал",
     "introducedIn": "0090"
+  },
+  "kviitung": {
+    "translation": "квитанция, чек",
+    "introducedIn": "0103"
   },
   "kõigi ja igaühe õigused": {
     "translation": "права всех и каждого",
@@ -1342,6 +1644,10 @@
     "translation": "вышестоящий суд",
     "introducedIn": "0044",
     "exam": "ev-0326"
+  },
+  "kõrgharidus": {
+    "translation": "высшее образование",
+    "introducedIn": "0102"
   },
   "kõrvaklapp": {
     "translation": "наушник (kõrvaklapid — наушники)",
@@ -1416,6 +1722,14 @@
     "translation": "клевета",
     "introducedIn": "0076"
   },
+  "lapsendaja": {
+    "translation": "усыновитель, удочеритель",
+    "introducedIn": "0098"
+  },
+  "lapsendama": {
+    "translation": "усыновлять, удочерять",
+    "introducedIn": "0098"
+  },
   "lapsepõlv": {
     "translation": "детство",
     "introducedIn": "0082"
@@ -1434,6 +1748,16 @@
     "introducedIn": "0050",
     "exam": "ev-0342"
   },
+  "legaalne": {
+    "translation": "легальный, законный",
+    "introducedIn": "0099",
+    "exam": "ev-0344"
+  },
+  "legaalne püsiv sissetulek": {
+    "translation": "легальный постоянный доход",
+    "introducedIn": "0099",
+    "exam": "ev-0345"
+  },
   "leidmine": {
     "translation": "нахождение (töö leidmisel — в поиске работы, в трудоустройстве)",
     "introducedIn": "0052"
@@ -1441,6 +1765,10 @@
   "leiduma": {
     "translation": "найтись, иметься (kui muid vahendeid ei leidu — если нет других средств)",
     "introducedIn": "0050"
+  },
+  "lektor": {
+    "translation": "преподаватель (вуза), лектор",
+    "introducedIn": "0094"
   },
   "lepinguline": {
     "translation": "договорный",
@@ -1462,6 +1790,10 @@
   "levitatav": {
     "translation": "распространяемый (levitama — распространять)",
     "introducedIn": "0073"
+  },
+  "lihtsasti": {
+    "translation": "легко",
+    "introducedIn": "0092"
   },
   "liige": {
     "translation": "член",
@@ -1506,9 +1838,37 @@
     "introducedIn": "0021",
     "exam": "ev-0351"
   },
+  "lohutama": {
+    "translation": "утешать",
+    "introducedIn": "0094"
+  },
   "lojaalne": {
     "translation": "лояльный",
     "introducedIn": "0029"
+  },
+  "lojaalne olema": {
+    "translation": "быть лояльным",
+    "introducedIn": "0094",
+    "exam": "ev-0352"
+  },
+  "lojaalsus": {
+    "translation": "лояльность",
+    "introducedIn": "0092",
+    "exam": "ev-0353"
+  },
+  "loobuma": {
+    "translation": "отказываться (от чего-либо)",
+    "introducedIn": "0097",
+    "exam": "ev-0354"
+  },
+  "loobuma kodakondsusest": {
+    "translation": "отказываться от гражданства",
+    "introducedIn": "0097",
+    "exam": "ev-0355"
+  },
+  "loobumine": {
+    "translation": "отказ",
+    "introducedIn": "0093"
   },
   "looduskeskkond": {
     "translation": "природная среда",
@@ -1543,6 +1903,26 @@
     "translation": "замок, дворец",
     "introducedIn": "0014"
   },
+  "lugemine": {
+    "translation": "чтение",
+    "introducedIn": "0100"
+  },
+  "lumikelluke": {
+    "translation": "подснежник",
+    "introducedIn": "0105"
+  },
+  "luuletaja": {
+    "translation": "поэт",
+    "introducedIn": "0100"
+  },
+  "luuletus": {
+    "translation": "стихотворение",
+    "introducedIn": "0100"
+  },
+  "lõhnama": {
+    "translation": "пахнуть",
+    "introducedIn": "0105"
+  },
   "lõige": {
     "translation": "часть (статьи закона)",
     "introducedIn": "0021",
@@ -1566,9 +1946,18 @@
     "introducedIn": "0042",
     "exam": "ev-0366"
   },
+  "lõunasöök": {
+    "translation": "обед",
+    "introducedIn": "0104"
+  },
   "läbi otsima": {
     "translation": "обыскивать",
     "introducedIn": "0059"
+  },
+  "läbiotsimine": {
+    "translation": "обыск",
+    "introducedIn": "0094",
+    "exam": "ev-0368"
   },
   "lähedane": {
     "translation": "близкий человек (lähedased — близкие)",
@@ -1578,10 +1967,23 @@
     "translation": "мокрый снег, снег с дождём",
     "introducedIn": "0077"
   },
+  "lühidalt": {
+    "translation": "кратко",
+    "introducedIn": "0102"
+  },
+  "lünk": {
+    "translation": "пропуск (в тексте)",
+    "introducedIn": "0102"
+  },
   "maa-ala": {
     "translation": "территория",
     "introducedIn": "0046",
     "exam": "ev-0371"
+  },
+  "maakohus": {
+    "translation": "уездный суд",
+    "introducedIn": "0096",
+    "exam": "ev-0372"
   },
   "maalima": {
     "translation": "рисовать красками, писать картину",
@@ -1595,9 +1997,17 @@
     "translation": "упоминать",
     "introducedIn": "0085"
   },
+  "maitse": {
+    "translation": "вкус",
+    "introducedIn": "0104"
+  },
   "majasoojendus": {
     "translation": "новоселье",
     "introducedIn": "0030"
+  },
+  "makstav": {
+    "translation": "выплачиваемый",
+    "introducedIn": "0101"
   },
   "male": {
     "translation": "шахматы",
@@ -1616,6 +2026,11 @@
     "translation": "ум, память (meelde jääma — запоминаться)",
     "introducedIn": "0033"
   },
+  "meelevaldne": {
+    "translation": "произвольный",
+    "introducedIn": "0104",
+    "exam": "ev-0376"
+  },
   "meelevaldselt": {
     "translation": "произвольно",
     "introducedIn": "0029"
@@ -1623,6 +2038,10 @@
   "meenutama": {
     "translation": "вспоминать",
     "introducedIn": "0070"
+  },
+  "meilima": {
+    "translation": "отправлять по электронной почте",
+    "introducedIn": "0103"
   },
   "meloodia": {
     "translation": "мелодия",
@@ -1632,6 +2051,10 @@
     "translation": "производство (по делу), процедура (kriminaalasja menetlus — производство по уголовному делу)",
     "introducedIn": "0061"
   },
+  "menüü": {
+    "translation": "меню",
+    "introducedIn": "0104"
+  },
   "metsloom": {
     "translation": "дикий (лесной) зверь",
     "introducedIn": "0087"
@@ -1640,6 +2063,11 @@
     "translation": "в каком случае?",
     "introducedIn": "0055",
     "exam": "ev-0379"
+  },
+  "minister": {
+    "translation": "министр",
+    "introducedIn": "0093",
+    "exam": "ev-0381"
   },
   "mitmeks aastaks?": {
     "translation": "на сколько лет?",
@@ -1734,6 +2162,11 @@
     "introducedIn": "0037",
     "exam": "ev-0398"
   },
+  "määrus": {
+    "translation": "постановление (министра, правительства)",
+    "introducedIn": "0093",
+    "exam": "ev-0400"
+  },
   "mürgine": {
     "translation": "ядовитый",
     "introducedIn": "0087"
@@ -1778,6 +2211,10 @@
     "translation": "молодость",
     "introducedIn": "0020"
   },
+  "nutitelefon": {
+    "translation": "смартфон",
+    "introducedIn": "0096"
+  },
   "nõue": {
     "translation": "требование (tema nõudel — по его требованию)",
     "introducedIn": "0073"
@@ -1789,6 +2226,10 @@
   "nõustuma": {
     "translation": "соглашаться",
     "introducedIn": "0080"
+  },
+  "närveerima": {
+    "translation": "нервничать",
+    "introducedIn": "0091"
   },
   "ohtlik": {
     "translation": "опасный",
@@ -1815,6 +2256,10 @@
     "translation": "находящийся; являющийся (süüdi olev — виновный)",
     "introducedIn": "0041"
   },
+  "oluliselt": {
+    "translation": "существенно",
+    "introducedIn": "0097"
+  },
   "omaalgatuslik": {
     "translation": "по собственной инициативе",
     "introducedIn": "0050"
@@ -1833,9 +2278,19 @@
     "translation": "приобретать (гражданство)",
     "introducedIn": "0027"
   },
+  "omandama kodakondsust": {
+    "translation": "приобретать гражданство",
+    "introducedIn": "0092",
+    "exam": "ev-0412"
+  },
   "omandamine": {
     "translation": "приобретение (гражданства)",
     "introducedIn": "0026"
+  },
+  "omandist saadav tulu": {
+    "translation": "доход от собственности",
+    "introducedIn": "0101",
+    "exam": "ev-0414"
   },
   "omandit valdama, kasutama ja käsutama": {
     "translation": "владеть, пользоваться и распоряжаться собственностью",
@@ -1856,10 +2311,27 @@
     "translation": "учреждение самоуправления",
     "introducedIn": "0083"
   },
+  "omavalitsuse asutus": {
+    "translation": "учреждение (органа) местного самоуправления",
+    "introducedIn": "0100",
+    "exam": "ev-0420"
+  },
   "omavoli": {
     "translation": "произвол",
     "introducedIn": "0026",
     "exam": "ev-0421"
+  },
+  "ometi": {
+    "translation": "всё же, всё-таки",
+    "introducedIn": "0094"
+  },
+  "ootamatult": {
+    "translation": "неожиданно",
+    "introducedIn": "0091"
+  },
+  "ootus": {
+    "translation": "ожидание",
+    "introducedIn": "0095"
   },
   "operatsioon": {
     "translation": "операция",
@@ -1934,6 +2406,10 @@
     "translation": "молиться",
     "introducedIn": "0068"
   },
+  "pangakonto": {
+    "translation": "банковский счёт",
+    "introducedIn": "0103"
+  },
   "paragrahv": {
     "translation": "параграф, статья (§)",
     "introducedIn": "0022",
@@ -1982,6 +2458,14 @@
     "introducedIn": "0022",
     "exam": "ev-0439"
   },
+  "perekonnaliige": {
+    "translation": "член семьи",
+    "introducedIn": "0098"
+  },
+  "perekonnaseis": {
+    "translation": "семейное положение",
+    "introducedIn": "0093"
+  },
   "petma": {
     "translation": "обманывать, жульничать",
     "introducedIn": "0031"
@@ -2002,6 +2486,11 @@
     "translation": "ограничивать",
     "introducedIn": "0012"
   },
+  "piiramine": {
+    "translation": "ограничение",
+    "introducedIn": "0094",
+    "exam": "ev-0445"
+  },
   "piirang": {
     "translation": "ограничение",
     "introducedIn": "0023",
@@ -2015,10 +2504,18 @@
     "translation": "фотографировать",
     "introducedIn": "0067"
   },
+  "plaanima": {
+    "translation": "планировать",
+    "introducedIn": "0105"
+  },
   "poliitiline": {
     "translation": "политический",
     "introducedIn": "0088",
     "exam": "ev-0452"
+  },
+  "poolakas": {
+    "translation": "поляк, полька",
+    "introducedIn": "0099"
   },
   "pooldama": {
     "translation": "поддерживать, быть сторонником",
@@ -2028,10 +2525,22 @@
     "translation": "со стороны (kohtu poolt — судом)",
     "introducedIn": "0011"
   },
+  "praadima": {
+    "translation": "жарить",
+    "introducedIn": "0104"
+  },
   "president": {
     "translation": "президент",
     "introducedIn": "0004",
     "exam": "ev-0456"
+  },
+  "printima": {
+    "translation": "печатать (на принтере)",
+    "introducedIn": "0103"
+  },
+  "programmeerija": {
+    "translation": "программист",
+    "introducedIn": "0096"
   },
   "proovima": {
     "translation": "пробовать",
@@ -2044,6 +2553,10 @@
   "puhastama": {
     "translation": "чистить, очищать",
     "introducedIn": "0087"
+  },
+  "punkt": {
+    "translation": "пункт",
+    "introducedIn": "0101"
   },
   "puudega inimene": {
     "translation": "человек с инвалидностью (puuetega inimesed — люди с инвалидностью)",
@@ -2106,6 +2619,10 @@
     "introducedIn": "0081",
     "exam": "ev-0470"
   },
+  "põhjalikult": {
+    "translation": "основательно, подробно",
+    "introducedIn": "0095"
+  },
   "põhjendama": {
     "translation": "обосновывать",
     "introducedIn": "0080"
@@ -2135,6 +2652,10 @@
     "introducedIn": "0073",
     "exam": "ev-0474"
   },
+  "päikeseline": {
+    "translation": "солнечный",
+    "introducedIn": "0105"
+  },
   "päikesetõus": {
     "translation": "восход солнца",
     "introducedIn": "0088"
@@ -2152,6 +2673,10 @@
     "translation": "происхождение",
     "introducedIn": "0029",
     "exam": "ev-0477"
+  },
+  "päritoluriik": {
+    "translation": "страна происхождения",
+    "introducedIn": "0097"
   },
   "pöörduma kohtusse": {
     "translation": "обращаться в суд",
@@ -2172,6 +2697,11 @@
     "introducedIn": "0018",
     "exam": "ev-0483"
   },
+  "püsiv sissetulek": {
+    "translation": "постоянный доход",
+    "introducedIn": "0101",
+    "exam": "ev-0484"
+  },
   "püsivalt": {
     "translation": "постоянно",
     "introducedIn": "0018"
@@ -2181,9 +2711,25 @@
     "introducedIn": "0075",
     "exam": "ev-0485"
   },
+  "raamatupidaja": {
+    "translation": "бухгалтер",
+    "introducedIn": "0101"
+  },
+  "rahaline": {
+    "translation": "денежный",
+    "introducedIn": "0101"
+  },
+  "rahasumma": {
+    "translation": "денежная сумма",
+    "introducedIn": "0103"
+  },
   "rahumeelselt": {
     "translation": "мирно",
     "introducedIn": "0078"
+  },
+  "rahustama": {
+    "translation": "успокаивать",
+    "introducedIn": "0091"
   },
   "rahvahääletus": {
     "translation": "референдум",
@@ -2233,6 +2779,10 @@
     "introducedIn": "0084",
     "exam": "ev-0498"
   },
+  "rakenduskõrgkool": {
+    "translation": "высшее учебное заведение прикладного профиля",
+    "introducedIn": "0104"
+  },
   "raskem": {
     "translation": "более тяжкий, более тяжёлый (raskem karistus — более тяжкое наказание)",
     "introducedIn": "0042"
@@ -2250,6 +2800,11 @@
     "translation": "правило",
     "introducedIn": "0022"
   },
+  "registreeritud elukoht": {
+    "translation": "зарегистрированное место жительства",
+    "introducedIn": "0103",
+    "exam": "ev-0504"
+  },
   "rehv": {
     "translation": "шина",
     "introducedIn": "0087"
@@ -2266,6 +2821,10 @@
   "remontima": {
     "translation": "ремонтировать",
     "introducedIn": "0090"
+  },
+  "retsept": {
+    "translation": "рецепт",
+    "introducedIn": "0104"
   },
   "riigi abi": {
     "translation": "помощь государства",
@@ -2315,6 +2874,14 @@
     "translation": "государственный флаг",
     "introducedIn": "0008",
     "exam": "ev-0536"
+  },
+  "riigilõiv": {
+    "translation": "государственная пошлина",
+    "introducedIn": "0094"
+  },
+  "riigilõivuseadus": {
+    "translation": "Закон о государственной пошлине",
+    "introducedIn": "0094"
   },
   "riigiorgan": {
     "translation": "государственный орган",
@@ -2386,6 +2953,18 @@
     "introducedIn": "0006",
     "exam": "ev-0547"
   },
+  "rõdu": {
+    "translation": "балкон",
+    "introducedIn": "0105"
+  },
+  "rühmatöö": {
+    "translation": "групповая работа",
+    "introducedIn": "0100"
+  },
+  "saadav": {
+    "translation": "получаемый",
+    "introducedIn": "0101"
+  },
   "saal": {
     "translation": "зал (kohtusaal — зал суда)",
     "introducedIn": "0017"
@@ -2402,6 +2981,23 @@
     "translation": "тайком, втайне",
     "introducedIn": "0069"
   },
+  "salajane": {
+    "translation": "тайный",
+    "introducedIn": "0095",
+    "exam": "ev-0550"
+  },
+  "salasõna": {
+    "translation": "пароль",
+    "introducedIn": "0096"
+  },
+  "salvestama": {
+    "translation": "сохранять, записывать (данные)",
+    "introducedIn": "0093"
+  },
+  "seade": {
+    "translation": "устройство",
+    "introducedIn": "0096"
+  },
   "seadus": {
     "translation": "закон",
     "introducedIn": "0002",
@@ -2412,10 +3008,20 @@
     "introducedIn": "0014",
     "exam": "ev-0565"
   },
+  "seadusandlik riigivõim": {
+    "translation": "законодательная государственная власть",
+    "introducedIn": "0105",
+    "exam": "ev-0566"
+  },
   "seaduse alusel": {
     "translation": "на основании закона",
     "introducedIn": "0051",
     "exam": "ev-0557"
+  },
+  "seaduse alusel makstavad toetused": {
+    "translation": "пособия, выплачиваемые на основании закона",
+    "introducedIn": "0104",
+    "exam": "ev-0558"
   },
   "seaduse ees": {
     "translation": "перед законом",
@@ -2466,6 +3072,10 @@
     "introducedIn": "0003",
     "exam": "ev-0057"
   },
+  "seadustik": {
+    "translation": "кодекс (kriminaalmenetluse seadustik — Уголовно-процессуальный кодекс)",
+    "introducedIn": "0096"
+  },
   "seisukoht": {
     "translation": "точка зрения, позиция",
     "introducedIn": "0080"
@@ -2488,6 +3098,10 @@
     "translation": "яснее (selge — ясный)",
     "introducedIn": "0085"
   },
+  "selgitama": {
+    "translation": "объяснять",
+    "introducedIn": "0102"
+  },
   "selgitus": {
     "translation": "объяснение, пояснение",
     "introducedIn": "0085"
@@ -2496,14 +3110,30 @@
     "translation": "выясняться",
     "introducedIn": "0089"
   },
+  "senine": {
+    "translation": "прежний, имеющийся до сих пор",
+    "introducedIn": "0092"
+  },
   "sisemine": {
     "translation": "внутренний",
     "introducedIn": "0086"
+  },
+  "siseministeerium": {
+    "translation": "Министерство внутренних дел",
+    "introducedIn": "0104"
   },
   "sissetulek": {
     "translation": "доход",
     "introducedIn": "0018",
     "exam": "ev-0580"
+  },
+  "skaneerima": {
+    "translation": "сканировать",
+    "introducedIn": "0096"
+  },
+  "skeem": {
+    "translation": "схема",
+    "introducedIn": "0092"
   },
   "solvama": {
     "translation": "оскорблять",
@@ -2518,6 +3148,11 @@
     "translation": "Департамент социального страхования",
     "introducedIn": "0086"
   },
+  "stipendium": {
+    "translation": "стипендия",
+    "introducedIn": "0101",
+    "exam": "ev-0584"
+  },
   "streigiõigus": {
     "translation": "право на забастовку",
     "introducedIn": "0053",
@@ -2530,6 +3165,10 @@
   "suitsetama": {
     "translation": "курить",
     "introducedIn": "0025"
+  },
+  "sulama": {
+    "translation": "таять",
+    "introducedIn": "0105"
   },
   "sundima": {
     "translation": "принуждать, заставлять",
@@ -2567,6 +3206,10 @@
     "introducedIn": "0017",
     "exam": "ev-0595"
   },
+  "sõltumatus": {
+    "translation": "суверенитет, независимость",
+    "introducedIn": "0104"
+  },
   "sõnaraamat": {
     "translation": "словарь",
     "introducedIn": "0084"
@@ -2574,6 +3217,10 @@
   "sõnastik": {
     "translation": "словарь, словарик (список слов с переводом)",
     "introducedIn": "0086"
+  },
+  "sõnavara": {
+    "translation": "словарный запас, лексика",
+    "introducedIn": "0100"
   },
   "säilitama": {
     "translation": "сохранять",
@@ -2609,6 +3256,10 @@
   "sünd": {
     "translation": "рождение (sünnilt, sünniga — по рождению)",
     "introducedIn": "0016"
+  },
+  "sünnikoht": {
+    "translation": "место рождения",
+    "introducedIn": "0097"
   },
   "sünnitunnistus": {
     "translation": "свидетельство о рождении",
@@ -2654,6 +3305,15 @@
     "translation": "жюри",
     "introducedIn": "0081"
   },
+  "taastama": {
+    "translation": "восстанавливать",
+    "introducedIn": "0091",
+    "exam": "ev-0612"
+  },
+  "taastamine": {
+    "translation": "восстановление",
+    "introducedIn": "0091"
+  },
   "tabamine": {
     "translation": "задержание (kurjategija tabamine — задержание преступника)",
     "introducedIn": "0047"
@@ -2679,9 +3339,17 @@
     "translation": "скромный",
     "introducedIn": "0090"
   },
+  "tagastama": {
+    "translation": "возвращать",
+    "introducedIn": "0103"
+  },
   "tahe": {
     "translation": "воля (vaba tahe — свободная воля)",
     "introducedIn": "0032"
+  },
+  "tahvel": {
+    "translation": "(классная) доска",
+    "introducedIn": "0102"
   },
   "takistama": {
     "translation": "препятствовать, мешать",
@@ -2701,6 +3369,10 @@
     "introducedIn": "0029",
     "exam": "ev-0621"
   },
+  "taotlemine": {
+    "translation": "ходатайствование, подача ходатайства",
+    "introducedIn": "0093"
+  },
   "taotlus": {
     "translation": "заявление, ходатайство",
     "introducedIn": "0045",
@@ -2714,6 +3386,10 @@
   "tasku": {
     "translation": "карман",
     "introducedIn": "0015"
+  },
+  "teadlik": {
+    "translation": "осведомлённый, сознательный",
+    "introducedIn": "0095"
   },
   "teadus": {
     "translation": "наука",
@@ -2763,6 +3439,10 @@
     "translation": "деяние, поступок",
     "introducedIn": "0042"
   },
+  "tehnoloogia": {
+    "translation": "технология",
+    "introducedIn": "0096"
+  },
   "teiseks": {
     "translation": "во-вторых",
     "introducedIn": "0085"
@@ -2770,6 +3450,10 @@
   "teisiti": {
     "translation": "иначе (kui seadus ei sätesta teisiti — если закон не устанавливает иное)",
     "introducedIn": "0049"
+  },
+  "teismeline": {
+    "translation": "подросток",
+    "introducedIn": "0097"
   },
   "teistsugune": {
     "translation": "другой, иной",
@@ -2808,9 +3492,18 @@
     "introducedIn": "0029",
     "exam": "ev-0641"
   },
+  "toetus": {
+    "translation": "пособие",
+    "introducedIn": "0101",
+    "exam": "ev-0643"
+  },
   "toimetaja": {
     "translation": "редактор",
     "introducedIn": "0044"
+  },
+  "toimik": {
+    "translation": "дело, досье (папка с документами)",
+    "introducedIn": "0091"
   },
   "toiming": {
     "translation": "действие (органа власти)",
@@ -2860,6 +3553,10 @@
     "translation": "будущий",
     "introducedIn": "0066"
   },
+  "tulu": {
+    "translation": "доход",
+    "introducedIn": "0101"
+  },
   "tulundusühendus": {
     "translation": "коммерческое объединение (объединение, извлекающее прибыль)",
     "introducedIn": "0054",
@@ -2884,6 +3581,10 @@
     "introducedIn": "0041",
     "exam": "ev-0656"
   },
+  "turvalisus": {
+    "translation": "безопасность",
+    "introducedIn": "0093"
+  },
   "turvatöötaja": {
     "translation": "охранник, сотрудник охраны",
     "introducedIn": "0046"
@@ -2900,6 +3601,10 @@
     "translation": "установление истины",
     "introducedIn": "0059",
     "exam": "ev-0657"
+  },
+  "tõeline": {
+    "translation": "настоящий",
+    "introducedIn": "0094"
   },
   "tõend": {
     "translation": "справка; доказательство",
@@ -2931,23 +3636,59 @@
     "introducedIn": "0019",
     "exam": "ev-0660"
   },
+  "tõsiselt": {
+    "translation": "серьёзно",
+    "introducedIn": "0091"
+  },
+  "tähendus": {
+    "translation": "значение",
+    "introducedIn": "0092"
+  },
+  "tähistamine": {
+    "translation": "празднование",
+    "introducedIn": "0095"
+  },
+  "tähtaeg": {
+    "translation": "срок",
+    "introducedIn": "0093"
+  },
+  "tähtajatult": {
+    "translation": "бессрочно",
+    "introducedIn": "0095"
+  },
   "tähtis": {
     "translation": "важный",
     "introducedIn": "0005",
     "exam": "ev-0663"
+  },
+  "tähtpäev": {
+    "translation": "памятный день, праздник",
+    "introducedIn": "0100"
   },
   "täidesaatev": {
     "translation": "исполнительный",
     "introducedIn": "0014",
     "exam": "ev-0664"
   },
+  "täiskasvanu": {
+    "translation": "взрослый",
+    "introducedIn": "0097"
+  },
   "täitmine": {
     "translation": "исполнение (обязанностей)",
     "introducedIn": "0033"
   },
+  "tänulik": {
+    "translation": "благодарный",
+    "introducedIn": "0095"
+  },
   "täpsustama": {
     "translation": "уточнять",
     "introducedIn": "0085"
+  },
+  "tööaeg": {
+    "translation": "рабочее время, часы работы",
+    "introducedIn": "0104"
   },
   "tööandja": {
     "translation": "работодатель",
@@ -2958,6 +3699,10 @@
     "translation": "мастерская",
     "introducedIn": "0059"
   },
+  "tööleping": {
+    "translation": "трудовой договор",
+    "introducedIn": "0099"
+  },
   "tööotsija": {
     "translation": "лицо, ищущее работу",
     "introducedIn": "0052"
@@ -2966,9 +3711,21 @@
     "translation": "инструмент",
     "introducedIn": "0059"
   },
+  "töötasu": {
+    "translation": "заработная плата",
+    "introducedIn": "0099"
+  },
   "töötingimus": {
     "translation": "условия труда",
     "introducedIn": "0053"
+  },
+  "töötleja": {
+    "translation": "обработчик (данных)",
+    "introducedIn": "0096"
+  },
+  "töötlema": {
+    "translation": "обрабатывать (данные)",
+    "introducedIn": "0094"
   },
   "töövaidlus": {
     "translation": "трудовой спор",
@@ -3003,6 +3760,10 @@
   "ulatus": {
     "translation": "объём, мера (seadusega määratud ulatuses — в установленном законом объёме)",
     "introducedIn": "0064"
+  },
+  "unistus": {
+    "translation": "мечта",
+    "introducedIn": "0094"
   },
   "ustav": {
     "translation": "верный, лояльный",
@@ -3079,6 +3840,21 @@
     "introducedIn": "0063",
     "exam": "ev-0698"
   },
+  "vabariigi valitsuse määrus": {
+    "translation": "постановление Правительства Республики",
+    "introducedIn": "0096",
+    "exam": "ev-0401"
+  },
+  "vabastama": {
+    "translation": "освобождать",
+    "introducedIn": "0092",
+    "exam": "ev-0703"
+  },
+  "vabastamine": {
+    "translation": "освобождение (от гражданства)",
+    "introducedIn": "0092",
+    "exam": "ev-0706"
+  },
   "vabatahtlik": {
     "translation": "добровольный; доброволец",
     "introducedIn": "0049",
@@ -3089,6 +3865,10 @@
     "introducedIn": "0029",
     "exam": "ev-0709"
   },
+  "vahetus": {
+    "translation": "смена (рабочая)",
+    "introducedIn": "0104"
+  },
   "vahistatu": {
     "translation": "арестованный, взятый под стражу",
     "introducedIn": "0038",
@@ -3097,6 +3877,10 @@
   "vaht": {
     "translation": "стража (vahi all — под стражей)",
     "introducedIn": "0038"
+  },
+  "vahva": {
+    "translation": "здорово, классный",
+    "introducedIn": "0105"
   },
   "vaidlema": {
     "translation": "спорить (vastu vaidlema — возражать)",
@@ -3147,10 +3931,24 @@
     "translation": "выборы, избрание",
     "introducedIn": "0009"
   },
+  "valimised": {
+    "translation": "выборы",
+    "introducedIn": "0095",
+    "exam": "ev-0723"
+  },
+  "valitsemisala": {
+    "translation": "сфера управления (министерства)",
+    "introducedIn": "0104"
+  },
   "valitsus": {
     "translation": "правительство",
     "introducedIn": "0004",
     "exam": "ev-0726"
+  },
+  "valitsusasutus": {
+    "translation": "правительственное учреждение",
+    "introducedIn": "0098",
+    "exam": "ev-0727"
   },
   "vallavalitsus": {
     "translation": "волостная управа (исполнительный орган волости)",
@@ -3160,6 +3958,10 @@
     "translation": "старость",
     "introducedIn": "0049",
     "exam": "ev-0729"
+  },
+  "vanavanem": {
+    "translation": "дедушка или бабушка (vanavanemad — бабушка и дедушка)",
+    "introducedIn": "0092"
   },
   "vande andmine": {
     "translation": "принесение присяги",
@@ -3244,6 +4046,14 @@
     "translation": "сопротивление насильственному изменению конституционного строя",
     "introducedIn": "0055",
     "exam": "ev-0743"
+  },
+  "vastupidi": {
+    "translation": "наоборот",
+    "introducedIn": "0092"
+  },
+  "vastutav": {
+    "translation": "ответственный (vastutav töötleja — ответственный обработчик)",
+    "introducedIn": "0096"
   },
   "vastutus": {
     "translation": "ответственность",
@@ -3436,6 +4246,11 @@
     "introducedIn": "0063",
     "exam": "ev-0787"
   },
+  "välja selgitama": {
+    "translation": "выяснять",
+    "introducedIn": "0102",
+    "exam": "ev-0788"
+  },
   "väljaandmine": {
     "translation": "выдача (экстрадиция)",
     "introducedIn": "0063"
@@ -3469,6 +4284,10 @@
     "translation": "разжигание, подстрекательство",
     "introducedIn": "0088"
   },
+  "õigesti": {
+    "translation": "правильно",
+    "introducedIn": "0102"
+  },
   "õiglane": {
     "translation": "справедливый",
     "introducedIn": "0057"
@@ -3482,6 +4301,11 @@
     "translation": "право на жизнь",
     "introducedIn": "0084",
     "exam": "ev-0794"
+  },
+  "õigus hääletada": {
+    "translation": "право голосовать",
+    "introducedIn": "0094",
+    "exam": "ev-0795"
   },
   "õigus koonduda": {
     "translation": "право объединяться",
@@ -3537,6 +4361,11 @@
     "introducedIn": "0069",
     "exam": "ev-0807"
   },
+  "õiguste piiramine": {
+    "translation": "ограничение прав",
+    "introducedIn": "0102",
+    "exam": "ev-0446"
+  },
   "õiguste tagamine": {
     "translation": "обеспечение прав",
     "introducedIn": "0029",
@@ -3545,6 +4374,10 @@
   "õigusvastaselt": {
     "translation": "противоправно",
     "introducedIn": "0046"
+  },
+  "õnneks": {
+    "translation": "к счастью",
+    "introducedIn": "0098"
   },
   "õnnitlus": {
     "translation": "поздравление",
@@ -3584,10 +4417,20 @@
     "translation": "угрожать",
     "introducedIn": "0082"
   },
+  "ära hoidma": {
+    "translation": "предотвращать",
+    "introducedIn": "0095",
+    "exam": "ev-0817"
+  },
   "ärisaladus": {
     "translation": "коммерческая тайна",
     "introducedIn": "0043",
     "exam": "ev-0820"
+  },
+  "äritegevus": {
+    "translation": "предпринимательская деятельность",
+    "introducedIn": "0101",
+    "exam": "ev-0821"
   },
   "ühine": {
     "translation": "общий",
@@ -3611,18 +4454,41 @@
     "translation": "общественный транспорт",
     "introducedIn": "0077"
   },
+  "üks ja sama": {
+    "translation": "один и тот же",
+    "introducedIn": "0097",
+    "exam": "ev-0827"
+  },
   "üksinda": {
     "translation": "единолично, в одиночку",
     "introducedIn": "0068"
+  },
+  "ükskõikne": {
+    "translation": "равнодушный",
+    "introducedIn": "0097"
   },
   "üksnes": {
     "translation": "только, исключительно",
     "introducedIn": "0037",
     "exam": "ev-0828"
   },
+  "üksus": {
+    "translation": "подразделение; единица (kohaliku omavalitsuse üksus — единица местного самоуправления)",
+    "introducedIn": "0096",
+    "exam": "ev-0829"
+  },
   "ülal": {
     "translation": "ülal pidama — содержать (учреждение)",
     "introducedIn": "0077"
+  },
+  "ülal pidama": {
+    "translation": "содержать",
+    "introducedIn": "0100",
+    "exam": "ev-0830"
+  },
+  "üldandmed": {
+    "translation": "общие данные (имя, личный код и т. п.)",
+    "introducedIn": "0093"
   },
   "üldhariduskool": {
     "translation": "общеобразовательная школа",
@@ -3644,6 +4510,11 @@
     "introducedIn": "0025",
     "exam": "ev-0835"
   },
+  "üldistes huvides olema": {
+    "translation": "быть в общих (общественных) интересах",
+    "introducedIn": "0103",
+    "exam": "ev-0837"
+  },
   "üldkasutatav": {
     "translation": "общедоступный, общего пользования",
     "introducedIn": "0072",
@@ -3652,6 +4523,11 @@
   "üldtunnustatud": {
     "translation": "общепризнанный",
     "introducedIn": "0084"
+  },
+  "üldtunnustatud põhimõte": {
+    "translation": "общепризнанный принцип",
+    "introducedIn": "0104",
+    "exam": "ev-0842"
   },
   "ülevaade": {
     "translation": "обзор",

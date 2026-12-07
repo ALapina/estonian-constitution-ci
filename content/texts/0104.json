@@ -1,0 +1,3097 @@
+{
+  "id": "0104",
+  "slot": "s104",
+  "stage": 2,
+  "area": 4,
+  "type": "side",
+  "title": "Vanaema retsept",
+  "law": [
+    "kods-8_2"
+  ],
+  "editions": {
+    "kods": "126062025008",
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "cast": {
+    "dinh": {
+      "name": "Dinh",
+      "voice": "albert",
+      "note": "a cook from Vietnam in a small restaurant in Haapsalu"
+    },
+    "owner": {
+      "name": "Heli",
+      "voice": "liivika",
+      "note": "the owner of the restaurant in Haapsalu where Dinh works"
+    },
+    "sander": {
+      "name": "Sander",
+      "voice": "indrek",
+      "note": "a young man who presents the state-organised Estonian courses to new learners"
+    }
+  },
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Haapsalus, mere lähedal, on väike restoran.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Haapsalus",
+          "l": "Haapsalu",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mere",
+          "l": "meri",
+          "p": "S"
+        },
+        {
+          "f": "lähedal",
+          "l": "lähedal",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "restoran",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Selle köögis töötab Dinh, kokk Vietnamist, kes on Eestis elanud juba mitu aastat.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "köögis",
+          "l": "köök",
+          "p": "S"
+        },
+        {
+          "f": "töötab",
+          "l": "töötama",
+          "p": "V"
+        },
+        {
+          "f": "Dinh",
+          "l": "Dinh",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kokk",
+          "l": "kokk",
+          "p": "S"
+        },
+        {
+          "f": "Vietnamist",
+          "l": "Vietnam",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eestis",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "elanud",
+          "l": "elama",
+          "p": "V",
+          "alt": [
+            "elanud"
+          ]
+        },
+        {
+          "f": "juba",
+          "l": "juba",
+          "p": "D"
+        },
+        {
+          "f": "mitu",
+          "l": "mitu",
+          "p": "P"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Igal hommikul toob restorani naaber, vana kalur, talle värsket kala.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Igal",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": "toob",
+          "l": "tooma",
+          "p": "V"
+        },
+        {
+          "f": "restorani",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": "naaber",
+          "l": "naaber",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "kalur",
+          "l": "kalur",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "talle",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "värsket",
+          "l": "värske",
+          "p": "A"
+        },
+        {
+          "f": "kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Dinh praadib kala pannil ja keedab suppi oma vanaema retsepti järgi.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Dinh",
+          "l": "Dinh",
+          "p": "H"
+        },
+        {
+          "f": "praadib",
+          "l": "praadima",
+          "p": "V",
+          "alt": [
+            "praatima"
+          ]
+        },
+        {
+          "f": "kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
+          "f": "pannil",
+          "l": "pann",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "keedab",
+          "l": "keetma",
+          "p": "V"
+        },
+        {
+          "f": "suppi",
+          "l": "supp",
+          "p": "S"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "retsepti",
+          "l": "retsept",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Vanaema retsept on aegumatu: see on sada aastat vana, aga külalised armastavad seda ka täna.“",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "retsept",
+          "l": "retsept",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aegumatu",
+          "l": "aegumatu",
+          "p": "A"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sada",
+          "l": "sada",
+          "p": "N"
+        },
+        {
+          "f": "aastat",
+          "l": "aasta",
+          "p": "S"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "külalised",
+          "l": "külaline",
+          "p": "S"
+        },
+        {
+          "f": "armastavad",
+          "l": "armastama",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "täna",
+          "l": "täna",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Dinhi vahetus algab kell kümme ja lõpeb kell kuus, kui restorani tööaeg lõpeb.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Dinhi",
+          "l": "Dinh",
+          "p": "H",
+          "alt": [
+            "Dinhi"
+          ]
+        },
+        {
+          "f": "vahetus",
+          "l": "vahetus",
+          "p": "S"
+        },
+        {
+          "f": "algab",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": "kell",
+          "l": "kell",
+          "p": "S"
+        },
+        {
+          "f": "kümme",
+          "l": "kümme",
+          "p": "N"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "lõpeb",
+          "l": "lõppema",
+          "p": "V",
+          "alt": [
+            "lõpma"
+          ]
+        },
+        {
+          "f": "kell",
+          "l": "kell",
+          "p": "S"
+        },
+        {
+          "f": "kuus",
+          "l": "kuu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "restorani",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": "tööaeg",
+          "l": "tööaeg",
+          "p": "S",
+          "parts": [
+            "töö",
+            "aeg"
+          ]
+        },
+        {
+          "f": "lõpeb",
+          "l": "lõppema",
+          "p": "V",
+          "alt": [
+            "lõpma"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ühel märtsi hommikul, enne vahetust, tuli kööki restorani omanik Heli.",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "Ühel",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "märtsi",
+          "l": "märts",
+          "p": "S"
+        },
+        {
+          "f": "hommikul",
+          "l": "hommik",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "enne",
+          "l": "enne",
+          "p": "K"
+        },
+        {
+          "f": "vahetust",
+          "l": "vahetus",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "tuli",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "kööki",
+          "l": "köök",
+          "p": "S"
+        },
+        {
+          "f": "restorani",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": "omanik",
+          "l": "omanik",
+          "p": "S"
+        },
+        {
+          "f": "Heli",
+          "l": "Heli",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "owner",
+      "text": "„Dinh, lõunasöögil on saalis vähemalt kolmkümmend külalist. Nad avaldavad arvamust toidu maitse kohta ja tahavad kokaga rääkida. Klienditeenindaja ei tea, mis on supis. Sina tead.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Dinh",
+          "l": "Dinh",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "lõunasöögil",
+          "l": "lõunasöök",
+          "p": "S",
+          "parts": [
+            "lõuna",
+            "söök"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "saalis",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": "vähemalt",
+          "l": "vähemalt",
+          "p": "D"
+        },
+        {
+          "f": "kolmkümmend",
+          "l": "kolmkümmend",
+          "p": "N",
+          "parts": [
+            "kolm",
+            "kümmend"
+          ]
+        },
+        {
+          "f": "külalist",
+          "l": "külaline",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nad",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "avaldavad",
+          "l": "avaldama",
+          "p": "V"
+        },
+        {
+          "f": "arvamust",
+          "l": "arvamus",
+          "p": "S"
+        },
+        {
+          "f": "toidu",
+          "l": "toit",
+          "p": "S"
+        },
+        {
+          "f": "maitse",
+          "l": "maitse",
+          "p": "S"
+        },
+        {
+          "f": "kohta",
+          "l": "kohta",
+          "p": "K"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "tahavad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "kokaga",
+          "l": "koka",
+          "p": "S",
+          "alt": [
+            "kokk"
+          ]
+        },
+        {
+          "f": "rääkida",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Klienditeenindaja",
+          "l": "klienditeenindaja",
+          "p": "S",
+          "parts": [
+            "klient",
+            "teenindaja"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "tea",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "supis",
+          "l": "supp",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sina",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tead",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Omaniku korraldus kohustas Dinhi lõunasöögil saali minema.",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "Omaniku",
+          "l": "omanik",
+          "p": "S"
+        },
+        {
+          "f": "korraldus",
+          "l": "korraldus",
+          "p": "S"
+        },
+        {
+          "f": "kohustas",
+          "l": "kohustama",
+          "p": "V"
+        },
+        {
+          "f": "Dinhi",
+          "l": "Dinh",
+          "p": "H",
+          "alt": [
+            "Dinhi"
+          ]
+        },
+        {
+          "f": "lõunasöögil",
+          "l": "lõunasöök",
+          "p": "S",
+          "parts": [
+            "lõuna",
+            "söök"
+          ]
+        },
+        {
+          "f": "saali",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": "minema",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Aga minu eesti keel on väike. Kuidas ma selgitan supi maitset?“",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kuidas",
+          "l": "kuidas",
+          "p": "D"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "selgitan",
+          "l": "selgitama",
+          "p": "V"
+        },
+        {
+          "f": "supi",
+          "l": "supp",
+          "p": "S"
+        },
+        {
+          "f": "maitset",
+          "l": "maitse",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "owner",
+      "text": "„Eesti keel on meie ühine keel. Õpi seda! Ja homme on menüüs uus kala. Menüü valimine on minu asi: ma muudan menüüd siis, kui tahan.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ühine",
+          "l": "ühine",
+          "p": "A"
+        },
+        {
+          "f": "keel",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Õpi",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "menüüs",
+          "l": "menüü",
+          "p": "S"
+        },
+        {
+          "f": "uus",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Menüü",
+          "l": "menüü",
+          "p": "S"
+        },
+        {
+          "f": "valimine",
+          "l": "valimine",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "asi",
+          "l": "asi",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "muudan",
+          "l": "muutma",
+          "p": "V"
+        },
+        {
+          "f": "menüüd",
+          "l": "menüü",
+          "p": "S"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "tahan",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Teie menüü on meelevaldne!“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Teie",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "menüü",
+          "l": "menüü",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meelevaldne",
+          "l": "meelevaldne",
+          "p": "A",
+          "parts": [
+            "meel",
+            "valdne"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "owner",
+      "text": "„Jah. Minu restoranis olen mina seadusandlik ja täidesaatev võim.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Jah",
+          "l": "jah",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "restoranis",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "seadusandlik",
+          "l": "seadusandlik",
+          "p": "A",
+          "parts": [
+            "seadus",
+            "andlik"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "täidesaatev",
+          "l": "täidesaatev",
+          "p": "A",
+          "parts": [
+            "täis",
+            "saatev"
+          ]
+        },
+        {
+          "f": "võim",
+          "l": "võim",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seinal oli vana foto: selles restoranis sõi kord õiguskantsler.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Seinal",
+          "l": "sein",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "foto",
+          "l": "foto",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "selles",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "restoranis",
+          "l": "restoran",
+          "p": "S"
+        },
+        {
+          "f": "sõi",
+          "l": "sööma",
+          "p": "V"
+        },
+        {
+          "f": "kord",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "õiguskantsler",
+          "l": "õiguskantsler",
+          "p": "S",
+          "parts": [
+            "õigus",
+            "kantsler"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "owner",
+      "text": "„Ka õiguskantslerile meeldis meie kala!“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "õiguskantslerile",
+          "l": "õiguskantsler",
+          "p": "S",
+          "parts": [
+            "õigus",
+            "kantsler"
+          ]
+        },
+        {
+          "f": "meeldis",
+          "l": "meeldima",
+          "p": "V"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Pärast vahetust leidis Dinh internetist eesti keele kursused ja pani end kirja nende infoõhtule.",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "Pärast",
+          "l": "pärast",
+          "p": "K"
+        },
+        {
+          "f": "vahetust",
+          "l": "vahetus",
+          "p": "S"
+        },
+        {
+          "f": "leidis",
+          "l": "leidma",
+          "p": "V"
+        },
+        {
+          "f": "Dinh",
+          "l": "Dinh",
+          "p": "H"
+        },
+        {
+          "f": "internetist",
+          "l": "internet",
+          "p": "S"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keele",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "kursused",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "pani",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "end",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": "kirja",
+          "l": "kiri",
+          "p": "S"
+        },
+        {
+          "f": "nende",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "infoõhtule",
+          "l": "infoõhtu",
+          "p": "S",
+          "parts": [
+            "info",
+            "õhtu"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Infoõhtul rääkis kursustest noormees Sander.",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "Infoõhtul",
+          "l": "Infoõhtul",
+          "p": "H"
+        },
+        {
+          "f": "rääkis",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "kursustest",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "noormees",
+          "l": "noormees",
+          "p": "S",
+          "parts": [
+            "noor",
+            "mees"
+          ]
+        },
+        {
+          "f": "Sander",
+          "l": "Sander",
+          "p": "H"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sander",
+      "text": "„Kodakondsuse seaduses on paragrahv eesti keele kursuste kohta. Kursusi korraldab rakenduskõrgkool, mis on Siseministeeriumi valitsemisalas. Eesmärk on keeleoskuse tase, mida on vaja, kui inimene taotleb Eesti kodakondsust.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kodakondsuse",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": "seaduses",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "eesti",
+          "l": "eesti",
+          "p": "G"
+        },
+        {
+          "f": "keele",
+          "l": "keel",
+          "p": "S"
+        },
+        {
+          "f": "kursuste",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "kohta",
+          "l": "kohta",
+          "p": "K"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kursusi",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "korraldab",
+          "l": "korraldama",
+          "p": "V"
+        },
+        {
+          "f": "rakenduskõrgkool",
+          "l": "rakenduskõrgkool",
+          "p": "S",
+          "parts": [
+            "rakendus",
+            "kõrg",
+            "kool"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Siseministeeriumi",
+          "l": "siseministeerium",
+          "p": "S",
+          "parts": [
+            "sise",
+            "ministeerium"
+          ]
+        },
+        {
+          "f": "valitsemisalas",
+          "l": "valitsemisala",
+          "p": "S",
+          "parts": [
+            "valitsem",
+            "ala"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eesmärk",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "keeleoskuse",
+          "l": "keeleoskus",
+          "p": "S",
+          "parts": [
+            "keel",
+            "oskus"
+          ]
+        },
+        {
+          "f": "tase",
+          "l": "tase",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mida",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "inimene",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "taotleb",
+          "l": "taotlema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kodakondsust",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sander",
+      "text": "„Mitu kohta kursustel on, selle kehtestab minister määrusega. Kursused on A1-, A2- ja B1-tasemel. Välismaalasega sõlmitakse leping ja kui lepingut rikutakse, nõutakse sisse kursuse kulud ja hüvitis.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mitu",
+          "l": "mitu",
+          "p": "P"
+        },
+        {
+          "f": "kohta",
+          "l": "kohta",
+          "p": "K"
+        },
+        {
+          "f": "kursustel",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kehtestab",
+          "l": "kehtestama",
+          "p": "V"
+        },
+        {
+          "f": "minister",
+          "l": "minister",
+          "p": "S"
+        },
+        {
+          "f": "määrusega",
+          "l": "määrus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kursused",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "A1-,",
+          "l": "a1",
+          "p": "Y"
+        },
+        {
+          "f": "A2-",
+          "l": "a2",
+          "p": "Y"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "B1-tasemel",
+          "l": "b1-tase",
+          "p": "S",
+          "parts": [
+            "b1",
+            "-tase"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Välismaalasega",
+          "l": "välismaalane",
+          "p": "S",
+          "parts": [
+            "välis",
+            "maalane"
+          ]
+        },
+        {
+          "f": "sõlmitakse",
+          "l": "sõlmima",
+          "p": "V"
+        },
+        {
+          "f": "leping",
+          "l": "leping",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "lepingut",
+          "l": "leping",
+          "p": "S"
+        },
+        {
+          "f": "rikutakse",
+          "l": "rikkuma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "nõutakse",
+          "l": "nõudma",
+          "p": "V"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "D"
+        },
+        {
+          "f": "kursuse",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "kulud",
+          "l": "kulu",
+          "p": "S",
+          "alt": [
+            "kulg"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "hüvitis",
+          "l": "hüvitis",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Milline leping? Kes võib kursusele tulla?“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Milline",
+          "l": "milline",
+          "p": "P"
+        },
+        {
+          "f": "leping",
+          "l": "leping",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "kursusele",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "tulla",
+          "l": "tulema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sander",
+      "text": "„Seda ütleb järgmine paragrahv. Kas kursus on sinu tööajal?“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "järgmine",
+          "l": "järgmine",
+          "p": "A"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "kursus",
+          "l": "kursus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tööajal",
+          "l": "tööaeg",
+          "p": "S",
+          "parts": [
+            "töö",
+            "aeg"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Ei, õhtul olen ma vaba. Ma tahan kunagi Eesti kodanikuks saada. Kas minu palk on legaalne püsiv sissetulek?“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ei",
+          "l": "ei",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vaba",
+          "l": "vaba",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tahan",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "kunagi",
+          "l": "kunagi",
+          "p": "D"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "kodanikuks",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": "saada",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "palk",
+          "l": "palk",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "legaalne",
+          "l": "legaalne",
+          "p": "A"
+        },
+        {
+          "f": "püsiv",
+          "l": "püsiv",
+          "p": "A"
+        },
+        {
+          "f": "sissetulek",
+          "l": "sissetulek",
+          "p": "S",
+          "parts": [
+            "sisse",
+            "tulek"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sander",
+      "text": "„Paragrahv 7 ütleb: legaalseks püsivaks sissetulekuks loetakse seaduslikult teenitud tasu, näiteks töölepingu alusel, ja ka pension, stipendium ja seaduse alusel makstavad toetused.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "7",
+          "l": "7",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "legaalseks",
+          "l": "legaalne",
+          "p": "A"
+        },
+        {
+          "f": "püsivaks",
+          "l": "püsiv",
+          "p": "A"
+        },
+        {
+          "f": "sissetulekuks",
+          "l": "sissetulek",
+          "p": "S",
+          "parts": [
+            "sisse",
+            "tulek"
+          ]
+        },
+        {
+          "f": "loetakse",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "seaduslikult",
+          "l": "seaduslikult",
+          "p": "D"
+        },
+        {
+          "f": "teenitud",
+          "l": "teenitud",
+          "p": "A",
+          "alt": [
+            "teenima"
+          ]
+        },
+        {
+          "f": "tasu",
+          "l": "tasu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D"
+        },
+        {
+          "f": "töölepingu",
+          "l": "tööleping",
+          "p": "S",
+          "parts": [
+            "töö",
+            "leping"
+          ]
+        },
+        {
+          "f": "alusel",
+          "l": "alus",
+          "p": "S",
+          "alt": [
+            "alune"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "pension",
+          "l": "pension",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "stipendium",
+          "l": "stipendium",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "seaduse",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "alusel",
+          "l": "alus",
+          "p": "S",
+          "alt": [
+            "alune"
+          ]
+        },
+        {
+          "f": "makstavad",
+          "l": "makstav",
+          "p": "A"
+        },
+        {
+          "f": "toetused",
+          "l": "toetus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "sander",
+      "text": "„Kui sa tahad kodanikuks saada, loe ka põhiseadust. Paragrahv 1 ütleb: Eesti iseseisvus ja sõltumatus on aegumatu ning võõrandamatu. Ja paragrahv 3 ütleb: rahvusvahelise õiguse üldtunnustatud põhimõtted ja normid on Eesti õigussüsteemi lahutamatu osa.“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "sa",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "tahad",
+          "l": "tahtma",
+          "p": "V"
+        },
+        {
+          "f": "kodanikuks",
+          "l": "kodanik",
+          "p": "S"
+        },
+        {
+          "f": "saada",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "loe",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "põhiseadust",
+          "l": "põhiseadus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "seadus"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "1",
+          "l": "1",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "iseseisvus",
+          "l": "iseseisvus",
+          "p": "S",
+          "parts": [
+            "ise",
+            "seisvus"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "sõltumatus",
+          "l": "sõltumatus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "aegumatu",
+          "l": "aegumatu",
+          "p": "A"
+        },
+        {
+          "f": "ning",
+          "l": "ning",
+          "p": "J"
+        },
+        {
+          "f": "võõrandamatu",
+          "l": "võõrandamatu",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "3",
+          "l": "3",
+          "p": "N"
+        },
+        {
+          "f": "ütleb",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "rahvusvahelise",
+          "l": "rahvusvaheline",
+          "p": "A",
+          "parts": [
+            "rahvus",
+            "vaheline"
+          ]
+        },
+        {
+          "f": "õiguse",
+          "l": "õigus",
+          "p": "S"
+        },
+        {
+          "f": "üldtunnustatud",
+          "l": "üldtunnustatud",
+          "p": "A",
+          "parts": [
+            "üld",
+            "tunnustatud"
+          ]
+        },
+        {
+          "f": "põhimõtted",
+          "l": "põhimõte",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "mõte"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "normid",
+          "l": "norm",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Eesti",
+          "l": "Eesti",
+          "p": "H"
+        },
+        {
+          "f": "õigussüsteemi",
+          "l": "õigussüsteem",
+          "p": "S",
+          "parts": [
+            "õigus",
+            "süsteem"
+          ]
+        },
+        {
+          "f": "lahutamatu",
+          "l": "lahutamatu",
+          "p": "A"
+        },
+        {
+          "f": "osa",
+          "l": "osa",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Aegumatu nagu minu vanaema retsept! Retseptis ei ole midagi meelevaldset. Ka köögis on üks üldtunnustatud põhimõte: kokk proovib kõike ise.“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aegumatu",
+          "l": "aegumatu",
+          "p": "A"
+        },
+        {
+          "f": "nagu",
+          "l": "nagu",
+          "p": "J"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "retsept",
+          "l": "retsept",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Retseptis",
+          "l": "retsept",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "midagi",
+          "l": "miski",
+          "p": "P"
+        },
+        {
+          "f": "meelevaldset",
+          "l": "meelevaldne",
+          "p": "A",
+          "parts": [
+            "meel",
+            "valdne"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "köögis",
+          "l": "köök",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "üldtunnustatud",
+          "l": "üldtunnustatud",
+          "p": "A",
+          "parts": [
+            "üld",
+            "tunnustatud"
+          ]
+        },
+        {
+          "f": "põhimõte",
+          "l": "põhimõte",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "mõte"
+          ]
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kokk",
+          "l": "kokk",
+          "p": "S"
+        },
+        {
+          "f": "proovib",
+          "l": "proovima",
+          "p": "V"
+        },
+        {
+          "f": "kõike",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Järgmisel päeval läks Dinh lõunasöögil saali.",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "Järgmisel",
+          "l": "järgmine",
+          "p": "A"
+        },
+        {
+          "f": "päeval",
+          "l": "päev",
+          "p": "S"
+        },
+        {
+          "f": "läks",
+          "l": "minema",
+          "p": "V"
+        },
+        {
+          "f": "Dinh",
+          "l": "Dinh",
+          "p": "H"
+        },
+        {
+          "f": "lõunasöögil",
+          "l": "lõunasöök",
+          "p": "S",
+          "parts": [
+            "lõuna",
+            "söök"
+          ]
+        },
+        {
+          "f": "saali",
+          "l": "saal",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Tere! Mina olen kokk. See supp on tehtud minu vanaema retsepti järgi ja kala praadisin ma ise.“",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Tere",
+          "l": "tere",
+          "p": "I"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mina",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kokk",
+          "l": "kokk",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "supp",
+          "l": "supp",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tehtud",
+          "l": "tehtud",
+          "p": "A",
+          "alt": [
+            "tegema"
+          ]
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "vanaema",
+          "l": "vanaema",
+          "p": "S",
+          "parts": [
+            "vana",
+            "ema"
+          ]
+        },
+        {
+          "f": "retsepti",
+          "l": "retsept",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kala",
+          "l": "kala",
+          "p": "S"
+        },
+        {
+          "f": "praadisin",
+          "l": "praadima",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "owner",
+      "text": "„Hea klienditeenindaja!“",
+      "para": 22,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Hea",
+          "l": "hea",
+          "p": "A"
+        },
+        {
+          "f": "klienditeenindaja",
+          "l": "klienditeenindaja",
+          "p": "S",
+          "parts": [
+            "klient",
+            "teenindaja"
+          ]
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "dinh",
+      "text": "„Ei, ma olen kokk. Aga ma õpin.“",
+      "para": 23,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ei",
+          "l": "ei",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "olen",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "kokk",
+          "l": "kokk",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "õpin",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "praadib",
+      "lemma": "praadima",
+      "translation": "жарить"
+    },
+    {
+      "form": "retsepti",
+      "lemma": "retsept",
+      "translation": "рецепт"
+    },
+    {
+      "form": "aegumatu",
+      "lemma": "aegumatu",
+      "translation": "вечный, непреходящий"
+    },
+    {
+      "form": "vahetus",
+      "lemma": "vahetus",
+      "translation": "смена (рабочая)"
+    },
+    {
+      "form": "tööaeg",
+      "lemma": "tööaeg",
+      "translation": "рабочее время, часы работы"
+    },
+    {
+      "form": "lõunasöögil",
+      "lemma": "lõunasöök",
+      "translation": "обед"
+    },
+    {
+      "form": "maitse",
+      "lemma": "maitse",
+      "translation": "вкус"
+    },
+    {
+      "form": "Klienditeenindaja",
+      "lemma": "klienditeenindaja",
+      "translation": "работник обслуживания клиентов (официант, продавец)"
+    },
+    {
+      "form": "menüüs",
+      "lemma": "menüü",
+      "translation": "меню"
+    },
+    {
+      "form": "meelevaldne",
+      "lemma": "meelevaldne",
+      "translation": "произвольный"
+    },
+    {
+      "form": "seaduse alusel makstavad toetused",
+      "lemma": "seaduse alusel makstavad toetused",
+      "translation": "пособия, выплачиваемые на основании закона"
+    },
+    {
+      "form": "üldtunnustatud põhimõte",
+      "lemma": "üldtunnustatud põhimõte",
+      "translation": "общепризнанный принцип"
+    },
+    {
+      "form": "rakenduskõrgkool",
+      "lemma": "rakenduskõrgkool",
+      "translation": "высшее учебное заведение прикладного профиля"
+    },
+    {
+      "form": "Siseministeeriumi",
+      "lemma": "siseministeerium",
+      "translation": "Министерство внутренних дел"
+    },
+    {
+      "form": "valitsemisalas",
+      "lemma": "valitsemisala",
+      "translation": "сфера управления (министерства)"
+    },
+    {
+      "form": "kulud",
+      "lemma": "kulu",
+      "translation": "расход, затраты"
+    },
+    {
+      "form": "sõltumatus",
+      "lemma": "sõltumatus",
+      "translation": "суверенитет, независимость"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Siseministeeriumi valitsemisalas asuv rakenduskõrgkool korraldab keeleõpet välismaalasele Eesti kodakondsuse taotlemiseks vajaliku keeleoskustaseme saavutamiseks. (KodS § 8²)",
+      "ref": "kods-8_2-lg1"
+    },
+    {
+      "text": "Keeleõppe õppekohtade arvu kehtestab valdkonna eest vastutav minister määrusega. (KodS § 8²)",
+      "ref": "kods-8_2-lg2"
+    },
+    {
+      "text": "Keeleõppe korraldamine hõlmab eesti keele A1-, A2- ja B1-taseme õpet ja välismaalasega keeleõppelepingu sõlmimist. Lepingu rikkumise korral nõutakse sisse keeleõppekulud ja hüvitis. (KodS § 8²)",
+      "ref": "kods-8_2-lg3"
+    },
+    {
+      "text": "Eesti kodanik on isik, kes kodakondsuse seaduse jõustumisel on Eesti kodakondsuses, samuti isik, kes on selle seaduse alusel omandanud, saanud või taastanud Eesti kodakondsuse. (KodS § 1)",
+      "ref": "kods-1-lg1"
+    },
+    {
+      "text": "Eesti iseseisvus ja sõltumatus on aegumatu ning võõrandamatu. (§ 1)",
+      "ref": "ps-1-lg2"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Milliste tasemete eesti keele õpet hõlmab keeleõppe korraldamine kodakondsuse seaduse § 8² järgi?",
+      "options": [
+        "A1, A2 ja B1",
+        "ainult B1",
+        "B2 ja C1",
+        "ainult A1"
+      ],
+      "answer": 0,
+      "explanation": "KodS § 8² lõige 3 ütleb: keeleõppe korraldamine hõlmab eesti keele A1-, A2- ja B1-taseme õpet, välismaalasega keeleõppelepingu sõlmimist ning lepingu rikkumise korral keeleõppekulude ja hüvitise sissenõudmist.",
+      "ref": "kods-8_2-lg3"
+    },
+    {
+      "type": "truefalse",
+      "text": "Kodakondsuse seaduse § 1 järgi võib Eesti kodanik alati olla samal ajal ka mõne muu riigi kodakondsuses.",
+      "options": [
+        "õige",
+        "vale"
+      ],
+      "answer": 1,
+      "explanation": "KodS § 1 lõige 2 ütleb: Eesti kodanik ei või olla samal ajal mõne muu riigi kodakondsuses, arvestades käesoleva seaduse §-s 3 sätestatud erisusi.",
+      "ref": "kods-1-lg2"
+    }
+  ],
+  "audio": {
+    "story": "audio/0104/story.mp3",
+    "law": "audio/0104/law.mp3",
+    "timings": "audio/0104/timings.json"
+  }
+}
