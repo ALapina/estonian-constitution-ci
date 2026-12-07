@@ -1,0 +1,3157 @@
+{
+  "id": "0096",
+  "slot": "s096",
+  "stage": 2,
+  "area": 4,
+  "type": "serial",
+  "title": "Nägu ja salasõna",
+  "law": [
+    "kods-2_4"
+  ],
+  "editions": {
+    "kods": "126062025008",
+    "ps": "111042025003"
+  },
+  "tags": [],
+  "segments": [
+    {
+      "speaker": "narrator",
+      "text": "Teisipäeva õhtul, 9. märtsil, olid Olga, Lisa ja Maksim Nikolai korteris.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Teisipäeva",
+          "l": "teisipäev",
+          "p": "S",
+          "parts": [
+            "teine",
+            "päev"
+          ]
+        },
+        {
+          "f": "õhtul",
+          "l": "õhtu",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "9.",
+          "l": "9.",
+          "p": "O"
+        },
+        {
+          "f": "märtsil",
+          "l": "märts",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "olid",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Olga",
+          "l": "Olga",
+          "p": "H"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lisa",
+          "l": "lisa",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "Maksim",
+          "l": "Maksim",
+          "p": "H"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "korteris",
+          "l": "korter",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Köögilaual oli Nikolai esimene nutitelefon.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Köögilaual",
+          "l": "köögilaud",
+          "p": "S",
+          "parts": [
+            "köök",
+            "laud"
+          ]
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "nutitelefon",
+          "l": "nutitelefon",
+          "p": "S",
+          "parts": [
+            "nutt",
+            "telefon"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Vana telefoniga sai ainult helistada.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Vana",
+          "l": "vana",
+          "p": "A"
+        },
+        {
+          "f": "telefoniga",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "sai",
+          "l": "saama",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "helistada",
+          "l": "helistama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Nikolai oli oma uue telefoni üle väga uhke.",
+      "para": 0,
+      "tokens": [
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "uue",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "üle",
+          "l": "üle",
+          "p": "K"
+        },
+        {
+          "f": "väga",
+          "l": "väga",
+          "p": "D"
+        },
+        {
+          "f": "uhke",
+          "l": "uhke",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Maksim on programmeerija: ta kirjutab arvutiprogramme.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Maksim",
+          "l": "Maksim",
+          "p": "H"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "programmeerija",
+          "l": "programmeerija",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "kirjutab",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "arvutiprogramme",
+          "l": "arvutiprogramm",
+          "p": "S",
+          "parts": [
+            "arvuti",
+            "programm"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Tema väike firma teeb praegu ühe panga üksusele nutitelefonide programme.",
+      "para": 1,
+      "tokens": [
+        {
+          "f": "Tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "firma",
+          "l": "firma",
+          "p": "S"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "praegu",
+          "l": "praegu",
+          "p": "D"
+        },
+        {
+          "f": "ühe",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "panga",
+          "l": "pank",
+          "p": "S"
+        },
+        {
+          "f": "üksusele",
+          "l": "üksus",
+          "p": "S"
+        },
+        {
+          "f": "nutitelefonide",
+          "l": "nutitelefon",
+          "p": "S",
+          "parts": [
+            "nutt",
+            "telefon"
+          ]
+        },
+        {
+          "f": "programme",
+          "l": "programm",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Kõigepealt on vaja salasõna. Seda teab ainult telefoni omanik.“",
+      "para": 2,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kõigepealt",
+          "l": "kõigepealt",
+          "p": "D",
+          "parts": [
+            "kõige",
+            "pealt"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "vaja",
+          "l": "vaja",
+          "p": "D"
+        },
+        {
+          "f": "salasõna",
+          "l": "salasõna",
+          "p": "S",
+          "parts": [
+            "sala",
+            "sõna"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "teab",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "telefoni",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "omanik",
+          "l": "omanik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Siis olgu salasõna minu sünniaasta.“",
+      "para": 3,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "olgu",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "salasõna",
+          "l": "salasõna",
+          "p": "S",
+          "parts": [
+            "sala",
+            "sõna"
+          ]
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "sünniaasta",
+          "l": "sünniaasta",
+          "p": "S",
+          "parts": [
+            "sünd",
+            "aasta"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Ei! Sünniaastat teavad kõik. Panga üksuses on reegel: salasõna ei kirjutata paberile ja seda ei öelda kellelegi.“",
+      "para": 4,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ei",
+          "l": "ei",
+          "p": "D"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Sünniaastat",
+          "l": "sünniaasta",
+          "p": "S",
+          "parts": [
+            "sünd",
+            "aasta"
+          ]
+        },
+        {
+          "f": "teavad",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": "kõik",
+          "l": "kõik",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Panga",
+          "l": "Pank",
+          "p": "H",
+          "alt": [
+            "Panga"
+          ]
+        },
+        {
+          "f": "üksuses",
+          "l": "üksus",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "reegel",
+          "l": "reegel",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "salasõna",
+          "l": "salasõna",
+          "p": "S",
+          "parts": [
+            "sala",
+            "sõna"
+          ]
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "kirjutata",
+          "l": "kirjutama",
+          "p": "V"
+        },
+        {
+          "f": "paberile",
+          "l": "paber",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "öelda",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "kellelegi",
+          "l": "keegi",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis oli ekraanil väike näo märk.",
+      "para": 5,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "ekraanil",
+          "l": "ekraan",
+          "p": "S"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "näo",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "märk",
+          "l": "märk",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Telefon võib sind ka näo järgi ära tunda. See on digitaalne tehnoloogia: väike seade telefonis skaneerib sinu nägu ja teeb sellest digitaalse pildi.“",
+      "para": 6,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Telefon",
+          "l": "Telefon",
+          "p": "H"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "sind",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "näo",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "järgi",
+          "l": "järgi",
+          "p": "K"
+        },
+        {
+          "f": "ära",
+          "l": "ära",
+          "p": "D"
+        },
+        {
+          "f": "tunda",
+          "l": "tundma",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "digitaalne",
+          "l": "digitaalne",
+          "p": "A"
+        },
+        {
+          "f": "tehnoloogia",
+          "l": "tehnoloogia",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "väike",
+          "l": "väike",
+          "p": "A"
+        },
+        {
+          "f": "seade",
+          "l": "seade",
+          "p": "S"
+        },
+        {
+          "f": "telefonis",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "skaneerib",
+          "l": "skaneerima",
+          "p": "V"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "nägu",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "teeb",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "sellest",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "digitaalse",
+          "l": "digitaalne",
+          "p": "A"
+        },
+        {
+          "f": "pildi",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Minu nägu on minuga sünnist alates, aga telefon on seda tundnud ainult ühe minuti!“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "nägu",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minuga",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "sünnist",
+          "l": "sünd",
+          "p": "S"
+        },
+        {
+          "f": "alates",
+          "l": "algama",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "telefon",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "tundnud",
+          "l": "tundma",
+          "p": "V",
+          "alt": [
+            "tundnud"
+          ]
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "ühe",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "minuti",
+          "l": "minut",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Aga miks tegi PPA Olgast pildi, kui ta oma taotluse sisse andis?“",
+      "para": 7,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "miks",
+          "l": "miks",
+          "p": "D"
+        },
+        {
+          "f": "tegi",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "PPA",
+          "l": "ppa",
+          "p": "Y"
+        },
+        {
+          "f": "Olgast",
+          "l": "Olga",
+          "p": "H"
+        },
+        {
+          "f": "pildi",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "oma",
+          "l": "oma",
+          "p": "P"
+        },
+        {
+          "f": "taotluse",
+          "l": "taotlus",
+          "p": "S"
+        },
+        {
+          "f": "sisse",
+          "l": "sisse",
+          "p": "K"
+        },
+        {
+          "f": "andis",
+          "l": "andma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "olga",
+      "text": "„Ma viisin taotluse PPA-sse isiklikult. Ametnik tegi minust pildi, aga miks, seda ma ei küsinud.“",
+      "para": 8,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "viisin",
+          "l": "viima",
+          "p": "V"
+        },
+        {
+          "f": "taotluse",
+          "l": "taotlus",
+          "p": "S"
+        },
+        {
+          "f": "PPA-sse",
+          "l": "ppa",
+          "p": "Y"
+        },
+        {
+          "f": "isiklikult",
+          "l": "isiklikult",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ametnik",
+          "l": "ametnik",
+          "p": "S"
+        },
+        {
+          "f": "tegi",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "minust",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "pildi",
+          "l": "pilt",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "aga",
+          "l": "aga",
+          "p": "J"
+        },
+        {
+          "f": "miks",
+          "l": "miks",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "küsinud",
+          "l": "küsima",
+          "p": "V",
+          "alt": [
+            "küsinud"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Maksim leidis telefonist kodakondsuse seaduse paragrahvi 2⁴.",
+      "para": 9,
+      "tokens": [
+        {
+          "f": "Maksim",
+          "l": "Maksim",
+          "p": "H"
+        },
+        {
+          "f": "leidis",
+          "l": "leidma",
+          "p": "V"
+        },
+        {
+          "f": "telefonist",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "kodakondsuse",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": "seaduse",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "paragrahvi",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "2",
+          "l": "2",
+          "p": "N"
+        },
+        {
+          "f": "⁴.",
+          "l": "⁴",
+          "p": "Y"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Esimene lõige räägib andmekogust ABIS. Seal kasutatakse biomeetrilisi andmeid, mis on võetud kodakondsuse saamise või taastamise menetluses.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Esimene",
+          "l": "esimene",
+          "p": "O"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "räägib",
+          "l": "rääkima",
+          "p": "V"
+        },
+        {
+          "f": "andmekogust",
+          "l": "andmekogu",
+          "p": "S",
+          "parts": [
+            "andme",
+            "kogu"
+          ]
+        },
+        {
+          "f": "ABIS",
+          "l": "abi",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seal",
+          "l": "seal",
+          "p": "D"
+        },
+        {
+          "f": "kasutatakse",
+          "l": "kasutama",
+          "p": "V"
+        },
+        {
+          "f": "biomeetrilisi",
+          "l": "biomeetriline",
+          "p": "A",
+          "parts": [
+            "bio",
+            "meetriline"
+          ]
+        },
+        {
+          "f": "andmeid",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "võetud",
+          "l": "võtma",
+          "p": "V",
+          "alt": [
+            "võetud"
+          ]
+        },
+        {
+          "f": "kodakondsuse",
+          "l": "kodakondsus",
+          "p": "S"
+        },
+        {
+          "f": "saamise",
+          "l": "saamine",
+          "p": "S"
+        },
+        {
+          "f": "või",
+          "l": "või",
+          "p": "J"
+        },
+        {
+          "f": "taastamise",
+          "l": "taastamine",
+          "p": "S"
+        },
+        {
+          "f": "menetluses",
+          "l": "menetlus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Eesmärk on teada, kes inimene on, ja kontrollida, et see on tõesti tema. Mis ABIS-es täpselt on, seda paragrahv ei ütle.“",
+      "para": 10,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Eesmärk",
+          "l": "eesmärk",
+          "p": "S",
+          "parts": [
+            "ees",
+            "märk"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "teada",
+          "l": "teadma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "inimene",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kontrollida",
+          "l": "kontrollima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "see",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "tõesti",
+          "l": "tõesti",
+          "p": "D"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Mis",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "ABIS-es",
+          "l": "abis-es",
+          "p": "Y",
+          "parts": [
+            "abi",
+            "-es"
+          ]
+        },
+        {
+          "f": "täpselt",
+          "l": "täpselt",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "paragrahv",
+          "l": "paragrahv",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ütle",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Ja kes ABIS-e tegi? Vabariigi President?“",
+      "para": 11,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "ABIS-e",
+          "l": "abis",
+          "p": "Y"
+        },
+        {
+          "f": "tegi",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vabariigi",
+          "l": "vabariik",
+          "p": "S",
+          "parts": [
+            "vaba",
+            "riik"
+          ]
+        },
+        {
+          "f": "President",
+          "l": "president",
+          "p": "S"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Riigipea mitte. Lõige 5: ABIS-e asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega. See on Vabariigi Valitsuse määrus.“",
+      "para": 12,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Riigipea",
+          "l": "riigipea",
+          "p": "S",
+          "parts": [
+            "riik",
+            "pea"
+          ]
+        },
+        {
+          "f": "mitte",
+          "l": "mitte",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lõige",
+          "l": "Lõige",
+          "p": "H"
+        },
+        {
+          "f": "5",
+          "l": "5",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ABIS-e",
+          "l": "abis",
+          "p": "Y"
+        },
+        {
+          "f": "asutab",
+          "l": "asutama",
+          "p": "V"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "põhimääruse",
+          "l": "põhimäärus",
+          "p": "S",
+          "parts": [
+            "põhi",
+            "määrus"
+          ]
+        },
+        {
+          "f": "kehtestab",
+          "l": "kehtestama",
+          "p": "V"
+        },
+        {
+          "f": "Vabariigi",
+          "l": "vabariik",
+          "p": "S",
+          "parts": [
+            "vaba",
+            "riik"
+          ]
+        },
+        {
+          "f": "Valitsus",
+          "l": "valitsus",
+          "p": "S"
+        },
+        {
+          "f": "määrusega",
+          "l": "määrus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "See",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "Vabariigi",
+          "l": "vabariik",
+          "p": "S",
+          "parts": [
+            "vaba",
+            "riik"
+          ]
+        },
+        {
+          "f": "Valitsuse",
+          "l": "valitsus",
+          "p": "S"
+        },
+        {
+          "f": "määrus",
+          "l": "määrus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Ja lõige 6: ABIS-e vastutav töötleja on PPA.“",
+      "para": 13,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "lõige",
+          "l": "lõige",
+          "p": "S"
+        },
+        {
+          "f": "6",
+          "l": "6",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ABIS-e",
+          "l": "abis",
+          "p": "Y"
+        },
+        {
+          "f": "vastutav",
+          "l": "vastutav",
+          "p": "A"
+        },
+        {
+          "f": "töötleja",
+          "l": "töötleja",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "PPA",
+          "l": "ppa",
+          "p": "Y"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Nii et riigivõimul on minu tütre andmed. Kas iga ametnik võib neid vaadata?“",
+      "para": 14,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nii",
+          "l": "nii",
+          "p": "D"
+        },
+        {
+          "f": "et",
+          "l": "et",
+          "p": "J"
+        },
+        {
+          "f": "riigivõimul",
+          "l": "riigivõim",
+          "p": "S",
+          "parts": [
+            "riik",
+            "võim"
+          ]
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tütre",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "andmed",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "iga",
+          "l": "iga",
+          "p": "P"
+        },
+        {
+          "f": "ametnik",
+          "l": "ametnik",
+          "p": "S"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "neid",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "vaadata",
+          "l": "vaatama",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Lõige 8: nende andmetele on juurdepääs piiratud ja need on asutusesiseseks kasutamiseks mõeldud teave.“",
+      "para": 15,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lõige",
+          "l": "Lõige",
+          "p": "H"
+        },
+        {
+          "f": "8",
+          "l": "8",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "nende",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "andmetele",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "juurdepääs",
+          "l": "juurdepääs",
+          "p": "S",
+          "parts": [
+            "juurde",
+            "pääs"
+          ]
+        },
+        {
+          "f": "piiratud",
+          "l": "piiratud",
+          "p": "A",
+          "alt": [
+            "piirama"
+          ]
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "need",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "asutusesiseseks",
+          "l": "asutusesisene",
+          "p": "A",
+          "parts": [
+            "asutus",
+            "sisene"
+          ]
+        },
+        {
+          "f": "kasutamiseks",
+          "l": "kasutamine",
+          "p": "S"
+        },
+        {
+          "f": "mõeldud",
+          "l": "mõtlema",
+          "p": "V",
+          "alt": [
+            "mõeldud"
+          ]
+        },
+        {
+          "f": "teave",
+          "l": "teave",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Asutusesisene! Seda sõna õppisin ma Jaanilt.“",
+      "para": 16,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Asutusesisene",
+          "l": "Asutusesisene",
+          "p": "H"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seda",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "sõna",
+          "l": "sõna",
+          "p": "S"
+        },
+        {
+          "f": "õppisin",
+          "l": "õppima",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "Jaanilt",
+          "l": "Jaan",
+          "p": "H",
+          "alt": [
+            "Jaani"
+          ]
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Lõige 2 nimetab ka teisi seadusi, mille alusel andmeid sinna kantakse, näiteks kriminaalmenetluse seadustikku.“",
+      "para": 17,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lõige",
+          "l": "Lõige",
+          "p": "H"
+        },
+        {
+          "f": "2",
+          "l": "2",
+          "p": "N"
+        },
+        {
+          "f": "nimetab",
+          "l": "nimetama",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "teisi",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "seadusi",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "mille",
+          "l": "mis",
+          "p": "P"
+        },
+        {
+          "f": "alusel",
+          "l": "alus",
+          "p": "S",
+          "alt": [
+            "alune"
+          ]
+        },
+        {
+          "f": "andmeid",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": "sinna",
+          "l": "sinna",
+          "p": "D"
+        },
+        {
+          "f": "kantakse",
+          "l": "kandma",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "näiteks",
+          "l": "näiteks",
+          "p": "D"
+        },
+        {
+          "f": "kriminaalmenetluse",
+          "l": "kriminaalmenetlus",
+          "p": "S",
+          "parts": [
+            "kriminaal",
+            "menetlus"
+          ]
+        },
+        {
+          "f": "seadustikku",
+          "l": "seadustik",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Kriminaalmenetlus? Kas riik paneb minu tütre nende kõrvale, kes karistust kannavad?“",
+      "para": 18,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kriminaalmenetlus",
+          "l": "kriminaalmenetlus",
+          "p": "S",
+          "parts": [
+            "kriminaal",
+            "menetlus"
+          ]
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Kas",
+          "l": "kas",
+          "p": "D"
+        },
+        {
+          "f": "riik",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "paneb",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "tütre",
+          "l": "tütar",
+          "p": "S"
+        },
+        {
+          "f": "nende",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "kõrvale",
+          "l": "kõrvale",
+          "p": "K"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "karistust",
+          "l": "karistus",
+          "p": "S"
+        },
+        {
+          "f": "kannavad",
+          "l": "kandma",
+          "p": "V"
+        },
+        {
+          "f": "?",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Vanaisa, novembris oli meie klassil ekskursioon maakohtusse, kus kohtunik Lepp meile kohtusaali näitas.“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Vanaisa",
+          "l": "vanaisa",
+          "p": "S",
+          "parts": [
+            "vana",
+            "isa"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "novembris",
+          "l": "november",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "meie",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "klassil",
+          "l": "klass",
+          "p": "S"
+        },
+        {
+          "f": "ekskursioon",
+          "l": "ekskursioon",
+          "p": "S"
+        },
+        {
+          "f": "maakohtusse",
+          "l": "maakohus",
+          "p": "S",
+          "parts": [
+            "maa",
+            "kohus"
+          ]
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kus",
+          "l": "kus",
+          "p": "D"
+        },
+        {
+          "f": "kohtunik",
+          "l": "kohtunik",
+          "p": "S"
+        },
+        {
+          "f": "Lepp",
+          "l": "Lepp",
+          "p": "H"
+        },
+        {
+          "f": "meile",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kohtusaali",
+          "l": "kohtusaal",
+          "p": "S",
+          "parts": [
+            "kohus",
+            "saal"
+          ]
+        },
+        {
+          "f": "näitas",
+          "l": "näitama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "lisa",
+      "text": "„Maakohtus ütles ta: ma loen seadust ja teen otsuse. Loe ka sina lõpuni!“",
+      "para": 19,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Maakohtus",
+          "l": "maakohus",
+          "p": "S",
+          "parts": [
+            "maa",
+            "kohus"
+          ]
+        },
+        {
+          "f": "ütles",
+          "l": "ütlema",
+          "p": "V"
+        },
+        {
+          "f": "ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "loen",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "seadust",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "teen",
+          "l": "tegema",
+          "p": "V"
+        },
+        {
+          "f": "otsuse",
+          "l": "otsus",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Loe",
+          "l": "lugema",
+          "p": "V"
+        },
+        {
+          "f": "ka",
+          "l": "ka",
+          "p": "D"
+        },
+        {
+          "f": "sina",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "lõpuni",
+          "l": "lõpp",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Lõige 3: teiste seaduste alusel kantud andmeid võib kasutada ainult avaliku korra ja riigi julgeoleku tagamiseks ja ainult siis, kui selle seaduse andmetega ei ole võimalik kontrollida, kes inimene on.“",
+      "para": 20,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Lõige",
+          "l": "Lõige",
+          "p": "H"
+        },
+        {
+          "f": "3",
+          "l": "3",
+          "p": "N"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "teiste",
+          "l": "teine",
+          "p": "P"
+        },
+        {
+          "f": "seaduste",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "alusel",
+          "l": "alus",
+          "p": "S",
+          "alt": [
+            "alune"
+          ]
+        },
+        {
+          "f": "kantud",
+          "l": "kandma",
+          "p": "V",
+          "alt": [
+            "kantud"
+          ]
+        },
+        {
+          "f": "andmeid",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": "võib",
+          "l": "võima",
+          "p": "V"
+        },
+        {
+          "f": "kasutada",
+          "l": "kasutama",
+          "p": "V"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "avaliku",
+          "l": "avalik",
+          "p": "A"
+        },
+        {
+          "f": "korra",
+          "l": "kord",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "riigi",
+          "l": "riik",
+          "p": "S"
+        },
+        {
+          "f": "julgeoleku",
+          "l": "julgeolek",
+          "p": "S",
+          "parts": [
+            "julgema",
+            "olek"
+          ]
+        },
+        {
+          "f": "tagamiseks",
+          "l": "tagamine",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kui",
+          "l": "kui",
+          "p": "J"
+        },
+        {
+          "f": "selle",
+          "l": "see",
+          "p": "P"
+        },
+        {
+          "f": "seaduse",
+          "l": "seadus",
+          "p": "S"
+        },
+        {
+          "f": "andmetega",
+          "l": "andmed",
+          "p": "S"
+        },
+        {
+          "f": "ei",
+          "l": "ei",
+          "p": "V"
+        },
+        {
+          "f": "ole",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "võimalik",
+          "l": "võimalik",
+          "p": "A"
+        },
+        {
+          "f": "kontrollida",
+          "l": "kontrollima",
+          "p": "V"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "kes",
+          "l": "kes",
+          "p": "P"
+        },
+        {
+          "f": "inimene",
+          "l": "inimene",
+          "p": "S"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "maksim",
+      "text": "„Nüüd on sinu kohustus salasõna meeles pidada.“",
+      "para": 21,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "sinu",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "kohustus",
+          "l": "kohustus",
+          "p": "S"
+        },
+        {
+          "f": "salasõna",
+          "l": "salasõna",
+          "p": "S",
+          "parts": [
+            "sala",
+            "sõna"
+          ]
+        },
+        {
+          "f": "meeles",
+          "l": "meel",
+          "p": "S"
+        },
+        {
+          "f": "pidada",
+          "l": "pidama",
+          "p": "V"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Salasõna mõtles Nikolai ise välja.",
+      "para": 22,
+      "tokens": [
+        {
+          "f": "Salasõna",
+          "l": "salasõna",
+          "p": "S",
+          "parts": [
+            "sala",
+            "sõna"
+          ]
+        },
+        {
+          "f": "mõtles",
+          "l": "mõtlema",
+          "p": "V"
+        },
+        {
+          "f": "Nikolai",
+          "l": "Nikolai",
+          "p": "H"
+        },
+        {
+          "f": "ise",
+          "l": "ise",
+          "p": "D"
+        },
+        {
+          "f": "välja",
+          "l": "välja",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Siis skaneeris telefon tema nägu ja ekraanil oli uus märk: roheline.",
+      "para": 22,
+      "tokens": [
+        {
+          "f": "Siis",
+          "l": "siis",
+          "p": "D"
+        },
+        {
+          "f": "skaneeris",
+          "l": "skaneerima",
+          "p": "V"
+        },
+        {
+          "f": "telefon",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "tema",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "nägu",
+          "l": "nägu",
+          "p": "S"
+        },
+        {
+          "f": "ja",
+          "l": "ja",
+          "p": "J"
+        },
+        {
+          "f": "ekraanil",
+          "l": "ekraan",
+          "p": "S"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "uus",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "märk",
+          "l": "märk",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "roheline",
+          "l": "roheline",
+          "p": "A"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Seitsmekümnendatel oli minu kodus ainult üks seade: raadio. Nüüd on mul digitaalne tehnoloogia taskus!“",
+      "para": 23,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Seitsmekümnendatel",
+          "l": "Seitsmekümnendatel",
+          "p": "H"
+        },
+        {
+          "f": "oli",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "minu",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "kodus",
+          "l": "kodu",
+          "p": "S"
+        },
+        {
+          "f": "ainult",
+          "l": "ainult",
+          "p": "D"
+        },
+        {
+          "f": "üks",
+          "l": "üks",
+          "p": "P"
+        },
+        {
+          "f": "seade",
+          "l": "seade",
+          "p": "S"
+        },
+        {
+          "f": ":",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "raadio",
+          "l": "raadio",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Nüüd",
+          "l": "nüüd",
+          "p": "D"
+        },
+        {
+          "f": "on",
+          "l": "olema",
+          "p": "V"
+        },
+        {
+          "f": "mul",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "digitaalne",
+          "l": "digitaalne",
+          "p": "A"
+        },
+        {
+          "f": "tehnoloogia",
+          "l": "tehnoloogia",
+          "p": "S"
+        },
+        {
+          "f": "taskus",
+          "l": "tasku",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "narrator",
+      "text": "Ta pani nutitelefoni pidulikult taskusse.",
+      "para": 24,
+      "tokens": [
+        {
+          "f": "Ta",
+          "l": "tema",
+          "p": "P"
+        },
+        {
+          "f": "pani",
+          "l": "panema",
+          "p": "V"
+        },
+        {
+          "f": "nutitelefoni",
+          "l": "nutitelefon",
+          "p": "S",
+          "parts": [
+            "nutt",
+            "telefon"
+          ]
+        },
+        {
+          "f": "pidulikult",
+          "l": "pidulikult",
+          "p": "D"
+        },
+        {
+          "f": "taskusse",
+          "l": "tasku",
+          "p": "S"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "olga",
+      "text": "„Aitäh, programmeerija!“",
+      "para": 25,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Aitäh",
+          "l": "aitäh",
+          "p": "I"
+        },
+        {
+          "f": ",",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "programmeerija",
+          "l": "programmeerija",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    },
+    {
+      "speaker": "nikolai",
+      "text": "„Homme helistan ma sulle isiklikult. Uuest telefonist!“",
+      "para": 26,
+      "tokens": [
+        {
+          "f": "„",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Homme",
+          "l": "homme",
+          "p": "D"
+        },
+        {
+          "f": "helistan",
+          "l": "helistama",
+          "p": "V"
+        },
+        {
+          "f": "ma",
+          "l": "mina",
+          "p": "P"
+        },
+        {
+          "f": "sulle",
+          "l": "sina",
+          "p": "P"
+        },
+        {
+          "f": "isiklikult",
+          "l": "isiklikult",
+          "p": "D"
+        },
+        {
+          "f": ".",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "Uuest",
+          "l": "uus",
+          "p": "A"
+        },
+        {
+          "f": "telefonist",
+          "l": "telefon",
+          "p": "S"
+        },
+        {
+          "f": "!",
+          "l": null,
+          "p": "Z"
+        },
+        {
+          "f": "“",
+          "l": null,
+          "p": "Z"
+        }
+      ]
+    }
+  ],
+  "newWords": [
+    {
+      "form": "nutitelefon",
+      "lemma": "nutitelefon",
+      "translation": "смартфон"
+    },
+    {
+      "form": "programmeerija",
+      "lemma": "programmeerija",
+      "translation": "программист"
+    },
+    {
+      "form": "üksuses",
+      "lemma": "üksus",
+      "translation": "подразделение; единица (kohaliku omavalitsuse üksus — единица местного самоуправления)"
+    },
+    {
+      "form": "salasõna",
+      "lemma": "salasõna",
+      "translation": "пароль"
+    },
+    {
+      "form": "digitaalne",
+      "lemma": "digitaalne",
+      "translation": "цифровой"
+    },
+    {
+      "form": "tehnoloogia",
+      "lemma": "tehnoloogia",
+      "translation": "технология"
+    },
+    {
+      "form": "seade",
+      "lemma": "seade",
+      "translation": "устройство"
+    },
+    {
+      "form": "skaneerib",
+      "lemma": "skaneerima",
+      "translation": "сканировать"
+    },
+    {
+      "form": "isiklikult",
+      "lemma": "isiklikult",
+      "translation": "лично"
+    },
+    {
+      "form": "kodakondsuse seaduse",
+      "lemma": "kodakondsuse seadus",
+      "translation": "Закон о гражданстве"
+    },
+    {
+      "form": "andmekogust",
+      "lemma": "andmekogu",
+      "translation": "база данных"
+    },
+    {
+      "form": "biomeetrilisi",
+      "lemma": "biomeetriline",
+      "translation": "биометрический"
+    },
+    {
+      "form": "Vabariigi Valitsuse määrus",
+      "lemma": "Vabariigi Valitsuse määrus",
+      "translation": "постановление Правительства Республики"
+    },
+    {
+      "form": "vastutav",
+      "lemma": "vastutav",
+      "translation": "ответственный (vastutav töötleja — ответственный обработчик)"
+    },
+    {
+      "form": "töötleja",
+      "lemma": "töötleja",
+      "translation": "обработчик (данных)"
+    },
+    {
+      "form": "juurdepääs",
+      "lemma": "juurdepääs",
+      "translation": "доступ"
+    },
+    {
+      "form": "seadustikku",
+      "lemma": "seadustik",
+      "translation": "кодекс (kriminaalmenetluse seadustik — Уголовно-процессуальный кодекс)"
+    },
+    {
+      "form": "maakohtusse",
+      "lemma": "maakohus",
+      "translation": "уездный суд"
+    }
+  ],
+  "facts": [
+    {
+      "text": "Andmekogu ABIS on elektrooniline andmekogu, mille eesmärk on töödelda kodakondsuse saamise või taastamise menetluste käigus võetud biomeetrilisi andmeid isiku tuvastamiseks ja isikusamasuse kontrollimiseks. (KodS § 2⁴)",
+      "ref": "kods-2_4-lg1"
+    },
+    {
+      "text": "Andmekogu ABIS asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega. (KodS § 2⁴)",
+      "ref": "kods-2_4-lg5"
+    },
+    {
+      "text": "Andmekogu ABIS vastutav töötleja on Politsei- ja Piirivalveamet. (KodS § 2⁴)",
+      "ref": "kods-2_4-lg6"
+    },
+    {
+      "text": "Andmekogus ABIS sisalduvad andmed on juurdepääsupiiranguga ja on tunnistatud asutusesiseseks kasutamiseks mõeldud teabeks. (KodS § 2⁴)",
+      "ref": "kods-2_4-lg8"
+    },
+    {
+      "text": "Vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras. (§ 50)",
+      "ref": "ps-50"
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "text": "Kes asutab kodakondsuse seaduse § 2⁴ järgi andmekogu ABIS ja kehtestab selle põhimääruse?",
+      "options": [
+        "Vabariigi Valitsus määrusega",
+        "Vabariigi President otsusega",
+        "Riigikogu seadusega",
+        "Politsei- ja Piirivalveamet oma käskkirjaga"
+      ],
+      "answer": 0,
+      "explanation": "KodS § 2⁴ lõige 5 ütleb: andmekogu ABIS asutab ja selle põhimääruse kehtestab Vabariigi Valitsus määrusega. Politsei- ja Piirivalveamet on andmekogu vastutav töötleja (KodS § 2⁴ lõige 6).",
+      "ref": "kods-2_4-lg5"
+    },
+    {
+      "type": "where",
+      "text": "Kus see on kirjas? „Vähemusrahvustel on õigus luua rahvuskultuuri huvides omavalitsusasutusi vähemusrahvuste kultuurautonoomia seaduses sätestatud tingimustel ja korras.“",
+      "options": [
+        "§ 49",
+        "§ 50",
+        "§ 51",
+        "§ 52"
+      ],
+      "answer": 1,
+      "explanation": "See lause on põhiseaduse §-s 50. § 49 räägib õigusest säilitada oma rahvuskuuluvus, § 51 õigusest pöörduda riigiasutuste poole eesti keeles ja § 52 asjaajamiskeelest.",
+      "ref": "ps-50"
+    }
+  ],
+  "audio": {
+    "story": "audio/0096/story.mp3",
+    "law": "audio/0096/law.mp3",
+    "timings": "audio/0096/timings.json"
+  }
+}

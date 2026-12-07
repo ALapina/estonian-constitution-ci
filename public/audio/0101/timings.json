@@ -1,0 +1,225 @@
+{
+  "story": {
+    "file": "story.mp3",
+    "duration": 178.118,
+    "segments": [
+      {
+        "segment": 0,
+        "start": 0.25,
+        "end": 5.544
+      },
+      {
+        "segment": 1,
+        "start": 5.844,
+        "end": 9.141
+      },
+      {
+        "segment": 2,
+        "start": 9.841,
+        "end": 15.194
+      },
+      {
+        "segment": 3,
+        "start": 15.894,
+        "end": 34.308
+      },
+      {
+        "segment": 4,
+        "start": 35.008,
+        "end": 43.605
+      },
+      {
+        "segment": 5,
+        "start": 44.305,
+        "end": 47.556
+      },
+      {
+        "segment": 6,
+        "start": 48.256,
+        "end": 59.549
+      },
+      {
+        "segment": 7,
+        "start": 60.249,
+        "end": 63.649
+      },
+      {
+        "segment": 8,
+        "start": 64.349,
+        "end": 69.165
+      },
+      {
+        "segment": 9,
+        "start": 69.865,
+        "end": 71.142
+      },
+      {
+        "segment": 10,
+        "start": 71.842,
+        "end": 77.353
+      },
+      {
+        "segment": 11,
+        "start": 78.053,
+        "end": 88.256
+      },
+      {
+        "segment": 12,
+        "start": 88.956,
+        "end": 102.42
+      },
+      {
+        "segment": 13,
+        "start": 103.12,
+        "end": 108.54
+      },
+      {
+        "segment": 14,
+        "start": 109.24,
+        "end": 114.685
+      },
+      {
+        "segment": 15,
+        "start": 115.385,
+        "end": 125.759
+      },
+      {
+        "segment": 16,
+        "start": 126.459,
+        "end": 128.584
+      },
+      {
+        "segment": 17,
+        "start": 129.284,
+        "end": 135.507
+      },
+      {
+        "segment": 18,
+        "start": 136.207,
+        "end": 140.837
+      },
+      {
+        "segment": 19,
+        "start": 141.537,
+        "end": 143.673
+      },
+      {
+        "segment": 20,
+        "start": 144.373,
+        "end": 146.823
+      },
+      {
+        "segment": 21,
+        "start": 147.523,
+        "end": 153.489
+      },
+      {
+        "segment": 22,
+        "start": 154.189,
+        "end": 157.937
+      },
+      {
+        "segment": 23,
+        "start": 158.637,
+        "end": 165.916
+      },
+      {
+        "segment": 24,
+        "start": 166.616,
+        "end": 173.789
+      },
+      {
+        "segment": 25,
+        "start": 174.489,
+        "end": 177.868
+      }
+    ]
+  },
+  "law": {
+    "file": "law.mp3",
+    "duration": 68.645,
+    "segments": [
+      {
+        "ref": "kods-7-lg1",
+        "from": 0,
+        "to": 43,
+        "start": 0.25,
+        "end": 3.002
+      },
+      {
+        "ref": "kods-7-lg1-p1",
+        "from": 0,
+        "to": 97,
+        "start": 3.302,
+        "end": 8.84
+      },
+      {
+        "ref": "kods-7-lg1-p2",
+        "from": 0,
+        "to": 52,
+        "start": 9.14,
+        "end": 12.379
+      },
+      {
+        "ref": "kods-7-lg1-p3",
+        "from": 0,
+        "to": 8,
+        "start": 12.679,
+        "end": 13.573
+      },
+      {
+        "ref": "kods-7-lg1-p4",
+        "from": 0,
+        "to": 11,
+        "start": 13.873,
+        "end": 14.976
+      },
+      {
+        "ref": "kods-7-lg1-p5",
+        "from": 0,
+        "to": 7,
+        "start": 15.276,
+        "end": 15.972
+      },
+      {
+        "ref": "kods-7-lg1-p6",
+        "from": 0,
+        "to": 34,
+        "start": 16.272,
+        "end": 18.513
+      },
+      {
+        "ref": "kods-7-lg1-p7",
+        "from": 0,
+        "to": 61,
+        "start": 18.813,
+        "end": 22.296
+      },
+      {
+        "fact": 0,
+        "start": 22.996,
+        "end": 33.606
+      },
+      {
+        "fact": 1,
+        "start": 34.306,
+        "end": 42.14
+      },
+      {
+        "fact": 2,
+        "start": 42.84,
+        "end": 52.045
+      },
+      {
+        "fact": 3,
+        "start": 52.745,
+        "end": 60.72
+      },
+      {
+        "fact": 4,
+        "start": 61.42,
+        "end": 68.395
+      }
+    ]
+  }
+}
